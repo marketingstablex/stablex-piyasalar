@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:30:53Z",
+ "updated": "2026-11-29T20:51:20Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -49,36 +49,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/business/2026-11-25-unicredit-offers-bitcoin-exposure-to-italian-retail-clients-with-capital-protection-at-maturity-446150": 1795610469.9522889,
-  "https://www.coindesk.com/daybook-us/2026/11/25/fed-s-preferred-inflation-gauge-lands-with-a-december-rate-increase-already-priced-in": 1795610469.9522889,
-  "https://www.theblock.co/news/regulation/2026-11-25-dont-mess-with-x-elon-musk-says-after-platform-secures-default-judgment-in-alleged-bitcoin-content-farm-case-446151": 1795610469.9522889,
-  "https://www.coindesk.com/markets/2026/11/25/ether-defi-fall-twice-as-hard-as-bitcoin-as-equities-selloff-resumes": 1795610469.9522889,
-  "https://www.coindesk.com/business/2026/11/25/italy-s-unicredit-debuts-six-year-bitcoin-certificate-with-100-capital-protection-and-65-cap": 1795610469.9522889,
-  "https://cointelegraph-tr.com/news/sbi-smfg-solana-global-stablecoin-tokenization": 1795610469.9522889,
-  "https://cointelegraph-tr.com/news/hong-kong-central-bank-platform-tokenized-debt-securities": 1795610469.9522889,
-  "https://www.coindesk.com/markets/2026/11/25/bitcoin-hasn-t-paid-its-holders-for-the-risk-it-carries-and-now-gold-is-doing-the-same": 1795610469.9522889,
-  "https://cointelegraph-tr.com/markets/bitcoin-etfs-near-record-5-billion-monthly-outflows": 1795610469.9522889,
-  "https://www.coindesk.com/business/2026/11/25/eu-proposes-usd54-7-billion-fund-for-ai-quantum-startups-alongside-post-quantum-security-push": 1795610469.9522889,
-  "https://cointelegraph-tr.com/markets/hyperliquid-hype-price-falls-abraxas-capital-wallets": 1795610469.9522889,
-  "https://www.theblock.co/news/business/2026-11-25-japans-sbi-smfg-tap-solana-stablecoin-tokenization-joint-venture-446131": 1795610469.9522889,
-  "https://www.theblock.co/news/regulation/2026-11-25-hong-kong-debt-securities-tokenization-446132": 1795610469.9522889,
-  "https://cointelegraph-tr.com/news/french-senate-rejects-disclosing-self-custodied-crypto-wallets-100k": 1795610469.9522889,
-  "https://cointelegraph-tr.com/markets/stablecoin-cash-out-2022-bear-market": 1795610469.9522889,
-  "https://www.theblock.co/news/ecosystems/2026-11-25-ethereum-foundation-researchers-pick-one-hash-to-rule-them-all-for-post-quantum-upgrade-446125": 1795610469.9522889,
-  "https://cointelegraph-tr.com/news/eu-55-billion-ai-quantum-computing-investment-fund": 1795610469.9522889,
-  "https://www.coindesk.com/business/2026/11/25/live-updates-bitcoin-slips-back-under-usd60-000-as-hype-leads-altcoins-lower": 1795610469.9522889,
-  "https://www.theblock.co/news/business/2026-11-25-ark-sells-own-bitcoin-btc-dips-446109": 1795610469.9522889,
-  "https://cointelegraph-tr.com/news/south-korea-crypto-bill-stablecoin-race-beyond-issuance": 1795610469.9522889,
-  "https://www.coindesk.com/tech/2026/11/25/solana-developers-move-to-stop-validators-finishing-work-on-blocks-that-already-lost": 1795610469.9522889,
-  "https://www.coindesk.com/markets/2026/11/25/ten-accounts-drove-all-of-the-xrp-ledger-s-trading-growth-last-quarter": 1795610469.9522889,
-  "https://cointelegraph-tr.com/news/solana-dex-velocity-halts-transactions-over-bug-coming-2-months-after-relaunch": 1795610469.9522889,
-  "https://www.theblock.co/newsletters/the-daily/2026-11-25-bitcoin-ether-cftc-staff-nod-ethereum-foundation-doubles-security-team-more-crypto-news-446074": 1795610469.9522889,
-  "https://www.coindesk.com/markets/2026/11/25/crypto-traders-can-now-hedge-nvidia-and-oil-bets-on-derive": 1795610469.9522889,
-  "https://www.coindesk.com/markets/2026/11/23/a-year-after-buying-bitcoin-czech-central-bank-won-t-say-what-it-s-worth": 1795610469.9522889,
-  "https://cointelegraph-tr.com/news/trump-willing-to-pardon-jensen-huang-but-says-it-wont-be-necessary": 1795610469.9522889,
-  "https://www.theblock.co/news/regulation/2026-11-24-utah-moves-to-drop-criminal-charges-kalshi-446090": 1795610469.9522889,
-  "https://www.coindesk.com/policy/2026/11/24/trump-says-he-s-willing-to-give-nvidia-s-huang-a-pardon-doesn-t-think-he-needs-one": 1795610469.9522889,
-  "https://cointelegraph-tr.com/news/hackers-breach-cia-intelligence-network-in-latest-us-cyberattack": 1795610469.9522889,
   "https://www.theblock.co/news/regulation/2026-11-25-warren-van-hollen-lead-push-scrap-sec-regulation-crypto-innovation-exemption-446756": 1795645596.9744518,
   "https://cointelegraph-tr.com/news/switzerland-clears-57-jurisdictions-crypto-tax-data-sharing": 1795645596.9744518,
   "https://cointelegraph-tr.com/news/why-ecb-collateral-eligibility-could-boost-demand-tokenized-bonds": 1795645596.9744518,
@@ -185,7 +155,11 @@
   "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization": 1795905319.0701272,
   "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1795922114.940807,
   "https://cointelegraph-tr.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong": 1795955453.47425,
-  "https://cointelegraph-tr.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain": 1795955453.47425
+  "https://cointelegraph-tr.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain": 1795955453.47425,
+  "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622": 1795985480.5229526,
+  "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption": 1795985480.5229526,
+  "https://cointelegraph-tr.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts": 1795985480.5229526,
+  "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists": 1795985480.5229526
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
