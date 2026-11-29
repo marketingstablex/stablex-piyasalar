@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:35:19Z",
+ "updated": "2026-11-29T03:15:14Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -29,25 +29,11 @@
     "importance": 3
    },
    {
-    "title": "Yapay zeka matematik atılımları Bitcoin güvenlik korkularını yeniden canlandırıyor ancak pratik tehdit kanıtlanmadı: K33",
-    "summary": "K33, son matematiksel gelişmelerin Bitcoin'in kriptografisinin tehlikeye atıldığını göstermediğini belirtirken yapay zekaya daha yakından dikkat edilmesini istedi.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549",
-    "published": "2026-11-27T14:24:21Z",
-    "importance": 3
-   },
-   {
-    "title": "Bitcoin 'ölüm kesişimi' geliyor: Önceki 13 seferde ne oldu?",
-    "summary": "Bitcoin 'ölüm kesişimi' geliyor: Önceki 13 seferde ne oldu?",
-    "url": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13",
-    "published": "2026-11-27T12:16:07Z",
-    "importance": 3
-   },
-   {
-    "title": "Bitcoin 60.000 doların altına geriledi",
-    "summary": "Nasdaq 100 erken kazançlarının çoğunu geri verirken Bitcoin 60.000 doların altına düştü.",
-    "url": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-    "published": "2026-11-27T11:34:37Z",
-    "importance": 3
+    "title": "Bugün kriptoda yaşananlar",
+    "summary": "Bitcoin fiyatını, blockchain'i, DeFi'yi, Web3'ü ve kripto düzenlemelerini etkileyen günlük trendler ile olaylara dair son gelişmeler yer almaktadır.",
+    "url": "https://cointelegraph-tr.com/news/what-happened-in-crypto-today",
+    "published": "2026-11-28T13:55:00Z",
+    "importance": 2
    }
   ],
   "USDT": [
@@ -70,43 +56,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/regulation/2026-11-24-new-york-proposal-prediction-market-tax-446082": 1795575600.6360538,
-  "https://cointelegraph-tr.com/news/cleanspark-weighs-selling-more-bitcoin-than-it-mines-to-de-risk-books": 1795575600.6360538,
-  "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1795575600.6360538,
-  "https://www.theblock.co/news/business/2026-11-24-bitcoin-miner-cleanspark-swings-987-million-annual-loss-btc-production-declines-446061": 1795575600.6360538,
-  "https://cointelegraph-tr.com/news/europol-crypto-trail-streaming-piracy-crackdown": 1795575600.6360538,
-  "https://www.theblock.co/news/regulation/2026-11-24-sec-staff-gives-molecule-no-action-relief-scientific-research-tokens-446067": 1795575600.6360538,
-  "https://cointelegraph-tr.com/news/utah-moves-to-dismiss-criminal-charges-against-kalshi-after-trading-halt": 1795575600.6360538,
-  "https://cointelegraph-tr.com/news/coldcard-how-security-reviews-missed-bitcoin-wallet-flaw-years": 1795575600.6360538,
-  "https://www.theblock.co/news/business/2026-11-24-kraken-krak-early-2027-launch-us-credit-cards-bitcoin-cashback-usdc-collateral-445498": 1795575600.6360538,
-  "https://cointelegraph-tr.com/news/cftc-new-prediction-market-rules-firms-seek-us-entry": 1795575600.6360538,
-  "https://cointelegraph-tr.com/news/blackrock-launches-tokenized-money-market-fund-stablecoins-hong-kong": 1795575600.6360538,
-  "https://www.theblock.co/news/regulation/2026-11-24-rep-raskin-probes-trump-jr-s-firms-investments-polymarket-juul-suspiciously-well-timed-government-favors-446052": 1795575600.6360538,
-  "https://www.coindesk.com/policy/2026/11/24/utah-moves-to-drop-criminal-pursuit-of-kalshi-after-the-firm-halted-services-there": 1795575600.6360538,
-  "https://www.theblock.co/newsletters/data-and-insights/2026-11-24-weve-entered-peak-fear-sky-falls-445476": 1795575600.6360538,
-  "https://cointelegraph-tr.com/markets/bitcoin-slides-us-tariff-nerves-anthropic-falls-ipo-price": 1795575600.6360538,
-  "https://www.theblock.co/news/deals/2026-11-24-robinhood-onchain-trading-platform-rialto-funding-446030": 1795575600.6360538,
-  "https://www.theblock.co/news/markets/2026-11-24-bitcoin-etfs-another-570-million-net-outflows-november-total-nears-5-billion-btc-dips-below-60k-445548": 1795575600.6360538,
-  "https://cointelegraph-tr.com/news/russia-usdt-buyer-face-22-tax-december-launch": 1795575600.6360538,
-  "https://www.theblock.co/news/markets/2026-11-24-xrpl-dex-volume-q3-2026-evernorth-report-445395": 1795575600.6360538,
-  "https://www.theblock.co/news/business/2026-11-24-ledn-launches-us-custody-account-bitcoin-gold-stablecoins-lending-445411": 1795575600.6360538,
-  "https://www.theblock.co/news/markets/2026-11-24-neuberger-berman-tokenized-hinc-fund-aave-horizon-collateral-445391": 1795575600.6360538,
-  "https://cointelegraph-tr.com/news/swiss-central-bank-ubs-six-explore-ledger-tokenized-settlement": 1795575600.6360538,
-  "https://www.theblock.co/news/business/2026-11-24-blackrock-opens-tokenized-money-market-fund-with-100-million-in-assets-to-hong-kong-investors-445524": 1795575600.6360538,
-  "https://cointelegraph-tr.com/markets/bitcoin-oversold-ai-risks-grayscale": 1795575600.6360538,
-  "https://www.coindesk.com/markets/2026/11/24/a-wallet-linked-to-popular-crypto-trader-ansem-sold-usd2-million-in-memecoins-as-his-namesake-token-cratered": 1795575600.6360538,
-  "https://www.coindesk.com/tech/2026/11/24/live-updates-bitcoin-pulls-back-to-usd60-000-as-stock-rally-fails-to-budge-crypto": 1795575600.6360538,
-  "https://www.coindesk.com/daybook-us/2026/11/24/bitcoin-drops-as-november-spot-etf-outflows-increase-to-record-usd4-71-billion": 1795575600.6360538,
-  "https://www.coindesk.com/business/2026/11/24/jpmorgan-hsbc-and-stonex-complete-first-digital-gold-trades-in-london": 1795575600.6360538,
-  "https://www.theblock.co/news/ecosystems/2026-11-24-ethereum-foundation-doubles-protocol-security-team-calls-ai-a-more-urgent-risk-than-quantum-445497": 1795575600.6360538,
-  "https://www.coindesk.com/markets/2026/11/24/bitcoin-hands-back-monday-s-nvidia-driven-gains-liquidations-triple": 1795575600.6360538,
-  "https://www.theblock.co/news/regulation/2026-11-24-south-korea-new-crypto-bill-445494": 1795575600.6360538,
-  "https://www.coindesk.com/markets/2026/11/24/bitcoin-s-drop-to-usd55-000-left-a-record-11-6-million-btc-underwater": 1795575600.6360538,
-  "https://www.coindesk.com/policy/2026/11/24/u-s-seeks-usd1-1-billion-seized-in-binance-hack-as-north-korean-funds-keep-moving": 1795575600.6360538,
-  "https://www.coindesk.com/business/2026/11/24/btcs-sells-more-than-half-its-ether-to-repay-usd43-8-million-in-aave-debt": 1795575600.6360538,
-  "https://www.coindesk.com/policy/2026/11/24/south-korea-regulator-backs-bank-controlled-stablecoins-after-months-of-dispute": 1795575600.6360538,
-  "https://www.coindesk.com/markets/2026/11/24/bitcoin-falls-below-usd60-000-as-rally-on-jensen-huang-s-nvidia-return-fades": 1795575600.6360538,
-  "https://cointelegraph-tr.com/markets/bitcoin-etfs-bleed-ibit-shares-gain": 1795575600.6360538,
   "https://www.theblock.co/news/business/2026-11-25-unicredit-offers-bitcoin-exposure-to-italian-retail-clients-with-capital-protection-at-maturity-446150": 1795610469.9522889,
   "https://www.coindesk.com/daybook-us/2026/11/25/fed-s-preferred-inflation-gauge-lands-with-a-december-rate-increase-already-priced-in": 1795610469.9522889,
   "https://www.theblock.co/news/regulation/2026-11-25-dont-mess-with-x-elon-musk-says-after-platform-secures-default-judgment-in-alleged-bitcoin-content-farm-case-446151": 1795610469.9522889,
@@ -240,7 +189,8 @@
   "https://cointelegraph-tr.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan": 1795883060.7833068,
   "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607": 1795905319.0701272,
   "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602": 1795905319.0701272,
-  "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization": 1795905319.0701272
+  "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization": 1795905319.0701272,
+  "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1795922114.940807
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
