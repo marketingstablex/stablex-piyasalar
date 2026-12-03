@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-23T06:47:51Z",
+ "updated": "2026-12-03T07:06:27Z",
  "source": "https://stablex.com.tr/piyasalar",
  "note": "Bu dosya scripts/sync_coins.py tarafından otomatik güncellenir. Sıra: sembol, CoinGecko id, ad, kategoriler. binance: Binance çifti kullanılmayacak coinler (null).",
  "coins": [
@@ -236,6 +236,15 @@
    ]
   ],
   [
+   "HYPE",
+   "hyperliquid",
+   "Hyperliquid",
+   [
+    "l1",
+    "defi"
+   ]
+  ],
+  [
    "IMX",
    "immutable-x",
    "Immutable",
@@ -362,6 +371,14 @@
    [
     "rwa",
     "defi"
+   ]
+  ],
+  [
+   "OP",
+   "optimism",
+   "Optimism",
+   [
+    "l2"
    ]
   ],
   [
