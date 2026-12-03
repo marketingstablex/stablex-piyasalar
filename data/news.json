@@ -1,38 +1,68 @@
 {
- "updated": "2026-12-02T18:10:19Z",
+ "updated": "2026-12-03T19:56:25Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
   "theblock.co"
  ],
  "bySymbol": {
+  "APE": [
+   {
+    "title": "ApeCoin, saldırgan 1 APE’yi 9,9 milyon dolara dönüştürünce yüzde 18 düştü",
+    "summary": "Yuga Labs CEO'su Michael Figge, yaşanan saldırının dolaşımdaki ApeCoin miktarını kalıcı sabit arzının üzerine çıkardığını belirtti. Bu gelişmenin ardından ApeCoin yüzde 18 oranında düşüş yaşadı.",
+    "url": "https://cointelegraph-tr.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m",
+    "published": "2026-12-02T23:19:29Z",
+    "importance": 4
+   }
+  ],
   "BTC": [
    {
-    "title": "Bitcoin ETF'lerinde Kasım Ayında Rekor Çıkış Yaşandı",
-    "summary": "Bitcoin ETF'leri kasım ayında rekor düzeyde 6,2 milyar dolar çıkış yaşarken, Fidelity Hyperliquid Fund trust başvurusunu onayladı.",
-    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
-    "published": "2026-12-02T05:11:00Z",
+    "title": "Yenilenen kriptografi uyarıları ortasında Bitcoin %15 düştü ve tasfiyeler 2 milyar doları aştı",
+    "summary": "Analistler, Bitcoin geliştiricilerini ağın gelecekteki kuantum saldırılarına karşı nasıl yükseltileceği konusunda hızlı bir şekilde anlaşmaya çağırdı.",
+    "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
+    "published": "2026-12-03T12:21:24Z",
     "importance": 5
    },
    {
-    "title": "52 Haftanın En Düşük Seviyeleri; Son Teklif Veren Ayakta",
-    "summary": "Kripto para piyasasının toplam piyasa değeri 52 haftanın en düşük seviyesi olan 2,19 trilyon dolara geriledi. Bitcoin, toplam varlık büyüklüğünün 1,2 trilyon dolarlık kısmını oluşturuyor. Bu satış dalgası, yaz aylarındaki kısa süreli toparlanmanın ardından gerçekleşti.",
-    "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193",
-    "published": "2026-12-01T16:54:44Z",
-    "importance": 5
-   },
-   {
-    "title": "CoinShares Analistlerine Göre Enflasyon Düşene Kadar Bitcoin 2027 Yılında 60.000 ile 90.000 Dolar Arasında İşlem Görebilir",
-    "summary": "CoinShares, enflasyon düşene kadar bitcoin'in 2027 yılında büyük ölçüde 60.000 ile 90.000 dolar aralığında kalmasını bekliyor.",
-    "url": "https://www.theblock.co/news/markets/2026-12-02-bitcoin-could-trade-between-60000-and-90000-in-2027-coinshares-says-as-analysts-flag-recovery-hurdles-449016",
-    "published": "2026-12-02T13:43:27Z",
+    "title": "‘Panik yapmaya gerek yok’: CZ, Saylor ve kripto liderleri, bitcoin düşerken kuantum sonrası korkulara karşı geri adım atıyor",
+    "summary": "NSA kuantum sonrası kriptografi uyarısının ardından Bitcoin %15 düştü. Saylor, CZ ve Winklevoss ikizleri bunun bir ihlal değil, hazırlanma çağrısı olduğunu belirtiyor.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
+    "published": "2026-12-03T17:56:30Z",
     "importance": 4
    },
    {
-    "title": "Fiyat toparlanması zayıflarken spot bitcoin ETF çıkış serisi 10 güne ulaştı",
-    "summary": "Fiyat toparlanması zayıflarken spot bitcoin ETF çıkış serisi 10 güne ulaştı",
-    "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
-    "published": "2026-12-02T11:45:51Z",
+    "title": "Kuantum korkuları, neredeyse 17 yıllık hareketsizliğin ardından 800 BTC’nin taşınmasıyla alevlendi",
+    "summary": "Whale Alert, her biri 50 BTC tutan 16 adresi işaretledi. Analistler, bazı transferlerin gelecekteki kuantum saldırılarına karşı önlem olabileceğini belirtti.",
+    "url": "https://cointelegraph-tr.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns",
+    "published": "2026-12-03T11:23:21Z",
+    "importance": 4
+   },
+   {
+    "title": "Elon Musk, kriptografi endişeleri yayılırken Bitcoin'in 'şimdilik' güvenli olduğunu söyledi",
+    "summary": "ABD'li yetkililer ve teknoloji devlerinin daha hızlı post-kuantum yükseltmeleri çağrısında bulunmasının ardından Elon Musk, Bitcoin'in şimdilik güvenli kalmaya devam ettiğini ifade etti.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
+    "published": "2026-12-03T10:45:13Z",
+    "importance": 4
+   },
+   {
+    "title": "Bitcoin, kuantum korkuları ve yeniden alevlenen Fed'in 50 baz puanlık faiz artırımı söylemleriyle 57.000 doların altına düştü",
+    "summary": "Bitcoin, kuantum korkuları ve yeniden alevlenen Fed'in 50 baz puanlık faiz artırımı söylemleriyle 57.000 doların altına düştü.",
+    "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+    "published": "2026-12-03T05:45:09Z",
+    "importance": 4
+   },
+   {
+    "title": "CryptoQuant'tan 50.000 dolarlık bitcoin uyarısı, OCC'nin World Liberty'nin USD1'ini inceleme planları ve daha fazlası",
+    "summary": "CryptoQuant 50.000 dolarlık bitcoin konusunda uyarıda bulunuyor; OCC, World Liberty'nin USD1'ini incelemeyi planlıyor ve daha fazlası yer alıyor.",
+    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566",
+    "published": "2026-12-03T05:40:00Z",
+    "importance": 4
+   },
+   {
+    "title": "Enflasyon hafifleyene kadar Bitcoin 60 bin-90 bin dolar aralığında kalabilir: CoinShares",
+    "summary": "Dijital varlık yöneticisi CoinShares, enflasyon hafifleyene kadar Bitcoin'in 60 bin ile 90 bin dolar aralığında kalabileceğini öngörüyor. Şirket, Bitcoin balinalarının alımlarının 2027 sonlarına kadar zayıf kalmasını ve varlık tokenizasyonunun genişlemeyi sürdürmesini bekliyor.",
+    "url": "https://cointelegraph-tr.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares",
+    "published": "2026-12-02T22:04:48Z",
     "importance": 4
    },
    {
@@ -41,103 +71,73 @@
     "url": "https://cointelegraph-tr.com/markets/btc-etf-outflow-streak-near-record-25-losses",
     "published": "2026-12-02T08:32:09Z",
     "importance": 4
-   },
-   {
-    "title": "Rusya’nın en büyük bankası BTC, ETH ve USDT destekli cüzdanları kullanıma sunuyor",
-    "summary": "Rusya’nın en büyük bankası, ülke bireysel yatırımcılar için düzenlenmiş bir kripto piyasası oluşturmaya yönelirken kripto cüzdanlarını kullanıma sunuyor.",
-    "url": "https://cointelegraph-tr.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt",
-    "published": "2026-12-01T12:47:02Z",
-    "importance": 4
-   },
-   {
-    "title": "Bitcoin, Haziran 2022'den bu yana en kötü ayın ardından 60.000 dolar sınırında",
-    "summary": "Bitcoin, Haziran 2022'den bu yana en sert aylık düşüşü ve rekor düzeydeki 6,2 milyar dolarlık ETF çıkışının ardından salı günü 61.000 dolar seviyelerinde tutundu.",
-    "url": "https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213",
-    "published": "2026-12-01T12:33:31Z",
-    "importance": 4
-   },
-   {
-    "title": "Trump Media, dönüştürülebilir borcunu ödemek için Bitcoin karşılığında 450 milyon dolar borç aldı",
-    "summary": "Trump Media, 883,5 milyon dolarlık dönüştürülebilir tahvili geri satın aldı ve operasyonlarını finanse etmek için daha fazla Bitcoin satabileceğinin sinyalini verdi.",
-    "url": "https://cointelegraph-tr.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales",
-    "published": "2026-12-01T08:25:07Z",
-    "importance": 4
    }
   ],
   "ETH": [
    {
-    "title": "Rusya’nın en büyük bankası BTC, ETH ve USDT destekli cüzdanları kullanıma sunuyor",
-    "summary": "Rusya’nın en büyük bankası, ülke bireysel yatırımcılar için düzenlenmiş bir kripto piyasası oluşturmaya yönelirken kripto cüzdanlarını kullanıma sunuyor.",
-    "url": "https://cointelegraph-tr.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt",
-    "published": "2026-12-01T12:47:02Z",
-    "importance": 4
-   },
+    "title": "StarkWare, Starknet'in mutabakat katmanı olarak Ethereum'un yerini alacak kuantum dirençli 'kasa' öneriyor",
+    "summary": "Starknet, STRK'nın her iki katmanda da tek token olarak hizmet vermesiyle uygulamalarını çalıştırmaya devam edecektir.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+    "published": "2026-12-03T16:30:00Z",
+    "importance": 3
+   }
+  ],
+  "POL": [
    {
-    "title": "Ethereum araştırmacısı, Anthropic'in yapay zeka bulgusunun Bitcoin'in hash bahislerini haklı çıkardığını söylüyor",
-    "summary": "Ethereum araştırmacısı, Anthropic'in yapay zeka bulgusunun Bitcoin'in hash bahislerini haklı çıkardığını söylüyor.",
-    "url": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
-    "published": "2026-12-01T12:55:42Z",
+    "title": "Polygon, POL tokeni ücret almasa bile Base'e rakip ödemeler getiriyor",
+    "summary": "Polygon, POL tokeni hiçbir ücret almasa bile Base'e rakip ödemeler getiriyor",
+    "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+    "published": "2026-12-03T13:45:02Z",
+    "importance": 3
+   }
+  ],
+  "SKY": [
+   {
+    "title": "Sky kurucu ortağı likidite sıkışıklığının ardından vakıf direktörlüğünden istifa etti",
+    "summary": "Rune Christensen, borçlanmasının mevduat sahiplerinin para çekmesini zorlaştırdığını kabul etmesinin ardından danışmanlık rolüne geçiyor.",
+    "url": "https://cointelegraph-tr.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis",
+    "published": "2026-12-03T14:19:39Z",
     "importance": 3
    }
   ],
   "SOL": [
    {
-    "title": "MoonPay'in DFlow'u, Solana'da tokenize hisse senedi ticaretini genişletmek için API başlattı",
-    "summary": "MoonPay'in DFlow şirketi, tokenize hisse senedi ticareti için daha fazla likidite sağlamak amacıyla hisse senedi API'sinin yakında altı Solana uygulamasında kullanıma sunulacağını belirtti.",
-    "url": "https://www.theblock.co/news/web3/2026-12-01-moonpays-dflow-api-tokenized-stock-trading-solana-448231",
-    "published": "2026-12-01T14:46:30Z",
-    "importance": 3
+    "title": "Kripto ekipleri NSA uyarısının ardından kuantum savunmaları için takvim belirliyor",
+    "summary": "Solana, kuantuma dirençli kurtarma anahtarları için Mart 2027’yi hedeflerken Injective, NIST tarafından standartlaştırılmış kafes tabanlı kriptografiyi benimsemeyi planlıyor.",
+    "url": "https://cointelegraph-tr.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning",
+    "published": "2026-12-03T13:46:01Z",
+    "importance": 4
    }
   ],
-  "USDT": [
+  "STRK": [
    {
-    "title": "Rusya’nın en büyük bankası BTC, ETH ve USDT destekli cüzdanları kullanıma sunuyor",
-    "summary": "Rusya’nın en büyük bankası, ülke bireysel yatırımcılar için düzenlenmiş bir kripto piyasası oluşturmaya yönelirken kripto cüzdanlarını kullanıma sunuyor.",
-    "url": "https://cointelegraph-tr.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt",
-    "published": "2026-12-01T12:47:02Z",
-    "importance": 4
+    "title": "StarkWare, Starknet'in mutabakat katmanı olarak Ethereum'un yerini alacak kuantum dirençli 'kasa' öneriyor",
+    "summary": "Starknet, STRK'nın her iki katmanda da tek token olarak hizmet vermesiyle uygulamalarını çalıştırmaya devam edecektir.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+    "published": "2026-12-03T16:30:00Z",
+    "importance": 3
    }
   ],
   "WLFI": [
    {
-    "title": "ABD OCC, USD1 Stabilcoini ve Dolomite Endişelerini İnceleyecek",
-    "summary": "USD1'in sabitlemesini kaybetmesi, Dolomite üzerindeki büyük bir WLFI destekli krediye ilişkin endişelerin ardından WLFI tokenında yaşanan keskin düşüşle aynı zamana denk geldi.",
-    "url": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
-    "published": "2026-12-02T07:05:40Z",
+    "title": "CryptoQuant'tan 50.000 dolarlık bitcoin uyarısı, OCC'nin World Liberty'nin USD1'ini inceleme planları ve daha fazlası",
+    "summary": "CryptoQuant 50.000 dolarlık bitcoin konusunda uyarıda bulunuyor; OCC, World Liberty'nin USD1'ini incelemeyi planlıyor ve daha fazlası yer alıyor.",
+    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566",
+    "published": "2026-12-03T05:40:00Z",
     "importance": 4
-   },
-   {
-    "title": "Trump destekli World Liberty Financial, Dolomite borç verme havuzuyla bağlarını koparırken WLFI yükseliş yaşadı",
-    "summary": "Trump destekli World Liberty Financial, Dolomite borç verme havuzuyla bağlarını koparırken WLFI yükseliş yaşadı.",
-    "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
-    "published": "2026-12-01T16:50:53Z",
-    "importance": 3
    }
   ],
   "XRP": [
    {
-    "title": "Ripple ve XRP Ledger Doğrulayıcıları Borç Verme Başlangıcını Askıya Aldı",
-    "summary": "Ripple ve XRP Ledger doğrulayıcıları, son dakika kontrollerinin ardından borç verme lansmanını durdurdu.",
-    "url": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
-    "published": "2026-12-02T04:39:13Z",
-    "importance": 3
-   },
-   {
-    "title": "Ripple'ın dolar stablecoin'i Trump bağlantılı eşdeğerini geride bırakarak 280 milyon dolarlık üstünlük kurdu",
-    "summary": "Ripple'ın dolar stablecoin'i Trump bağlantılı eşdeğerini geride bırakarak 280 milyon dolarlık üstünlük kurdu.",
-    "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
-    "published": "2026-12-01T15:06:18Z",
+    "title": "Ripple’ın Yöneticisi Alderoty, Washington Stratejisi Hakkında Konuştu",
+    "summary": "Ripple Baş Hukuk Sorumlusu Stuart Alderoty, kasım ayındaki ara seçimlerin ardından Clarity Yasası sonrası bir ajandayla acele etmediğini ifade etti.",
+    "url": "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554",
+    "published": "2026-12-02T21:42:20Z",
     "importance": 3
    }
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607": 1795905319.0701272,
-  "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602": 1795905319.0701272,
-  "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization": 1795905319.0701272,
-  "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1795922114.940807,
-  "https://cointelegraph-tr.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong": 1795955453.47425,
-  "https://cointelegraph-tr.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain": 1795955453.47425,
   "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622": 1795985480.5229526,
   "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption": 1795985480.5229526,
   "https://cointelegraph-tr.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts": 1795985480.5229526,
@@ -275,7 +275,55 @@
   "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound": 1796235019.0015004,
   "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks": 1796235019.0015004,
   "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630": 1796235019.0015004,
-  "https://cointelegraph-tr.com/news/warren-buffett-billionaire-investor-dies-at-96": 1796235019.0015004
+  "https://cointelegraph-tr.com/news/warren-buffett-billionaire-investor-dies-at-96": 1796235019.0015004,
+  "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets": 1796327785.883158,
+  "https://cointelegraph-tr.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12": 1796327785.883158,
+  "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700": 1796327785.883158,
+  "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709": 1796327785.883158,
+  "https://cointelegraph-tr.com/news/who-gets-paid-when-stablecoins-reach-jamaica": 1796327785.883158,
+  "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk": 1796327785.883158,
+  "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655": 1796327785.883158,
+  "https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690": 1796327785.883158,
+  "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-03-tokenized-gold-keeps-adding-ounces-price-falls-448304": 1796327785.883158,
+  "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did": 1796327785.883158,
+  "https://www.theblock.co/news/business/2026-12-03-william-blair-initiates-figure-technology-figr-outperform-35-target-449670": 1796327785.883158,
+  "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says": 1796327785.883158,
+  "https://www.theblock.co/news/ecosystems/2026-12-03-blackrock-says-blockchain-adoption-alone-does-not-guarantee-value-for-native-crypto-assets-449667": 1796327785.883158,
+  "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656": 1796327785.883158,
+  "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027": 1796327785.883158,
+  "https://cointelegraph-tr.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis": 1796327785.883158,
+  "https://www.theblock.co/news/business/2026-12-03-wintermute-joins-alpaca-network-to-mint-and-redeem-tokenized-us-equities-24-7-449634": 1796327785.883158,
+  "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643": 1796327785.883158,
+  "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight": 1796327785.883158,
+  "https://cointelegraph-tr.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning": 1796327785.883158,
+  "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees": 1796327785.883158,
+  "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1796327785.883158,
+  "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead": 1796327785.883158,
+  "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627": 1796327785.883158,
+  "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift": 1796327785.883158,
+  "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears": 1796327785.883158,
+  "https://cointelegraph-tr.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns": 1796327785.883158,
+  "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time": 1796327785.883158,
+  "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619": 1796327785.883158,
+  "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614": 1796327785.883158,
+  "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000": 1796327785.883158,
+  "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto": 1796327785.883158,
+  "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608": 1796327785.883158,
+  "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years": 1796327785.883158,
+  "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk": 1796327785.883158,
+  "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605": 1796327785.883158,
+  "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work": 1796327785.883158,
+  "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces": 1796327785.883158,
+  "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566": 1796327785.883158,
+  "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan": 1796327785.883158,
+  "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress": 1796327785.883158,
+  "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying": 1796327785.883158,
+  "https://cointelegraph-tr.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts": 1796327785.883158,
+  "https://cointelegraph-tr.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m": 1796327785.883158,
+  "https://cointelegraph-tr.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares": 1796327785.883158,
+  "https://cointelegraph-tr.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs": 1796327785.883158,
+  "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554": 1796327785.883158,
+  "https://cointelegraph-tr.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report": 1796327785.883158
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
