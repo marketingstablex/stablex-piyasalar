@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:03:04Z",
+ "updated": "2026-12-05T10:34:55Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -20,6 +20,20 @@
     "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
     "published": "2026-12-04T11:31:59Z",
     "importance": 5
+   },
+   {
+    "title": "StanChart bitcoin fiyat hedeflerini düşürdü, Metaplanet 320 milyon dolarlık BTC satabilir ve dahası",
+    "summary": "Standard Chartered, 2030 yılına kadar olan bitcoin fiyat hedeflerini düşürürken, Metaplanet 320 milyon doların üzerinde bitcoin satabilir.",
+    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+    "published": "2026-12-05T04:31:00Z",
+    "importance": 4
+   },
+   {
+    "title": "Bitcoin 42.000 doların altına düşerek kaldıraçlı yatırımcıları ve bitcoin destekli borçluları risk altında bıraktı",
+    "summary": "Bitcoin 42.000 doların altına düşerek kaldıraçlı yatırımcıları ve bitcoin destekli borçluları risk altında bıraktı.",
+    "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+    "published": "2026-12-05T02:11:09Z",
+    "importance": 4
    },
    {
     "title": "Bitcoin’deki düşüş, Trump Media'nın Blockchain.com teminat çağrısını karşılamak için 25 milyon dolar göndermesine neden oldu: Reuters",
@@ -48,20 +62,6 @@
     "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
     "published": "2026-12-04T22:13:31Z",
     "importance": 4
-   },
-   {
-    "title": "Standard Chartered, yapay zeka ve kuantum riskleri nedeniyle 2030'a kadar olan bitcoin fiyat hedeflerini yarı yarıya düşürdü",
-    "summary": "Standard Chartered, yapay zeka ve kuantum bilişimindeki ilerlemeleri gerekçe göstererek 2027 ile 2030 yılları arasındaki bitcoin fiyat tahminlerini yarıya indirdi.",
-    "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
-    "published": "2026-12-04T18:22:11Z",
-    "importance": 4
-   },
-   {
-    "title": "F2Pool kurucu ortağı, geliştiriciler ocak ayı tekliflerini hedeflerken kuantum sonrası bitcoin yükseltmesini destekliyor",
-    "summary": "Bitcoin'in kuantuma dayanıklı kriptografiye yönelik adımı madencilerden ve geliştiricilerden destek görüyor.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
-    "published": "2026-12-04T16:28:51Z",
-    "importance": 4
    }
   ],
   "ETH": [
@@ -87,24 +87,10 @@
     "importance": 4
    },
    {
-    "title": "Solana, Ethereum ve diğer büyük blokzincirler, yeni kriptografi korkuları arasında post-kuantum yol haritalarını ilerletiyor",
-    "summary": "Başlıca blokzincir ağları, kullanıcılarını ve varlıklarını yapay zeka destekli kriptografik tehditlerden koruma çalışmalarını hızlandırıyor.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
-    "published": "2026-12-03T20:25:42Z",
-    "importance": 4
-   },
-   {
     "title": "Ethereum kuantum güvenliğini ilk sıraya koyuyor, 2027 yükseltmesinin merkezindeki unsuru rafa kaldırıyor",
     "summary": "Ethereum kuantum güvenliğini ilk sıraya koyuyor, 2027 yükseltmesinin merkezindeki unsuru rafa kaldırıyor",
     "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
     "published": "2026-12-04T15:10:31Z",
-    "importance": 3
-   },
-   {
-    "title": "StarkWare, Starknet'in mutabakat katmanı olarak Ethereum'un yerini alacak kuantum dirençli 'kasa' öneriyor",
-    "summary": "Starknet, STRK'nın her iki katmanda da tek token olarak hizmet vermesiyle uygulamalarını çalıştırmaya devam edecektir.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
-    "published": "2026-12-03T16:30:00Z",
     "importance": 3
    }
   ],
@@ -114,33 +100,6 @@
     "summary": "Hyperliquid, ana blokzincirinin kuantum sonrası döneme geçmeye hazır konumda olduğunu belirtti.",
     "url": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
     "published": "2026-12-04T09:41:21Z",
-    "importance": 3
-   }
-  ],
-  "SKY": [
-   {
-    "title": "Sky kurucu ortağı likidite sıkışıklığının ardından vakıf direktörlüğünden istifa etti",
-    "summary": "Rune Christensen, borçlanmasının mevduat sahiplerinin para çekmesini zorlaştırdığını kabul etmesinin ardından danışmanlık rolüne geçiyor.",
-    "url": "https://cointelegraph-tr.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis",
-    "published": "2026-12-03T14:19:39Z",
-    "importance": 3
-   }
-  ],
-  "SOL": [
-   {
-    "title": "Solana, Ethereum ve diğer büyük blokzincirler, yeni kriptografi korkuları arasında post-kuantum yol haritalarını ilerletiyor",
-    "summary": "Başlıca blokzincir ağları, kullanıcılarını ve varlıklarını yapay zeka destekli kriptografik tehditlerden koruma çalışmalarını hızlandırıyor.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
-    "published": "2026-12-03T20:25:42Z",
-    "importance": 4
-   }
-  ],
-  "STRK": [
-   {
-    "title": "StarkWare, Starknet'in mutabakat katmanı olarak Ethereum'un yerini alacak kuantum dirençli 'kasa' öneriyor",
-    "summary": "Starknet, STRK'nın her iki katmanda da tek token olarak hizmet vermesiyle uygulamalarını çalıştırmaya devam edecektir.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
-    "published": "2026-12-03T16:30:00Z",
     "importance": 3
    }
   ],
@@ -164,31 +123,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148": 1796098229.0325873,
-  "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences": 1796098229.0325873,
-  "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote": 1796098229.0325873,
-  "https://cointelegraph-tr.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time": 1796098229.0325873,
-  "https://cointelegraph-tr.com/news/mercado-bitcoin-restores-trading-services-49m-hack": 1796098229.0325873,
-  "https://cointelegraph-tr.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt": 1796098229.0325873,
-  "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153": 1796098229.0325873,
-  "https://cointelegraph-tr.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters": 1796098229.0325873,
-  "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe": 1796098229.0325873,
-  "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135": 1796098229.0325873,
-  "https://cointelegraph-tr.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds": 1796098229.0325873,
-  "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders": 1796098229.0325873,
-  "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119": 1796098229.0325873,
-  "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost": 1796098229.0325873,
-  "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits": 1796098229.0325873,
-  "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool": 1796098229.0325873,
-  "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105": 1796098229.0325873,
-  "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect": 1796098229.0325873,
-  "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106": 1796098229.0325873,
-  "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in": 1796098229.0325873,
-  "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing": 1796098229.0325873,
-  "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095": 1796098229.0325873,
-  "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079": 1796098229.0325873,
-  "https://cointelegraph-tr.com/news/core-scientific-secures-1125b-credit-ai-data-center": 1796098229.0325873,
-  "https://cointelegraph-tr.com/news/strategy-buy-1195-bitcoin-msci-index-removal": 1796098229.0325873,
   "https://cointelegraph-tr.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date": 1796166271.1860337,
   "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation": 1796166271.1860337,
   "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324": 1796166271.1860337,
@@ -384,7 +318,11 @@
   "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714": 1796436184.3690553,
   "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan": 1796436184.3690553,
   "https://cointelegraph-tr.com/news/token-terminal-acquire-artemis-crypto-data-business": 1796436184.3690553,
-  "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668": 1796436184.3690553
+  "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668": 1796436184.3690553,
+  "https://cointelegraph-tr.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud": 1796466895.7047267,
+  "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto": 1796466895.7047267,
+  "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718": 1796466895.7047267,
+  "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed": 1796466895.7047267
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
