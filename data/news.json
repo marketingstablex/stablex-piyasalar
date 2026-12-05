@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:25:02Z",
+ "updated": "2026-12-05T02:03:04Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -22,11 +22,32 @@
     "importance": 5
    },
    {
-    "title": "Yenilenen kriptografi uyarıları ortasında Bitcoin %15 düştü ve tasfiyeler 2 milyar doları aştı",
-    "summary": "Analistler, Bitcoin geliştiricilerini ağın gelecekteki kuantum saldırılarına karşı nasıl yükseltileceği konusunda hızlı bir şekilde anlaşmaya çağırdı.",
-    "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
-    "published": "2026-12-03T12:21:24Z",
-    "importance": 5
+    "title": "Bitcoin’deki düşüş, Trump Media'nın Blockchain.com teminat çağrısını karşılamak için 25 milyon dolar göndermesine neden oldu: Reuters",
+    "summary": "Reuters'ın haberine göre Trump Media, Bitcoin destekli kredisi üzerindeki bir Blockchain.com teminat çağrısını karşılamak üzere 25 milyon dolar gönderdi.",
+    "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+    "published": "2026-12-05T01:48:30Z",
+    "importance": 4
+   },
+   {
+    "title": "Maple Finance: Bitcoin sert düşerken sektör genelinde teminat çağrıları yapılıyor",
+    "summary": "Maple Finance: Bitcoin sert düşerken sektör genelinde teminat çağrıları yapılıyor",
+    "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+    "published": "2026-12-05T01:33:03Z",
+    "importance": 4
+   },
+   {
+    "title": "BTC 48.000 dolara gerilerken Twenty One Capital, Metaplanet'i geride bırakarak en büyük ikinci Bitcoin hazinesi oldu",
+    "summary": "Twenty One, kasım ortasından bu yana dört alım gerçekleştirerek toplam 521,14 BTC edindi.",
+    "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+    "published": "2026-12-04T22:50:41Z",
+    "importance": 4
+   },
+   {
+    "title": "Strategy'nin MSTR hisseleri, gerçekleşmemiş Bitcoin zararlarının 23 milyar dolara yaklaşmasıyla düşüşünü sürdürüyor",
+    "summary": "Bitcoin'in 49.000 doların altına düşmesiyle Strategy hisseleri (MSTR) cuma günü 64,40 dolardan kapandı ve bu hafta yaklaşık yüzde 20 değer kaybetti.",
+    "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+    "published": "2026-12-04T22:13:31Z",
+    "importance": 4
    },
    {
     "title": "Standard Chartered, yapay zeka ve kuantum riskleri nedeniyle 2030'a kadar olan bitcoin fiyat hedeflerini yarı yarıya düşürdü",
@@ -40,27 +61,6 @@
     "summary": "Bitcoin'in kuantuma dayanıklı kriptografiye yönelik adımı madencilerden ve geliştiricilerden destek görüyor.",
     "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
     "published": "2026-12-04T16:28:51Z",
-    "importance": 4
-   },
-   {
-    "title": "Bitcoin düşüşünü sürdürüyor, yapay zeka hisselerindeki satış baskısı ve kuantum dirençli token'lar arasında 50.000 doları test ediyor",
-    "summary": "Bitcoin düşüşünü sürdürüyor, yapay zeka hisselerindeki satış baskısı ve kuantum dirençli token'lar arasında 50.000 doları test ediyor",
-    "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
-    "published": "2026-12-04T11:55:07Z",
-    "importance": 4
-   },
-   {
-    "title": "Bitcoin fiyatı, geliştiricilerin ocak ayında kuantum “önerileri” sunma sözü vermesiyle 50 bin dolara ulaştı",
-    "summary": "Bitcoin, Perşembe günü zincir üstü gerçekleşen kayıpların tüm zamanların en yüksek seviyesine çıkmasıyla Ağustos 2024’ten bu yana ilk kez 50.000 dolara geriledi.",
-    "url": "https://cointelegraph-tr.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals",
-    "published": "2026-12-04T10:54:21Z",
-    "importance": 4
-   },
-   {
-    "title": "Metaplanet bitcoin varlıklarının %15'ini satma kapısını aralıyor ve yıl sonu 100.000 BTC hedefinden vazgeçiyor",
-    "summary": "Metaplanet, 2026 sonuna kadar 100.000 BTC ve 2027'ye kadar 210,000 BTC biriktirme hedeflerini geri çekti.",
-    "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
-    "published": "2026-12-04T07:25:25Z",
     "importance": 4
    }
   ],
@@ -117,15 +117,6 @@
     "importance": 3
    }
   ],
-  "POL": [
-   {
-    "title": "Polygon, POL tokeni ücret almasa bile Base'e rakip ödemeler getiriyor",
-    "summary": "Polygon, POL tokeni hiçbir ücret almasa bile Base'e rakip ödemeler getiriyor",
-    "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
-    "published": "2026-12-03T13:45:02Z",
-    "importance": 3
-   }
-  ],
   "SKY": [
    {
     "title": "Sky kurucu ortağı likidite sıkışıklığının ardından vakıf direktörlüğünden istifa etti",
@@ -142,13 +133,6 @@
     "url": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
     "published": "2026-12-03T20:25:42Z",
     "importance": 4
-   },
-   {
-    "title": "Kripto ekipleri NSA uyarısının ardından kuantum savunmaları için takvim belirliyor",
-    "summary": "Solana, kuantuma dirençli kurtarma anahtarları için Mart 2027’yi hedeflerken Injective, NIST tarafından standartlaştırılmış kafes tabanlı kriptografiyi benimsemeyi planlıyor.",
-    "url": "https://cointelegraph-tr.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning",
-    "published": "2026-12-03T13:46:01Z",
-    "importance": 4
    }
   ],
   "STRK": [
@@ -158,6 +142,15 @@
     "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
     "published": "2026-12-03T16:30:00Z",
     "importance": 3
+   }
+  ],
+  "WLFI": [
+   {
+    "title": "Demokratlar, kripto kargaşasının ardından World Liberty Financial banka lisansının engellenmesi için baskı yapıyor",
+    "summary": "Demokratlar, Trump yönetiminin en üst düzey bankacılık düzenleyicisini World Liberty Financial'ın banka lisansını iptal etmeyi değerlendirmeye çağırıyor.",
+    "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+    "published": "2026-12-04T20:37:43Z",
+    "importance": 4
    }
   ],
   "XRP": [
@@ -376,7 +369,22 @@
   "https://cointelegraph-tr.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals": 1796412302.1793861,
   "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140": 1796412302.1793861,
   "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay": 1796412302.1793861,
-  "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff": 1796412302.1793861
+  "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff": 1796412302.1793861,
+  "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761": 1796436184.3690553,
+  "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says": 1796436184.3690553,
+  "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings": 1796436184.3690553,
+  "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan": 1796436184.3690553,
+  "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank": 1796436184.3690553,
+  "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750": 1796436184.3690553,
+  "https://cointelegraph-tr.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock": 1796436184.3690553,
+  "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739": 1796436184.3690553,
+  "https://cointelegraph-tr.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution": 1796436184.3690553,
+  "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740": 1796436184.3690553,
+  "https://cointelegraph-tr.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords": 1796436184.3690553,
+  "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714": 1796436184.3690553,
+  "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan": 1796436184.3690553,
+  "https://cointelegraph-tr.com/news/token-terminal-acquire-artemis-crypto-data-business": 1796436184.3690553,
+  "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668": 1796436184.3690553
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
