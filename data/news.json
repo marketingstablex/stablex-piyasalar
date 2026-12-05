@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:34:55Z",
+ "updated": "2026-12-05T18:56:46Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -109,15 +109,6 @@
     "summary": "Demokratlar, Trump yönetiminin en üst düzey bankacılık düzenleyicisini World Liberty Financial'ın banka lisansını iptal etmeyi değerlendirmeye çağırıyor.",
     "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
     "published": "2026-12-04T20:37:43Z",
-    "importance": 4
-   }
-  ],
-  "XRP": [
-   {
-    "title": "Ripple, ABD uyarısının ardından XRP Ledger'ın kuantum savunmalarını 2027 önceliği yapıyor",
-    "summary": "Ripple, ABD uyarısının ardından XRP Ledger'ın kuantum savunmalarını 2027 önceliği haline getiriyor.",
-    "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
-    "published": "2026-12-04T04:53:55Z",
     "importance": 4
    }
   ]
@@ -322,7 +313,13 @@
   "https://cointelegraph-tr.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud": 1796466895.7047267,
   "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto": 1796466895.7047267,
   "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718": 1796466895.7047267,
-  "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed": 1796466895.7047267
+  "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed": 1796466895.7047267,
+  "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat": 1796497006.4787636,
+  "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777": 1796497006.4787636,
+  "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar": 1796497006.4787636,
+  "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns": 1796497006.4787636,
+  "https://cointelegraph-tr.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security": 1796497006.4787636,
+  "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper": 1796497006.4787636
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
