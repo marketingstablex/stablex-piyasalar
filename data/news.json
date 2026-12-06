@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:46:24Z",
+ "updated": "2026-12-06T17:48:21Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -13,47 +13,14 @@
     "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
     "published": "2026-12-05T19:26:21Z",
     "importance": 4
-   },
+   }
+  ],
+  "ETH": [
    {
-    "title": "StanChart bitcoin fiyat hedeflerini düşürdü, Metaplanet 320 milyon dolarlık BTC satabilir ve dahası",
-    "summary": "Standard Chartered, 2030 yılına kadar olan bitcoin fiyat hedeflerini düşürürken, Metaplanet 320 milyon doların üzerinde bitcoin satabilir.",
-    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
-    "published": "2026-12-05T04:31:00Z",
-    "importance": 4
-   },
-   {
-    "title": "Bitcoin 42.000 doların altına düşerek kaldıraçlı yatırımcıları ve bitcoin destekli borçluları risk altında bıraktı",
-    "summary": "Bitcoin 42.000 doların altına düşerek kaldıraçlı yatırımcıları ve bitcoin destekli borçluları risk altında bıraktı.",
-    "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-    "published": "2026-12-05T02:11:09Z",
-    "importance": 4
-   },
-   {
-    "title": "Bitcoin’deki düşüş, Trump Media'nın Blockchain.com teminat çağrısını karşılamak için 25 milyon dolar göndermesine neden oldu: Reuters",
-    "summary": "Reuters'ın haberine göre Trump Media, Bitcoin destekli kredisi üzerindeki bir Blockchain.com teminat çağrısını karşılamak üzere 25 milyon dolar gönderdi.",
-    "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
-    "published": "2026-12-05T01:48:30Z",
-    "importance": 4
-   },
-   {
-    "title": "Maple Finance: Bitcoin sert düşerken sektör genelinde teminat çağrıları yapılıyor",
-    "summary": "Maple Finance: Bitcoin sert düşerken sektör genelinde teminat çağrıları yapılıyor",
-    "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
-    "published": "2026-12-05T01:33:03Z",
-    "importance": 4
-   },
-   {
-    "title": "BTC 48.000 dolara gerilerken Twenty One Capital, Metaplanet'i geride bırakarak en büyük ikinci Bitcoin hazinesi oldu",
-    "summary": "Twenty One, kasım ortasından bu yana dört alım gerçekleştirerek toplam 521,14 BTC edindi.",
-    "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
-    "published": "2026-12-04T22:50:41Z",
-    "importance": 4
-   },
-   {
-    "title": "Strategy'nin MSTR hisseleri, gerçekleşmemiş Bitcoin zararlarının 23 milyar dolara yaklaşmasıyla düşüşünü sürdürüyor",
-    "summary": "Bitcoin'in 49.000 doların altına düşmesiyle Strategy hisseleri (MSTR) cuma günü 64,40 dolardan kapandı ve bu hafta yaklaşık yüzde 20 değer kaybetti.",
-    "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
-    "published": "2026-12-04T22:13:31Z",
+    "title": "Ethereum Vakfı, yaygın kriptografinin zayıf olduğunu belirterek Tornado Cash kullanıcılarını fonlarını çekmeye çağırdı",
+    "summary": "Ethereum Vakfı, Tornado Cash kullanıcılarının önümüzdeki haftalarda fonlarını çekmesini istedi. Vakıf, normal ETH sahiplerinin herhangi bir işlem yapmasına gerek olmadığını belirtti.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+    "published": "2026-12-06T17:14:44Z",
     "importance": 4
    }
   ]
@@ -220,7 +187,10 @@
   "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper": 1796497006.4787636,
   "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786": 1796518512.6795864,
   "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781": 1796518512.6795864,
-  "https://cointelegraph-tr.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat": 1796546784.413903
+  "https://cointelegraph-tr.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat": 1796546784.413903,
+  "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811": 1796579301.4575157,
+  "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week": 1796579301.4575157,
+  "https://cointelegraph-tr.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank": 1796579301.4575157
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
