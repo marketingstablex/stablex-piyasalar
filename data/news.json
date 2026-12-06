@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:56:46Z",
+ "updated": "2026-12-06T00:55:12Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -15,11 +15,11 @@
     "importance": 5
    },
    {
-    "title": "Bitcoin ETF'leri 'en büyük teslimiyet gününde' hacim artarken 716 milyon dolar çıkış yaşadı",
-    "summary": "Bitcoin ETF'leri tarihlerinin en yüksek işlem günlerinden birine sahne olarak 10 milyar doların üzerinde hacim üretti.",
-    "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
-    "published": "2026-12-04T11:31:59Z",
-    "importance": 5
+    "title": "En erken kazılan bitcoin'lerden 414 milyon dolar bu hafta ilk kez hareket etmeye başladı",
+    "summary": "En erken kazılan bitcoin'lerden 414 milyon dolar değerindeki varlıklar bu hafta ilk kez hareket etmeye başladı. Uzmanlar, transferlerin çoğunun Bitcoin'in gizli yaratıcısı Satoshi Nakamoto'ya değil, erken dönemdeki tek bir madenciye ait olduğunu belirtti.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+    "published": "2026-12-05T19:26:21Z",
+    "importance": 4
    },
    {
     "title": "StanChart bitcoin fiyat hedeflerini düşürdü, Metaplanet 320 milyon dolarlık BTC satabilir ve dahası",
@@ -80,26 +80,10 @@
     "importance": 4
    },
    {
-    "title": "Ethereum’un bir sonraki kuantum sonrası testi 65.536 doğrulayıcıyı beklemeye alıyor",
-    "summary": "Geliştiriciler, ağın kuantuma dayanıklı anahtarlarla imzalanmış oyları ne kadar hızlı işleyebildiğini görmek amacıyla testi salı günü 182 düğümde başlatmayı hedefliyor.",
-    "url": "https://cointelegraph-tr.com/news/ethereums-next-post-quantum-test-validators-clock",
-    "published": "2026-12-04T07:17:55Z",
-    "importance": 4
-   },
-   {
     "title": "Ethereum kuantum güvenliğini ilk sıraya koyuyor, 2027 yükseltmesinin merkezindeki unsuru rafa kaldırıyor",
     "summary": "Ethereum kuantum güvenliğini ilk sıraya koyuyor, 2027 yükseltmesinin merkezindeki unsuru rafa kaldırıyor",
     "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
     "published": "2026-12-04T15:10:31Z",
-    "importance": 3
-   }
-  ],
-  "HYPE": [
-   {
-    "title": "Hyperliquid, ana blokzincirinin 'kuantum sonrası döneme geçmeye hazır' olduğunu söylüyor",
-    "summary": "Hyperliquid, ana blokzincirinin kuantum sonrası döneme geçmeye hazır konumda olduğunu belirtti.",
-    "url": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
-    "published": "2026-12-04T09:41:21Z",
     "importance": 3
    }
   ],
@@ -114,53 +98,6 @@
   ]
  },
  "seen": {
-  "https://cointelegraph-tr.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date": 1796166271.1860337,
-  "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation": 1796166271.1860337,
-  "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324": 1796166271.1860337,
-  "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317": 1796166271.1860337,
-  "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314": 1796166271.1860337,
-  "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193": 1796166271.1860337,
-  "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool": 1796166271.1860337,
-  "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257": 1796166271.1860337,
-  "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272": 1796166271.1860337,
-  "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement": 1796166271.1860337,
-  "https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271": 1796166271.1860337,
-  "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261": 1796166271.1860337,
-  "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting": 1796166271.1860337,
-  "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead": 1796166271.1860337,
-  "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243": 1796166271.1860337,
-  "https://www.theblock.co/news/web3/2026-12-01-moonpays-dflow-api-tokenized-stock-trading-solana-448231": 1796166271.1860337,
-  "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230": 1796166271.1860337,
-  "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme": 1796166271.1860337,
-  "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110": 1796166271.1860337,
-  "https://cointelegraph-tr.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone": 1796166271.1860337,
-  "https://cointelegraph-tr.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan": 1796166271.1860337,
-  "https://cointelegraph-tr.com/news/binance-explores-singapore-legal-route-recover-63b-hack": 1796166271.1860337,
-  "https://www.theblock.co/news/defi/2026-12-01-symbiotic-launches-merkle-adapter-446830": 1796166271.1860337,
-  "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe": 1796166271.1860337,
-  "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes": 1796166271.1860337,
-  "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november": 1796166271.1860337,
-  "https://cointelegraph-tr.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt": 1796166271.1860337,
-  "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218": 1796166271.1860337,
-  "https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213": 1796166271.1860337,
-  "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks": 1796166271.1860337,
-  "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed": 1796166271.1860337,
-  "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation": 1796166271.1860337,
-  "https://cointelegraph-tr.com/news/bitcoin-quantum-safe-proposal-2027-blockstream": 1796166271.1860337,
-  "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day": 1796166271.1860337,
-  "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months": 1796166271.1860337,
-  "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider": 1796166271.1860337,
-  "https://www.theblock.co/news/regulation/2026-12-01-las-vegas-businessman-sentenced-12-years-crypto-fraud-448207": 1796166271.1860337,
-  "https://cointelegraph-tr.com/markets/btc-etf-november-worst-month-6-2-billion-outflow": 1796166271.1860337,
-  "https://cointelegraph-tr.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales": 1796166271.1860337,
-  "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201": 1796166271.1860337,
-  "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical": 1796166271.1860337,
-  "https://www.theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189": 1796166271.1860337,
-  "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first": 1796166271.1860337,
-  "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656": 1796166271.1860337,
-  "https://cointelegraph-tr.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage": 1796166271.1860337,
-  "https://www.theblock.co/newsletters/the-daily/2026-11-30-bitcoin-ethereum-anthropic-democrats-world-liberty-more-crypto-news-448147": 1796166271.1860337,
-  "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc": 1796166271.1860337,
   "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011": 1796235019.0015004,
   "https://cointelegraph-tr.com/news/frozen-usd1-binance-hack-returned-exchange": 1796235019.0015004,
   "https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514": 1796235019.0015004,
@@ -319,7 +256,9 @@
   "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar": 1796497006.4787636,
   "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns": 1796497006.4787636,
   "https://cointelegraph-tr.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security": 1796497006.4787636,
-  "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper": 1796497006.4787636
+  "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper": 1796497006.4787636,
+  "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786": 1796518512.6795864,
+  "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781": 1796518512.6795864
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
