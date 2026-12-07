@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:48:21Z",
+ "updated": "2026-12-07T00:07:22Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -13,60 +13,26 @@
     "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
     "published": "2026-12-05T19:26:21Z",
     "importance": 4
+   },
+   {
+    "title": "Saylor, Bitcoin'in kuantum tehditlerine karşı güvenli kaldığını belirtti ve BTC alımına işaret etti",
+    "summary": "Saylor, Bitcoin'in kriptografisinin kuantum tehditlerine karşı güvenli kaldığını ifade etti ve isteğe bağlı bir \"Kuantum Geçişi\"ni destekleyerek daha fazla BTC alımına işaret etti.",
+    "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+    "published": "2026-12-06T22:39:01Z",
+    "importance": 3
    }
   ],
   "ETH": [
    {
-    "title": "Ethereum Vakfı, yaygın kriptografinin zayıf olduğunu belirterek Tornado Cash kullanıcılarını fonlarını çekmeye çağırdı",
-    "summary": "Ethereum Vakfı, Tornado Cash kullanıcılarının önümüzdeki haftalarda fonlarını çekmesini istedi. Vakıf, normal ETH sahiplerinin herhangi bir işlem yapmasına gerek olmadığını belirtti.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
-    "published": "2026-12-06T17:14:44Z",
+    "title": "Vitalik Buterin, Ethereum doğrulayıcılarının arkasındaki kriptografinin güvenli olmadığını söyledi",
+    "summary": "Buterin, fısıltı ağlarının, çoğu kripto imzasının arkasındaki matematik olan eliptik eğrilerin \"önemli ölçüde zayıflatıldığına\" işaret ettiğini belirtti.",
+    "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+    "published": "2026-12-06T20:13:40Z",
     "importance": 4
    }
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011": 1796235019.0015004,
-  "https://cointelegraph-tr.com/news/frozen-usd1-binance-hack-returned-exchange": 1796235019.0015004,
-  "https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514": 1796235019.0015004,
-  "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open": 1796235019.0015004,
-  "https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510": 1796235019.0015004,
-  "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45": 1796235019.0015004,
-  "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba": 1796235019.0015004,
-  "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street": 1796235019.0015004,
-  "https://www.theblock.co/news/markets/2026-12-02-bitmine-tom-lee-first-open-market-bmnr-buy-16-months-449036": 1796235019.0015004,
-  "https://www.theblock.co/news/regulation/2026-12-02-fbi-warns-fake-european-vcs-are-targeting-us-startups-in-crypto-theft-scheme-449026": 1796235019.0015004,
-  "https://www.theblock.co/learn/campus/nfts-and-gaming-explained-445490": 1796235019.0015004,
-  "https://www.theblock.co/news/business/2026-12-02-stonex-raises-hut-8-price-target-183-on-7-2-billion-ai-data-center-lease-449025": 1796235019.0015004,
-  "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status": 1796235019.0015004,
-  "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs": 1796235019.0015004,
-  "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet": 1796235019.0015004,
-  "https://www.theblock.co/news/markets/2026-12-02-bitcoin-could-trade-between-60000-and-90000-in-2027-coinshares-says-as-analysts-flag-recovery-hurdles-449016": 1796235019.0015004,
-  "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise": 1796235019.0015004,
-  "https://cointelegraph-tr.com/news/french-crypto-adoption-amf-study-2026": 1796235019.0015004,
-  "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize": 1796235019.0015004,
-  "https://cointelegraph-tr.com/news/dutch-police-sentenced-six-months-stealing-crypto": 1796235019.0015004,
-  "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one": 1796235019.0015004,
-  "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades": 1796235019.0015004,
-  "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs": 1796235019.0015004,
-  "https://cointelegraph-tr.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant": 1796235019.0015004,
-  "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003": 1796235019.0015004,
-  "https://cointelegraph-tr.com/news/occ-trump-usd1-world-liberty-scrutiny": 1796235019.0015004,
-  "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999": 1796235019.0015004,
-  "https://cointelegraph-tr.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95": 1796235019.0015004,
-  "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992": 1796235019.0015004,
-  "https://cointelegraph-tr.com/markets/btc-etf-outflow-streak-near-record-25-losses": 1796235019.0015004,
-  "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop": 1796235019.0015004,
-  "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21": 1796235019.0015004,
-  "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986": 1796235019.0015004,
-  "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments": 1796235019.0015004,
-  "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish": 1796235019.0015004,
-  "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336": 1796235019.0015004,
-  "https://cointelegraph-tr.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s": 1796235019.0015004,
-  "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound": 1796235019.0015004,
-  "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks": 1796235019.0015004,
-  "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630": 1796235019.0015004,
-  "https://cointelegraph-tr.com/news/warren-buffett-billionaire-investor-dies-at-96": 1796235019.0015004,
   "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets": 1796327785.883158,
   "https://cointelegraph-tr.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12": 1796327785.883158,
   "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700": 1796327785.883158,
@@ -190,7 +156,11 @@
   "https://cointelegraph-tr.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat": 1796546784.413903,
   "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811": 1796579301.4575157,
   "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week": 1796579301.4575157,
-  "https://cointelegraph-tr.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank": 1796579301.4575157
+  "https://cointelegraph-tr.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank": 1796579301.4575157,
+  "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824": 1796602042.1730063,
+  "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823": 1796602042.1730063,
+  "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816": 1796602042.1730063,
+  "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto": 1796602042.1730063
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
