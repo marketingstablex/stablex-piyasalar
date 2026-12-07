@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:07:22Z",
+ "updated": "2026-12-07T08:53:01Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -8,10 +8,10 @@
  "bySymbol": {
   "BTC": [
    {
-    "title": "En erken kazılan bitcoin'lerden 414 milyon dolar bu hafta ilk kez hareket etmeye başladı",
-    "summary": "En erken kazılan bitcoin'lerden 414 milyon dolar değerindeki varlıklar bu hafta ilk kez hareket etmeye başladı. Uzmanlar, transferlerin çoğunun Bitcoin'in gizli yaratıcısı Satoshi Nakamoto'ya değil, erken dönemdeki tek bir madenciye ait olduğunu belirtti.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
-    "published": "2026-12-05T19:26:21Z",
+    "title": "Spot Bitcoin ETF'leri, rekor seviyedeki ikinci en büyük haftalık çıkışla 1,8 milyar dolar kaybetti",
+    "summary": "Spot Bitcoin ETF'leri, şubat 2025'in son haftasında kaydedilen 2,6 milyar dolarlık net çıkışın ardından tarihin en büyük ikinci haftalık çıkışını yaşayarak 1,8 milyar dolar kaybetti.",
+    "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+    "published": "2026-12-07T06:11:51Z",
     "importance": 4
    },
    {
@@ -160,7 +160,10 @@
   "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824": 1796602042.1730063,
   "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823": 1796602042.1730063,
   "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816": 1796602042.1730063,
-  "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto": 1796602042.1730063
+  "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto": 1796602042.1730063,
+  "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864": 1796633581.670343,
+  "https://cointelegraph-tr.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters": 1796633581.670343,
+  "https://cointelegraph-tr.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says": 1796633581.670343
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
