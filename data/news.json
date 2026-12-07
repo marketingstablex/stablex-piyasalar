@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:53:01Z",
+ "updated": "2026-12-07T22:45:34Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -8,6 +8,20 @@
  "bySymbol": {
   "BTC": [
    {
+    "title": "BlackRock ve Fidelity, Bitcoin'ı kuantum saldırılarından koruma planını destekliyor",
+    "summary": "Bitcoin Güvenlik Konsorsiyumu'nun dokuz üyesi, Bitcoin ağında kuantum sonrası imzaların uygulanmasına yardımcı olmak için kaynak tahsis etme sözü verdi.",
+    "url": "https://cointelegraph-tr.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack",
+    "published": "2026-12-07T19:56:18Z",
+    "importance": 4
+   },
+   {
+    "title": "Strategy, Gerçekleşmemiş 24 Milyar Dolarlık Zarara Rağmen 500 Bitcoin Satın Aldı",
+    "summary": "Strategy’nin Bitcoin varlıkları 853.000 BTC’ye yükseldi. Şirket, adi hisse satışlarından elde ettiği gelirlerin büyük bölümünü imtiyazlı hisse geri alımlarına ayırdı.",
+    "url": "https://cointelegraph-tr.com/news/strategy-buy-500-bitcoin-unrealized-losses",
+    "published": "2026-12-07T13:29:45Z",
+    "importance": 4
+   },
+   {
     "title": "Spot Bitcoin ETF'leri, rekor seviyedeki ikinci en büyük haftalık çıkışla 1,8 milyar dolar kaybetti",
     "summary": "Spot Bitcoin ETF'leri, şubat 2025'in son haftasında kaydedilen 2,6 milyar dolarlık net çıkışın ardından tarihin en büyük ikinci haftalık çıkışını yaşayarak 1,8 milyar dolar kaybetti.",
     "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
@@ -15,11 +29,32 @@
     "importance": 4
    },
    {
-    "title": "Saylor, Bitcoin'in kuantum tehditlerine karşı güvenli kaldığını belirtti ve BTC alımına işaret etti",
-    "summary": "Saylor, Bitcoin'in kriptografisinin kuantum tehditlerine karşı güvenli kaldığını ifade etti ve isteğe bağlı bir \"Kuantum Geçişi\"ni destekleyerek daha fazla BTC alımına işaret etti.",
-    "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
-    "published": "2026-12-06T22:39:01Z",
+    "title": "Bitcoin hazine şirketi Empery Digital, yapay zeka yatırımlarına öncelik vermek için kalan BTC'lerini sattı",
+    "summary": "Empery Digital, mevcut ve potansiyel yapay zeka veri merkezi yatırımlarını finanse etmek amacıyla geçen hafta kalan bitcoin'lerini sattı.",
+    "url": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139",
+    "published": "2026-12-07T19:33:03Z",
     "importance": 3
+   },
+   {
+    "title": "Strive, 35 Milyon Dolar Karşılığında 758 BTC Daha Aldı",
+    "summary": "Strive geçen hafta 758 BTC ekleyerek toplam bitcoin varlığını 44.210 BTC'ye çıkardı.",
+    "url": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
+    "published": "2026-12-07T16:30:15Z",
+    "importance": 3
+   },
+   {
+    "title": "Elon Musk, Tesla-SpaceX Birleşme Görüşmelerinin Sona Erdiğini Belirtti",
+    "summary": "Elon Musk, Bitcoin'in kriptografisini yükseltmek için yeterli zamana sahip olduğunu ifade etti ve 5 ila 10 yıl içinde evrensel epik gelir öngörüsünde bulundu.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
+    "published": "2026-12-07T15:38:54Z",
+    "importance": 3
+   },
+   {
+    "title": "Bugün Kriptoda Yaşananlar",
+    "summary": "Bitcoin fiyatını, blokzinciri, DeFi'yi, Web3'ü ve kripto düzenlemelerini etkileyen günlük trendler ve olaylarla ilgili son haberler yer alıyor.",
+    "url": "https://cointelegraph-tr.com/news/what-happened-in-crypto-today",
+    "published": "2026-12-07T14:10:09Z",
+    "importance": 2
    }
   ],
   "ETH": [
@@ -29,58 +64,26 @@
     "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
     "published": "2026-12-06T20:13:40Z",
     "importance": 4
+   },
+   {
+    "title": "Tom Lee, Yapay Zeka ve Kuantum Korkularından Kaynaklanan Kripto Satışlarını Eleştirdi",
+    "summary": "Bitmine 8.623 ETH satın alarak hazinesini 6,1 milyon ETH'ye ulaştırırken, Tom Lee kuantum ile ilgili piyasa satışlarını eleştirdi.",
+    "url": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
+    "published": "2026-12-07T14:56:59Z",
+    "importance": 3
+   }
+  ],
+  "SOL": [
+   {
+    "title": "DeFi Development, DFDV hisseleri düşerken Solana alım serisini 13 haftaya çıkardı",
+    "summary": "DeFi Development yaklaşık 4.918 SOL ekleyerek varlıklarını 2,63 milyon SOL'e yükseltti ve art arda 13. haftasında da alım yaparken, DFDV hisseleri yıl başından bu yana %60 düştü.",
+    "url": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
+    "published": "2026-12-07T18:40:03Z",
+    "importance": 3
    }
   ]
  },
  "seen": {
-  "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets": 1796327785.883158,
-  "https://cointelegraph-tr.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12": 1796327785.883158,
-  "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700": 1796327785.883158,
-  "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709": 1796327785.883158,
-  "https://cointelegraph-tr.com/news/who-gets-paid-when-stablecoins-reach-jamaica": 1796327785.883158,
-  "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk": 1796327785.883158,
-  "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655": 1796327785.883158,
-  "https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690": 1796327785.883158,
-  "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-03-tokenized-gold-keeps-adding-ounces-price-falls-448304": 1796327785.883158,
-  "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did": 1796327785.883158,
-  "https://www.theblock.co/news/business/2026-12-03-william-blair-initiates-figure-technology-figr-outperform-35-target-449670": 1796327785.883158,
-  "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says": 1796327785.883158,
-  "https://www.theblock.co/news/ecosystems/2026-12-03-blackrock-says-blockchain-adoption-alone-does-not-guarantee-value-for-native-crypto-assets-449667": 1796327785.883158,
-  "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656": 1796327785.883158,
-  "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027": 1796327785.883158,
-  "https://cointelegraph-tr.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis": 1796327785.883158,
-  "https://www.theblock.co/news/business/2026-12-03-wintermute-joins-alpaca-network-to-mint-and-redeem-tokenized-us-equities-24-7-449634": 1796327785.883158,
-  "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643": 1796327785.883158,
-  "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight": 1796327785.883158,
-  "https://cointelegraph-tr.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning": 1796327785.883158,
-  "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees": 1796327785.883158,
-  "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1796327785.883158,
-  "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead": 1796327785.883158,
-  "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627": 1796327785.883158,
-  "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift": 1796327785.883158,
-  "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears": 1796327785.883158,
-  "https://cointelegraph-tr.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns": 1796327785.883158,
-  "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time": 1796327785.883158,
-  "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619": 1796327785.883158,
-  "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614": 1796327785.883158,
-  "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000": 1796327785.883158,
-  "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto": 1796327785.883158,
-  "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608": 1796327785.883158,
-  "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years": 1796327785.883158,
-  "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk": 1796327785.883158,
-  "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605": 1796327785.883158,
-  "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work": 1796327785.883158,
-  "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces": 1796327785.883158,
-  "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566": 1796327785.883158,
-  "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan": 1796327785.883158,
-  "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress": 1796327785.883158,
-  "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying": 1796327785.883158,
-  "https://cointelegraph-tr.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts": 1796327785.883158,
-  "https://cointelegraph-tr.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m": 1796327785.883158,
-  "https://cointelegraph-tr.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares": 1796327785.883158,
-  "https://cointelegraph-tr.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs": 1796327785.883158,
-  "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554": 1796327785.883158,
-  "https://cointelegraph-tr.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report": 1796327785.883158,
   "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum": 1796379199.892472,
   "https://cointelegraph-tr.com/news/hardware-wallet-implants-source-mark-karpeles": 1796379199.892472,
   "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130": 1796379199.892472,
@@ -163,7 +166,27 @@
   "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto": 1796602042.1730063,
   "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864": 1796633581.670343,
   "https://cointelegraph-tr.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters": 1796633581.670343,
-  "https://cointelegraph-tr.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says": 1796633581.670343
+  "https://cointelegraph-tr.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says": 1796633581.670343,
+  "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152": 1796683534.8360002,
+  "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159": 1796683534.8360002,
+  "https://cointelegraph-tr.com/news/kalshi-supreme-court-new-jersey-sports-betting-case": 1796683534.8360002,
+  "https://cointelegraph-tr.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack": 1796683534.8360002,
+  "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139": 1796683534.8360002,
+  "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134": 1796683534.8360002,
+  "https://cointelegraph-tr.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures": 1796683534.8360002,
+  "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118": 1796683534.8360002,
+  "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115": 1796683534.8360002,
+  "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113": 1796683534.8360002,
+  "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105": 1796683534.8360002,
+  "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927": 1796683534.8360002,
+  "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1796683534.8360002,
+  "https://cointelegraph-tr.com/news/uk-project-athena-accelerate-financial-markets-tokenization": 1796683534.8360002,
+  "https://cointelegraph-tr.com/news/strategy-buy-500-bitcoin-unrealized-losses": 1796683534.8360002,
+  "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894": 1796683534.8360002,
+  "https://cointelegraph-tr.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy": 1796683534.8360002,
+  "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886": 1796683534.8360002,
+  "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877": 1796683534.8360002,
+  "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872": 1796683534.8360002
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
