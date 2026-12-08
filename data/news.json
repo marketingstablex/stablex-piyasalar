@@ -1,24 +1,26 @@
 {
- "updated": "2026-12-08T08:08:10Z",
+ "updated": "2026-12-08T20:48:59Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
   "theblock.co"
  ],
  "bySymbol": {
+  "APE": [
+   {
+    "title": "ApeChain, 9,9 milyon dolarlık istismar ve OpenAI güvenlik kontrollerinin ardından yeniden başlatılmayı planlıyor",
+    "summary": "Yuga Labs, bir yamanın ilk testleri geçtiğini ve ApeChain’in planlanan yeniden başlatılmasından önce harici incelemeden geçtiğini açıkladı. Bu açıklama, 9,9 milyon dolarlık istismardan bir hafta sonra geldi.",
+    "url": "https://cointelegraph-tr.com/news/apechain-restart-following-ai-cybersecurity-checks",
+    "published": "2026-12-08T11:00:47Z",
+    "importance": 3
+   }
+  ],
   "BTC": [
    {
-    "title": "Bitcoin ETF’leri kuantum yükseltmesi sırasında itfaları karşılayabilir mi?",
-    "summary": "BlackRock’un Bitcoin ETF’si ayni itfalar yoluyla 2,04 milyar dolar değerinde BTC teslim etti. Gelecekteki olası bir itfa, kuantuma dirençli adreslere geçiş süreciyle aynı döneme denk gelebilir.",
-    "url": "https://cointelegraph-tr.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade",
-    "published": "2026-12-08T05:57:10Z",
-    "importance": 4
-   },
-   {
-    "title": "Bitcoin geliştiricileri, Bitcoin’ın kriptografisini yükseltmek için üst düzey tasarım önerdi",
-    "summary": "Öneri kapsamında iki yeni imza şeması sunulacak ve ilgili eliptik eğrinin kırılması durumunda bunlardan birini devre dışı bırakacak bir 'tripwire' mekanizması eklenecek.",
-    "url": "https://cointelegraph-tr.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography",
-    "published": "2026-12-08T04:57:35Z",
+    "title": "Kuantum bilgisayarlar imzaları taklit edebiliyorsa Bitcoin eski anahtarlara saygı göstermeli mi?",
+    "summary": "BlackRock, Fidelity Digital Assets ve Coinbase, Bitcoin harcamak için kuantuma dayanıklı bir yöntemi destekliyor. Bu yönteme hiç geçmeyen coinleri kimin harcayabileceği tartışılıyor.",
+    "url": "https://cointelegraph-tr.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures",
+    "published": "2026-12-08T15:43:28Z",
     "importance": 4
    },
    {
@@ -26,13 +28,6 @@
     "summary": "Strategy’nin Bitcoin varlıkları 853.000 BTC’ye yükseldi. Şirket, adi hisse satışlarından elde ettiği gelirlerin büyük bölümünü imtiyazlı hisse geri alımlarına ayırdı.",
     "url": "https://cointelegraph-tr.com/news/strategy-buy-500-bitcoin-unrealized-losses",
     "published": "2026-12-07T13:29:45Z",
-    "importance": 4
-   },
-   {
-    "title": "Spot Bitcoin ETF'leri, rekor seviyedeki ikinci en büyük haftalık çıkışla 1,8 milyar dolar kaybetti",
-    "summary": "Spot Bitcoin ETF'leri, şubat 2025'in son haftasında kaydedilen 2,6 milyar dolarlık net çıkışın ardından tarihin en büyük ikinci haftalık çıkışını yaşayarak 1,8 milyar dolar kaybetti.",
-    "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
-    "published": "2026-12-07T06:11:51Z",
     "importance": 4
    },
    {
@@ -66,11 +61,11 @@
   ],
   "ETH": [
    {
-    "title": "Vitalik Buterin, Ethereum doğrulayıcılarının arkasındaki kriptografinin güvenli olmadığını söyledi",
-    "summary": "Buterin, fısıltı ağlarının, çoğu kripto imzasının arkasındaki matematik olan eliptik eğrilerin \"önemli ölçüde zayıflatıldığına\" işaret ettiğini belirtti.",
-    "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
-    "published": "2026-12-06T20:13:40Z",
-    "importance": 4
+    "title": "Qivalis, Ethereum üzerinde euro stablecoin’ini seçili ortaklarla kullanıma sunuyor",
+    "summary": "Ortaklar EURqi’yi sistemlerine entegre edebilirken Qivalis, 2027’nin başında planlanan halka açık listelemeler öncesinde ihraç ve itfa süreçlerini test ediyor.",
+    "url": "https://cointelegraph-tr.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners",
+    "published": "2026-12-08T12:33:11Z",
+    "importance": 3
    },
    {
     "title": "Tornado Cash, Ethereum’ın kriptografi uyarısının ardından 44 milyon dolar kaybetti",
@@ -89,60 +84,56 @@
   ],
   "SOL": [
    {
+    "title": "Anza CEO'suna göre Solana, kuantum sonrası güvenlik hedeflerini geride bırakma yolunda",
+    "summary": "Anza CEO'su Brennan Watt, Solana'nın kuantum dirençli yükseltmeler için belirlediği 2027 hedeflerinin muhafazakar kalabileceğini belirtti.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
+    "published": "2026-12-08T18:56:21Z",
+    "importance": 3
+   },
+   {
     "title": "DeFi Development, DFDV hisseleri düşerken Solana alım serisini 13 haftaya çıkardı",
     "summary": "DeFi Development yaklaşık 4.918 SOL ekleyerek varlıklarını 2,63 milyon SOL'e yükseltti ve art arda 13. haftasında da alım yaparken, DFDV hisseleri yıl başından bu yana %60 düştü.",
     "url": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
     "published": "2026-12-07T18:40:03Z",
     "importance": 3
+   },
+   {
+    "title": "Solana tabanlı tahmin piyasaları platformu Proto, 10 kata kadar kaldıraç sunmak için 5 milyon dolar yatırım aldı",
+    "summary": "Proto'nun ilk piyasaları, Nvidia'nın veri merkezi geliri ve SpaceX'in Starlink geliri gibi şirket metriklerine odaklanıyor.",
+    "url": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
+    "published": "2026-12-08T18:09:18Z",
+    "importance": 2
+   }
+  ],
+  "USDC": [
+   {
+    "title": "SEC, kripto için aracı-kurum saklama ve sermaye kuralları önerdi ve %20'lik bir kesinti testi belirledi",
+    "summary": "SEC, aracı-kurum finansal sorumluluk kurallarını kripto varlıklara genişletmeyi önerdi. Öneri, kripto emtiaları için %20'lik ve ödeme stablecoin'leri için %2'lik bir kesinti testi içeriyor.",
+    "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+    "published": "2026-12-08T16:18:00Z",
+    "importance": 4
+   }
+  ],
+  "USDT": [
+   {
+    "title": "SEC, kripto için aracı-kurum saklama ve sermaye kuralları önerdi ve %20'lik bir kesinti testi belirledi",
+    "summary": "SEC, aracı-kurum finansal sorumluluk kurallarını kripto varlıklara genişletmeyi önerdi. Öneri, kripto emtiaları için %20'lik ve ödeme stablecoin'leri için %2'lik bir kesinti testi içeriyor.",
+    "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+    "published": "2026-12-08T16:18:00Z",
+    "importance": 4
+   }
+  ],
+  "WLFI": [
+   {
+    "title": "Rapora göre SEC, Trump destekli World Liberty Financial hakkındaki soruşturmayı göreve başladıktan haftalar sonra kapattı",
+    "summary": "ABD Menkul Kıymetler ve Borsa Komisyonu (SEC), Başkan Donald Trump'ın ikinci dönemi için göreve başlamasından sadece birkaç hafta sonra World Liberty Financial hakkındaki soruşturmayı kapattı.",
+    "url": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
+    "published": "2026-12-08T17:21:09Z",
+    "importance": 3
    }
   ]
  },
  "seen": {
-  "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum": 1796379199.892472,
-  "https://cointelegraph-tr.com/news/hardware-wallet-implants-source-mark-karpeles": 1796379199.892472,
-  "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130": 1796379199.892472,
-  "https://cointelegraph-tr.com/news/ethereums-next-post-quantum-test-validators-clock": 1796379199.892472,
-  "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold": 1796379199.892472,
-  "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning": 1796379199.892472,
-  "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758": 1796379199.892472,
-  "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning": 1796379199.892472,
-  "https://cointelegraph-tr.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode": 1796379199.892472,
-  "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target": 1796379199.892472,
-  "https://cointelegraph-tr.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs": 1796379199.892472,
-  "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720": 1796379199.892472,
-  "https://cointelegraph-tr.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles": 1796379199.892472,
-  "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027": 1796379199.892472,
-  "https://cointelegraph-tr.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades": 1796379199.892472,
-  "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739": 1796379199.892472,
-  "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707": 1796379199.892472,
-  "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724": 1796379199.892472,
-  "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679": 1796412302.1793861,
-  "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663": 1796412302.1793861,
-  "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest": 1796412302.1793861,
-  "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651": 1796412302.1793861,
-  "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years": 1796412302.1793861,
-  "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176": 1796412302.1793861,
-  "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629": 1796412302.1793861,
-  "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625": 1796412302.1793861,
-  "https://cointelegraph-tr.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test": 1796412302.1793861,
-  "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181": 1796412302.1793861,
-  "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade": 1796412302.1793861,
-  "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165": 1796412302.1793861,
-  "https://cointelegraph-tr.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027": 1796412302.1793861,
-  "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4": 1796412302.1793861,
-  "https://cointelegraph-tr.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual": 1796412302.1793861,
-  "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156": 1796412302.1793861,
-  "https://cointelegraph-tr.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy": 1796412302.1793861,
-  "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data": 1796412302.1793861,
-  "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally": 1796412302.1793861,
-  "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147": 1796412302.1793861,
-  "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift": 1796412302.1793861,
-  "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months": 1796412302.1793861,
-  "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff": 1796412302.1793861,
-  "https://cointelegraph-tr.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals": 1796412302.1793861,
-  "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140": 1796412302.1793861,
-  "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay": 1796412302.1793861,
-  "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff": 1796412302.1793861,
   "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761": 1796436184.3690553,
   "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says": 1796436184.3690553,
   "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings": 1796436184.3690553,
@@ -208,7 +199,22 @@
   "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185": 1796717290.0896027,
   "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186": 1796717290.0896027,
   "https://cointelegraph-tr.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography": 1796717290.0896027,
-  "https://cointelegraph-tr.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning": 1796717290.0896027
+  "https://cointelegraph-tr.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning": 1796717290.0896027,
+  "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607": 1796762939.2323484,
+  "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592": 1796762939.2323484,
+  "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564": 1796762939.2323484,
+  "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576": 1796762939.2323484,
+  "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566": 1796762939.2323484,
+  "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502": 1796762939.2323484,
+  "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551": 1796762939.2323484,
+  "https://cointelegraph-tr.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures": 1796762939.2323484,
+  "https://cointelegraph-tr.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners": 1796762939.2323484,
+  "https://cointelegraph-tr.com/news/apechain-restart-following-ai-cybersecurity-checks": 1796762939.2323484,
+  "https://cointelegraph-tr.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors": 1796762939.2323484,
+  "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236": 1796762939.2323484,
+  "https://cointelegraph-tr.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin": 1796762939.2323484,
+  "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229": 1796762939.2323484,
+  "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224": 1796762939.2323484
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
