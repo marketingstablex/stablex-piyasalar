@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:48:59Z",
+ "updated": "2026-12-09T05:36:49Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -17,6 +17,27 @@
   ],
   "BTC": [
    {
+    "title": "Anthropic, Claude'un kriptografi kıran çalışmalar yapmasını yasakladı ve Bitcoin geliştiricileri kuantum sonrası planı açıkladı",
+    "summary": "Anthropic, Claude yapay zeka modelinin yeni kriptografi kırma yöntemleri geliştirmek için kullanılmasını yasakladı. Ayrıca Bitcoin geliştiricileri kuantum sonrası yükseltme planlarının hatlarını belirledi.",
+    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
+    "published": "2026-12-09T05:25:00Z",
+    "importance": 4
+   },
+   {
+    "title": "GameStop, 3.858 BTC'yi coin başına 85.200 dolardan satarak bitcoin hazinesini boşalttı",
+    "summary": "Video oyunu perakendecisi, 31 Ekim'de sona eren çeyrekte tüm bitcoin hazinesini tasfiye etti. Yaklaşık 3.858 adet BTC'yi coin başına 85.200 dolardan toplam 328,7 milyon dolara sattı.",
+    "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
+    "published": "2026-12-09T04:14:28Z",
+    "importance": 4
+   },
+   {
+    "title": "Strategy, Mizuho'ya göre Bitcoin kuantum yükseltmesinin 2027 ortalarına kadar sürebileceğini belirtti",
+    "summary": "Strategy CEO'su, Mizuho'ya Bitcoin kuantum düzeltmesinin haftalar içinde kabul edilebileceğini ancak borsa ve cüzdanların taşınmasının en iyi ihtimalle 2027'nin ikinci çeyreğine kadar sürebileceğini aktardı.",
+    "url": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+    "published": "2026-12-08T22:16:53Z",
+    "importance": 4
+   },
+   {
     "title": "Kuantum bilgisayarlar imzaları taklit edebiliyorsa Bitcoin eski anahtarlara saygı göstermeli mi?",
     "summary": "BlackRock, Fidelity Digital Assets ve Coinbase, Bitcoin harcamak için kuantuma dayanıklı bir yöntemi destekliyor. Bu yönteme hiç geçmeyen coinleri kimin harcayabileceği tartışılıyor.",
     "url": "https://cointelegraph-tr.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures",
@@ -24,11 +45,25 @@
     "importance": 4
    },
    {
-    "title": "Strategy, Gerçekleşmemiş 24 Milyar Dolarlık Zarara Rağmen 500 Bitcoin Satın Aldı",
-    "summary": "Strategy’nin Bitcoin varlıkları 853.000 BTC’ye yükseldi. Şirket, adi hisse satışlarından elde ettiği gelirlerin büyük bölümünü imtiyazlı hisse geri alımlarına ayırdı.",
-    "url": "https://cointelegraph-tr.com/news/strategy-buy-500-bitcoin-unrealized-losses",
-    "published": "2026-12-07T13:29:45Z",
+    "title": "Daha yüksek faiz oranları yapay zekaya, altına ve Bitcoin’e zarar verecek: Alice Liu",
+    "summary": "CoinMarketCap’ten Alice Liu, yüksek faiz oranlarının yapay zeka şirketlerini sıkıştırabileceğini ve altını baskılayabileceğini söylerken, alıcıların Bitcoin ETF’lerine dönmesini bekliyor.",
+    "url": "https://cointelegraph-tr.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu",
+    "published": "2026-12-08T13:30:00Z",
     "importance": 4
+   },
+   {
+    "title": "Analistler bitcoin görünümü konusunda bölünmüş durumda: Yıl sonu ralli umutları, daha fazla kayıp uyarılarıyla karşılaşıyor",
+    "summary": "Glassnode'a göre Bitcoin sahiplerinin net kağıt zararları, Fed faiz kararı ve ABD enflasyon verileri öncesinde 177 milyar dolarlık rekor seviyeye ulaştı.",
+    "url": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+    "published": "2026-12-08T13:10:21Z",
+    "importance": 4
+   },
+   {
+    "title": "Ethena, Tether'in yatırım planları kapsamında Bitcoin, Ether ve altın karşılığında USDT ödünç verecek",
+    "summary": "Tether, DeFi protokolünün kurumsal borçlular için USDT destekli bir borç verme işi hazırlamasıyla birlikte Ethena'ya yatırım yapmayı planlıyor.",
+    "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+    "published": "2026-12-08T14:43:16Z",
+    "importance": 3
    },
    {
     "title": "Ionic Digital, veri merkezi hamlesini finanse etmek için kalan Bitcoin’lerini 175 milyon dolara sattı",
@@ -36,30 +71,32 @@
     "url": "https://cointelegraph-tr.com/news/ionic-digital-sells-bitcoin-data-center-push",
     "published": "2026-12-08T07:43:49Z",
     "importance": 3
-   },
+   }
+  ],
+  "ENA": [
    {
-    "title": "Bir Bitcoin madencisi 879 milyon dolar değerinde BTC taşıdıktan sonra durdu: zincir üstü analistler",
-    "summary": "Analistler, bir eski dönem madencisinin varlıklarını kuantum tehditlerine karşı korumak amacıyla bitcoin'leri eski adreslerden yeni adreslere taşıdığını belirtiyor.",
-    "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
-    "published": "2026-12-08T07:38:25Z",
-    "importance": 3
-   },
-   {
-    "title": "Bitcoin hazine şirketi Empery Digital, yapay zeka yatırımlarına öncelik vermek için kalan BTC'lerini sattı",
-    "summary": "Empery Digital, mevcut ve potansiyel yapay zeka veri merkezi yatırımlarını finanse etmek amacıyla geçen hafta kalan bitcoin'lerini sattı.",
-    "url": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139",
-    "published": "2026-12-07T19:33:03Z",
-    "importance": 3
-   },
-   {
-    "title": "Strive, 35 Milyon Dolar Karşılığında 758 BTC Daha Aldı",
-    "summary": "Strive geçen hafta 758 BTC ekleyerek toplam bitcoin varlığını 44.210 BTC'ye çıkardı.",
-    "url": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
-    "published": "2026-12-07T16:30:15Z",
+    "title": "Ethena, Tether'in yatırım planları kapsamında Bitcoin, Ether ve altın karşılığında USDT ödünç verecek",
+    "summary": "Tether, DeFi protokolünün kurumsal borçlular için USDT destekli bir borç verme işi hazırlamasıyla birlikte Ethena'ya yatırım yapmayı planlıyor.",
+    "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+    "published": "2026-12-08T14:43:16Z",
     "importance": 3
    }
   ],
   "ETH": [
+   {
+    "title": "Circle, bir yazım hatası nedeniyle kaybedilen 1 milyon dolarlık USDC'yi kurtarma girişimini engelledi",
+    "summary": "CelaCare'in kimsenin kontrol etmediğini iddia ettiği bir Ethereum adresinde bulunan USDC, dokunulmazlığını koruyor.",
+    "url": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+    "published": "2026-12-08T22:04:15Z",
+    "importance": 3
+   },
+   {
+    "title": "Ethena, Tether'in yatırım planları kapsamında Bitcoin, Ether ve altın karşılığında USDT ödünç verecek",
+    "summary": "Tether, DeFi protokolünün kurumsal borçlular için USDT destekli bir borç verme işi hazırlamasıyla birlikte Ethena'ya yatırım yapmayı planlıyor.",
+    "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+    "published": "2026-12-08T14:43:16Z",
+    "importance": 3
+   },
    {
     "title": "Qivalis, Ethereum üzerinde euro stablecoin’ini seçili ortaklarla kullanıma sunuyor",
     "summary": "Ortaklar EURqi’yi sistemlerine entegre edebilirken Qivalis, 2027’nin başında planlanan halka açık listelemeler öncesinde ihraç ve itfa süreçlerini test ediyor.",
@@ -73,16 +110,16 @@
     "url": "https://cointelegraph-tr.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning",
     "published": "2026-12-08T00:57:41Z",
     "importance": 3
-   },
-   {
-    "title": "Tom Lee, Yapay Zeka ve Kuantum Korkularından Kaynaklanan Kripto Satışlarını Eleştirdi",
-    "summary": "Bitmine 8.623 ETH satın alarak hazinesini 6,1 milyon ETH'ye ulaştırırken, Tom Lee kuantum ile ilgili piyasa satışlarını eleştirdi.",
-    "url": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
-    "published": "2026-12-07T14:56:59Z",
-    "importance": 3
    }
   ],
   "SOL": [
+   {
+    "title": "Megaport, kripto hırsızlığı raporlarının ortasında Latitude.sh sunucularından beşinin ele geçirildiğini doğruladı",
+    "summary": "Solana doğrulayıcıları için önemli bir altyapı sağlayıcısı olan Latitude.sh, Kasım 2025'te Megaport tarafından satın alınmıştı. Megaport, yaşanan kripto hırsızlığı raporları arasında sunuculardan beşinin ele geçirildiğini doğruladı.",
+    "url": "https://cointelegraph-tr.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports",
+    "published": "2026-12-09T03:20:41Z",
+    "importance": 3
+   },
    {
     "title": "Anza CEO'suna göre Solana, kuantum sonrası güvenlik hedeflerini geride bırakma yolunda",
     "summary": "Anza CEO'su Brennan Watt, Solana'nın kuantum dirençli yükseltmeler için belirlediği 2027 hedeflerinin muhafazakar kalabileceğini belirtti.",
@@ -112,6 +149,13 @@
     "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
     "published": "2026-12-08T16:18:00Z",
     "importance": 4
+   },
+   {
+    "title": "Circle, bir yazım hatası nedeniyle kaybedilen 1 milyon dolarlık USDC'yi kurtarma girişimini engelledi",
+    "summary": "CelaCare'in kimsenin kontrol etmediğini iddia ettiği bir Ethereum adresinde bulunan USDC, dokunulmazlığını koruyor.",
+    "url": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+    "published": "2026-12-08T22:04:15Z",
+    "importance": 3
    }
   ],
   "USDT": [
@@ -121,6 +165,13 @@
     "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
     "published": "2026-12-08T16:18:00Z",
     "importance": 4
+   },
+   {
+    "title": "Ethena, Tether'in yatırım planları kapsamında Bitcoin, Ether ve altın karşılığında USDT ödünç verecek",
+    "summary": "Tether, DeFi protokolünün kurumsal borçlular için USDT destekli bir borç verme işi hazırlamasıyla birlikte Ethena'ya yatırım yapmayı planlıyor.",
+    "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+    "published": "2026-12-08T14:43:16Z",
+    "importance": 3
    }
   ],
   "WLFI": [
@@ -134,21 +185,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761": 1796436184.3690553,
-  "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says": 1796436184.3690553,
-  "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings": 1796436184.3690553,
-  "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan": 1796436184.3690553,
-  "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank": 1796436184.3690553,
-  "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750": 1796436184.3690553,
-  "https://cointelegraph-tr.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock": 1796436184.3690553,
-  "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739": 1796436184.3690553,
-  "https://cointelegraph-tr.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution": 1796436184.3690553,
-  "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740": 1796436184.3690553,
-  "https://cointelegraph-tr.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords": 1796436184.3690553,
-  "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714": 1796436184.3690553,
-  "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan": 1796436184.3690553,
-  "https://cointelegraph-tr.com/news/token-terminal-acquire-artemis-crypto-data-business": 1796436184.3690553,
-  "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668": 1796436184.3690553,
   "https://cointelegraph-tr.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud": 1796466895.7047267,
   "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto": 1796466895.7047267,
   "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718": 1796466895.7047267,
@@ -214,7 +250,23 @@
   "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236": 1796762939.2323484,
   "https://cointelegraph-tr.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin": 1796762939.2323484,
   "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229": 1796762939.2323484,
-  "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224": 1796762939.2323484
+  "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224": 1796762939.2323484,
+  "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620": 1796794609.432283,
+  "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545": 1796794609.432283,
+  "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540": 1796794609.432283,
+  "https://cointelegraph-tr.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports": 1796794609.432283,
+  "https://cointelegraph-tr.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy": 1796794609.432283,
+  "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618": 1796794609.432283,
+  "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619": 1796794609.432283,
+  "https://cointelegraph-tr.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens": 1796794609.432283,
+  "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491": 1796794609.432283,
+  "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266": 1796794609.432283,
+  "https://cointelegraph-tr.com/news/ecb-sets-may-2027-testing-campaign-pontes": 1796794609.432283,
+  "https://cointelegraph-tr.com/news/zcash-poll-near-unanimous-support-quantum-security-measures": 1796794609.432283,
+  "https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169": 1796794609.432283,
+  "https://cointelegraph-tr.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu": 1796794609.432283,
+  "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252": 1796794609.432283,
+  "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245": 1796794609.432283
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
