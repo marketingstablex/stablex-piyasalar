@@ -1,27 +1,39 @@
 {
- "updated": "2026-12-09T19:26:12Z",
+ "updated": "2026-12-10T08:33:15Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
   "theblock.co"
  ],
  "bySymbol": {
-  "APE": [
-   {
-    "title": "ApeChain, 9,9 milyon dolarlık istismar ve OpenAI güvenlik kontrollerinin ardından yeniden başlatılmayı planlıyor",
-    "summary": "Yuga Labs, bir yamanın ilk testleri geçtiğini ve ApeChain’in planlanan yeniden başlatılmasından önce harici incelemeden geçtiğini açıkladı. Bu açıklama, 9,9 milyon dolarlık istismardan bir hafta sonra geldi.",
-    "url": "https://cointelegraph-tr.com/news/apechain-restart-following-ai-cybersecurity-checks",
-    "published": "2026-12-08T11:00:47Z",
-    "importance": 3
-   }
-  ],
   "BTC": [
+   {
+    "title": "Fed faiz artırırken Bitcoin ve ether kazançlarını geri aldı",
+    "summary": "Fed'in faizleri 25 baz puan artırma yönündeki oybirliğiyle aldığı karar sonrasında Bitcoin'in fiyatı 50.000 doların altına geriledi.",
+    "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+    "published": "2026-12-09T20:23:39Z",
+    "importance": 5
+   },
    {
     "title": "Kripto Piyasasında Kuantum Satış Dalgası",
     "summary": "Bitcoin fiyatı, 2 Aralık Çarşamba gününden itibaren üç günlük süre içinde yaklaşık yüzde 30 düşerek 2024'ün başından bu yana en düşük seviyesine geriledi. BTC yıl başından bu yana değerinin neredeyse yarısını kaybederken, toplam kripto piyasası değeri 1,7 trilyon dolara geriledi.",
     "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615",
     "published": "2026-12-09T17:01:58Z",
     "importance": 5
+   },
+   {
+    "title": "CryptoQuant: Bitcoin'in kuantum güncellemesi 2027'yi veya daha uzun sürebilir",
+    "summary": "CryptoQuant'a göre Bitcoin'in kuantum dirençli yükseltmesi 2027 yılının tamamını veya daha uzun sürebilir. Ayrıca 83 kripto firması post-kuantum güvenliği için güçlerini birleştirdi.",
+    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
+    "published": "2026-12-10T05:20:00Z",
+    "importance": 4
+   },
+   {
+    "title": "Senatör Lummis, gelecekteki kuantum tehditlerine karşı kripto ETF korumalarını destekliyor",
+    "summary": "Kriptografik tehditlere ilişkin endişelerin ortasında, görevden ayrılan Senatör Cynthia Lummis, kripto ETF'lerindeki müşteri varlıklarını koruyacak bir yasa tasarısı sundu.",
+    "url": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
+    "published": "2026-12-09T22:20:42Z",
+    "importance": 4
    },
    {
     "title": "Google araştırmacılarının Bitcoin kuantum saldırısı senaryosu 37 makineye kadar gerektiriyor",
@@ -50,39 +62,16 @@
     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
     "published": "2026-12-09T05:25:00Z",
     "importance": 4
-   },
-   {
-    "title": "GameStop, 3.858 BTC'yi coin başına 85.200 dolardan satarak bitcoin hazinesini boşalttı",
-    "summary": "Video oyunu perakendecisi, 31 Ekim'de sona eren çeyrekte tüm bitcoin hazinesini tasfiye etti. Yaklaşık 3.858 adet BTC'yi coin başına 85.200 dolardan toplam 328,7 milyon dolara sattı.",
-    "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
-    "published": "2026-12-09T04:14:28Z",
-    "importance": 4
-   },
-   {
-    "title": "Strategy, Mizuho'ya göre Bitcoin kuantum yükseltmesinin 2027 ortalarına kadar sürebileceğini belirtti",
-    "summary": "Strategy CEO'su, Mizuho'ya Bitcoin kuantum düzeltmesinin haftalar içinde kabul edilebileceğini ancak borsa ve cüzdanların taşınmasının en iyi ihtimalle 2027'nin ikinci çeyreğine kadar sürebileceğini aktardı.",
-    "url": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
-    "published": "2026-12-08T22:16:53Z",
-    "importance": 4
-   },
-   {
-    "title": "Kuantum bilgisayarlar imzaları taklit edebiliyorsa Bitcoin eski anahtarlara saygı göstermeli mi?",
-    "summary": "BlackRock, Fidelity Digital Assets ve Coinbase, Bitcoin harcamak için kuantuma dayanıklı bir yöntemi destekliyor. Bu yönteme hiç geçmeyen coinleri kimin harcayabileceği tartışılıyor.",
-    "url": "https://cointelegraph-tr.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures",
-    "published": "2026-12-08T15:43:28Z",
-    "importance": 4
-   }
-  ],
-  "ENA": [
-   {
-    "title": "Ethena, Tether'in yatırım planları kapsamında Bitcoin, Ether ve altın karşılığında USDT ödünç verecek",
-    "summary": "Tether, DeFi protokolünün kurumsal borçlular için USDT destekli bir borç verme işi hazırlamasıyla birlikte Ethena'ya yatırım yapmayı planlıyor.",
-    "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
-    "published": "2026-12-08T14:43:16Z",
-    "importance": 3
    }
   ],
   "ETH": [
+   {
+    "title": "Fed faiz artırırken Bitcoin ve ether kazançlarını geri aldı",
+    "summary": "Fed'in faizleri 25 baz puan artırma yönündeki oybirliğiyle aldığı karar sonrasında Bitcoin'in fiyatı 50.000 doların altına geriledi.",
+    "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+    "published": "2026-12-09T20:23:39Z",
+    "importance": 5
+   },
    {
     "title": "Ethereum Vakfı kuantum güvenliğini hızlandırmak için “savaş modu”na geçti",
     "summary": "Ethereum Vakfı, ağın yürütme katmanını kuantum ve yapay zeka tehditlerine karşı güvence altına almak amacıyla Hegotá yükseltmesini 2027’nin ilk çeyreğinde yayımlamayı hedefliyor.",
@@ -110,20 +99,6 @@
     "url": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
     "published": "2026-12-08T22:04:15Z",
     "importance": 3
-   },
-   {
-    "title": "Ethena, Tether'in yatırım planları kapsamında Bitcoin, Ether ve altın karşılığında USDT ödünç verecek",
-    "summary": "Tether, DeFi protokolünün kurumsal borçlular için USDT destekli bir borç verme işi hazırlamasıyla birlikte Ethena'ya yatırım yapmayı planlıyor.",
-    "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
-    "published": "2026-12-08T14:43:16Z",
-    "importance": 3
-   },
-   {
-    "title": "Qivalis, Ethereum üzerinde euro stablecoin’ini seçili ortaklarla kullanıma sunuyor",
-    "summary": "Ortaklar EURqi’yi sistemlerine entegre edebilirken Qivalis, 2027’nin başında planlanan halka açık listelemeler öncesinde ihraç ve itfa süreçlerini test ediyor.",
-    "url": "https://cointelegraph-tr.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners",
-    "published": "2026-12-08T12:33:11Z",
-    "importance": 3
    }
   ],
   "ONDO": [
@@ -142,39 +117,18 @@
     "url": "https://cointelegraph-tr.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports",
     "published": "2026-12-09T03:20:41Z",
     "importance": 3
-   },
-   {
-    "title": "Anza CEO'suna göre Solana, kuantum sonrası güvenlik hedeflerini geride bırakma yolunda",
-    "summary": "Anza CEO'su Brennan Watt, Solana'nın kuantum dirençli yükseltmeler için belirlediği 2027 hedeflerinin muhafazakar kalabileceğini belirtti.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
-    "published": "2026-12-08T18:56:21Z",
-    "importance": 3
-   },
-   {
-    "title": "Solana tabanlı tahmin piyasaları platformu Proto, 10 kata kadar kaldıraç sunmak için 5 milyon dolar yatırım aldı",
-    "summary": "Proto'nun ilk piyasaları, Nvidia'nın veri merkezi geliri ve SpaceX'in Starlink geliri gibi şirket metriklerine odaklanıyor.",
-    "url": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
-    "published": "2026-12-08T18:09:18Z",
-    "importance": 2
    }
   ],
   "STRK": [
    {
-    "title": "Starknet, 2027 başındaki lansman planlarıyla kuantum sonrası Katman 1 kodunu açık kaynaklı hale getirdi",
-    "summary": "Starknet, 2027'nin başlarında yapılması planlanan lansman öncesinde kuantum direncine sahip taban katmanı kodunu kamuya açık hale getirdi. Bu temel katman, halka açık testler öncesinde halihazırda bir geliştirme ağında çalışıyor.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637",
-    "published": "2026-12-09T16:42:24Z",
+    "title": "CryptoQuant, Bitcoin'in fiyat görünümünün kuantum direncine yönelik ilerlemeye bağlı olduğunu belirtti",
+    "summary": "CryptoQuant'a göre Bitcoin'in görünümü, geliştiricilerin ve kullanıcıların kuantum direncli kriptografiye ne kadar ilerleme kaydederek geçeceğine bağlı olacak.",
+    "url": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
+    "published": "2026-12-09T19:41:09Z",
     "importance": 3
    }
   ],
   "USDC": [
-   {
-    "title": "SEC, kripto için aracı-kurum saklama ve sermaye kuralları önerdi ve %20'lik bir kesinti testi belirledi",
-    "summary": "SEC, aracı-kurum finansal sorumluluk kurallarını kripto varlıklara genişletmeyi önerdi. Öneri, kripto emtiaları için %20'lik ve ödeme stablecoin'leri için %2'lik bir kesinti testi içeriyor.",
-    "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
-    "published": "2026-12-08T16:18:00Z",
-    "importance": 4
-   },
    {
     "title": "Circle, bir yazım hatası nedeniyle kaybedilen 1 milyon dolarlık USDC'yi kurtarma girişimini engelledi",
     "summary": "CelaCare'in kimsenin kontrol etmediğini iddia ettiği bir Ethereum adresinde bulunan USDC, dokunulmazlığını koruyor.",
@@ -182,36 +136,9 @@
     "published": "2026-12-08T22:04:15Z",
     "importance": 3
    }
-  ],
-  "USDT": [
-   {
-    "title": "SEC, kripto için aracı-kurum saklama ve sermaye kuralları önerdi ve %20'lik bir kesinti testi belirledi",
-    "summary": "SEC, aracı-kurum finansal sorumluluk kurallarını kripto varlıklara genişletmeyi önerdi. Öneri, kripto emtiaları için %20'lik ve ödeme stablecoin'leri için %2'lik bir kesinti testi içeriyor.",
-    "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
-    "published": "2026-12-08T16:18:00Z",
-    "importance": 4
-   },
-   {
-    "title": "Ethena, Tether'in yatırım planları kapsamında Bitcoin, Ether ve altın karşılığında USDT ödünç verecek",
-    "summary": "Tether, DeFi protokolünün kurumsal borçlular için USDT destekli bir borç verme işi hazırlamasıyla birlikte Ethena'ya yatırım yapmayı planlıyor.",
-    "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
-    "published": "2026-12-08T14:43:16Z",
-    "importance": 3
-   }
-  ],
-  "WLFI": [
-   {
-    "title": "Rapora göre SEC, Trump destekli World Liberty Financial hakkındaki soruşturmayı göreve başladıktan haftalar sonra kapattı",
-    "summary": "ABD Menkul Kıymetler ve Borsa Komisyonu (SEC), Başkan Donald Trump'ın ikinci dönemi için göreve başlamasından sadece birkaç hafta sonra World Liberty Financial hakkındaki soruşturmayı kapattı.",
-    "url": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
-    "published": "2026-12-08T17:21:09Z",
-    "importance": 3
-   }
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786": 1796518512.6795864,
-  "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781": 1796518512.6795864,
   "https://cointelegraph-tr.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat": 1796546784.413903,
   "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811": 1796579301.4575157,
   "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week": 1796579301.4575157,
@@ -307,7 +234,17 @@
   "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558": 1796844372.294917,
   "https://cointelegraph-tr.com/news/ethereum-foundation-declares-post-quantum-war-mode": 1796844372.294917,
   "https://cointelegraph-tr.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling": 1796844372.294917,
-  "https://cointelegraph-tr.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting": 1796844372.294917
+  "https://cointelegraph-tr.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting": 1796844372.294917,
+  "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114": 1796891595.6786096,
+  "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156": 1796891595.6786096,
+  "https://cointelegraph-tr.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices": 1796891595.6786096,
+  "https://cointelegraph-tr.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions": 1796891595.6786096,
+  "https://cointelegraph-tr.com/news/broadridge-pilots-stock-tokenization-employee-shareholders": 1796891595.6786096,
+  "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120": 1796891595.6786096,
+  "https://cointelegraph-tr.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint": 1796891595.6786096,
+  "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807": 1796891595.6786096,
+  "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685": 1796891595.6786096,
+  "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800": 1796891595.6786096
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
