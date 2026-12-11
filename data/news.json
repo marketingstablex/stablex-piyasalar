@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:58:27Z",
+ "updated": "2026-12-11T18:00:15Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -17,18 +17,18 @@
   ],
   "BTC": [
    {
-    "title": "Fed faiz artırırken Bitcoin ve ether kazançlarını geri aldı",
-    "summary": "Fed'in faizleri 25 baz puan artırma yönündeki oybirliğiyle aldığı karar sonrasında Bitcoin'in fiyatı 50.000 doların altına geriledi.",
-    "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
-    "published": "2026-12-09T20:23:39Z",
-    "importance": 5
+    "title": "Goldman Sachs, satın almalar oyun planını değiştirirken Bitcoin gelir ETF’sini rafa kaldırdı",
+    "summary": "Yatırım bankası, NEOS satın almasını tamamladıktan sekiz gün sonra ETF başvurusunu geri çekti. Yeni satın alınan Bitcoin fonları küçülen varlıklar ve ödemelerle karşı karşıya bulunuyor.",
+    "url": "https://cointelegraph-tr.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions",
+    "published": "2026-12-11T17:05:44Z",
+    "importance": 4
    },
    {
-    "title": "Kripto Piyasasında Kuantum Satış Dalgası",
-    "summary": "Bitcoin fiyatı, 2 Aralık Çarşamba gününden itibaren üç günlük süre içinde yaklaşık yüzde 30 düşerek 2024'ün başından bu yana en düşük seviyesine geriledi. BTC yıl başından bu yana değerinin neredeyse yarısını kaybederken, toplam kripto piyasası değeri 1,7 trilyon dolara geriledi.",
-    "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615",
-    "published": "2026-12-09T17:01:58Z",
-    "importance": 5
+    "title": "Hashprice 2022 Ayı Piyasası Düşüşlerinin Yüzde 63 Altına Gerilerken Bitcoin Madencileri Gelir Baskısıyla Karşı Karşıya",
+    "summary": "JPMorgan geçen ay, madencilerin operasyonları sürdürmek ve yapay zeka altyapısına geçişleri finanse etmek için muhtemelen bitcoin rezervlerini sattıkları konusunda uyardı.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+    "published": "2026-12-11T17:00:11Z",
+    "importance": 4
    },
    {
     "title": "Ledger kullanıcıları olası Bitcoin Taproot güvenlik açığına karşı uyarıldı",
@@ -52,35 +52,28 @@
     "importance": 4
    },
    {
-    "title": "CryptoQuant: Bitcoin'in kuantum güncellemesi 2027'yi veya daha uzun sürebilir",
-    "summary": "CryptoQuant'a göre Bitcoin'in kuantum dirençli yükseltmesi 2027 yılının tamamını veya daha uzun sürebilir. Ayrıca 83 kripto firması post-kuantum güvenliği için güçlerini birleştirdi.",
-    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
-    "published": "2026-12-10T05:20:00Z",
-    "importance": 4
+    "title": "TD Cowen, Kuantum Satış Dalgasının Ardından 2027 Yıl Sonu Bitcoin Tahminini 104.000 Dolara Düşürdü",
+    "summary": "TD Cowen, beş kripto hazine hissesi hedefini düşürdü ve 2027 yıl sonu bitcoin tahminini yaklaşık 104.000 dolara indirdi.",
+    "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
+    "published": "2026-12-11T15:39:24Z",
+    "importance": 3
    },
    {
-    "title": "Senatör Lummis, gelecekteki kuantum tehditlerine karşı kripto ETF korumalarını destekliyor",
-    "summary": "Kriptografik tehditlere ilişkin endişelerin ortasında, görevden ayrılan Senatör Cynthia Lummis, kripto ETF'lerindeki müşteri varlıklarını koruyacak bir yasa tasarısı sundu.",
-    "url": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
-    "published": "2026-12-09T22:20:42Z",
-    "importance": 4
+    "title": "Bitcoin, AI finansmanına ilişkin endişelerin Asya hisselerini vurmasıyla kayıplarını artırdı",
+    "summary": "Güney Koreli çip üreticilerinin bölgesel hisse kayıplarına öncülük etmesi ve AI altyapı projelerinin finansmanına ilişkin endişelerin artmasıyla Bitcoin 47.000 doların altına geriledi.",
+    "url": "https://cointelegraph-tr.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks",
+    "published": "2026-12-11T07:58:36Z",
+    "importance": 3
    },
    {
-    "title": "Google araştırmacılarının Bitcoin kuantum saldırısı senaryosu 37 makineye kadar gerektiriyor",
-    "summary": "Önerilen yöntem, mevcut donanımın ötesinde kapasitelere sahip bir kuantum bilgisayar filosu kullanarak Bitcoin özel anahtarlarını 21 saniyede kurtarabilir.",
-    "url": "https://cointelegraph-tr.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines",
-    "published": "2026-12-09T14:16:46Z",
-    "importance": 4
+    "title": "Bitcoin Long Tasfiyeleri Dördüncü Çeyrekte 10 Milyar Dolara Yaklaştı, Hareketsiz BTC Balinası 15 Yıl Sonra 28 Milyon Dolar Taşıdı",
+    "summary": "Bitcoin long tasfiyeleri dördüncü çeyrekte 10 milyar dolara yaklaşırken, hareketsiz bir bitcoin balinası 15 yılı aşkın bir sürenin ardından 28 milyon dolarlık transfer gerçekleştirdi.",
+    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
+    "published": "2026-12-11T05:35:00Z",
+    "importance": 3
    }
   ],
   "ETH": [
-   {
-    "title": "Fed faiz artırırken Bitcoin ve ether kazançlarını geri aldı",
-    "summary": "Fed'in faizleri 25 baz puan artırma yönündeki oybirliğiyle aldığı karar sonrasında Bitcoin'in fiyatı 50.000 doların altına geriledi.",
-    "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
-    "published": "2026-12-09T20:23:39Z",
-    "importance": 5
-   },
    {
     "title": "Ethereum, kuantum tehditlerine karşı büyük doğrulayıcılara daha fazla güç vermeyi değerlendiriyor",
     "summary": "Ethereum’un önerilen kuantuma dayanıklı yükseltmesi daha az sayıda doğrulayıcıya dayanacak olup, Lido ve Bitmine gibi büyük staking kuruluşları potansiyel olarak kilit rol oynayacak.",
@@ -94,6 +87,13 @@
     "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
     "published": "2026-12-10T18:41:19Z",
     "importance": 4
+   },
+   {
+    "title": "Hareketsiz Üç Ethereum Cüzdanı 10 Yılı Aşkın Sürenin Ardından 133 Milyon Dolarlık ETH Taşıdı",
+    "summary": "10 yılı aşkın süredir hareketsiz olan üç Ethereum adresi, yaklaşık 133 milyon dolar değerinde 90.000'den fazla ETH transfer etti.",
+    "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+    "published": "2026-12-11T11:45:59Z",
+    "importance": 3
    },
    {
     "title": "Ethereum Vakfı, ilk Kernel finansman incelemesini 2027'nin 2. çeyreği için belirledi",
@@ -112,22 +112,22 @@
     "importance": 4
    }
   ],
-  "ONDO": [
+  "USDC": [
    {
-    "title": "Cboe ve Ondo Finance, tokenize hisse senetleri ve ETF'leri araştırmak için mutabakat zaptı imzaladı",
-    "summary": "Cboe ve Ondo, ABD dışındaki yatırımcılar için Cboe'da işlem gören hisse senetleri ile ETF'leri zincir üzerine taşımayı ve olası bir ABD tokenize hisse senedi platformunu inceleyecek.",
-    "url": "https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638",
-    "published": "2026-12-09T16:34:20Z",
-    "importance": 3
+    "title": "FDIC Yönetim Kurulu, Ödeme Sabit Kripto Paraları İçin GENIUS Yasasını Uygulayan Nihai Kuralı Onayladı",
+    "summary": "Kural, sabit kripto para rezervleri için 1:1 oranında rezerv desteği, iki günlük bir itfa süresi ve kurumsal mevduat sigortası muamelesi şartı getiriyor.",
+    "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+    "published": "2026-12-11T09:10:43Z",
+    "importance": 4
    }
   ],
-  "STRK": [
+  "USDT": [
    {
-    "title": "CryptoQuant, Bitcoin'in fiyat görünümünün kuantum direncine yönelik ilerlemeye bağlı olduğunu belirtti",
-    "summary": "CryptoQuant'a göre Bitcoin'in görünümü, geliştiricilerin ve kullanıcıların kuantum direncli kriptografiye ne kadar ilerleme kaydederek geçeceğine bağlı olacak.",
-    "url": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
-    "published": "2026-12-09T19:41:09Z",
-    "importance": 3
+    "title": "FDIC Yönetim Kurulu, Ödeme Sabit Kripto Paraları İçin GENIUS Yasasını Uygulayan Nihai Kuralı Onayladı",
+    "summary": "Kural, sabit kripto para rezervleri için 1:1 oranında rezerv desteği, iki günlük bir itfa süresi ve kurumsal mevduat sigortası muamelesi şartı getiriyor.",
+    "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+    "published": "2026-12-11T09:10:43Z",
+    "importance": 4
    }
   ],
   "WLFI": [
@@ -138,12 +138,18 @@
     "published": "2026-12-10T12:49:50Z",
     "importance": 3
    }
+  ],
+  "XRP": [
+   {
+    "title": "Japon Konglomeratı SBI'ın XRP Hazine Şirketi Evernorth'taki Hissesi %57 Değer Kaybetti",
+    "summary": "SBI Holdings, Nasdaq'ta işlem gören XRP hazine şirketi Evernorth'taki yatırımı üzerinden yaklaşık 110,8 milyon dolarlık gerçekleşmemiş zararla karşı karşıya bulunuyor.",
+    "url": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+    "published": "2026-12-11T09:01:13Z",
+    "importance": 3
+   }
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864": 1796633581.670343,
-  "https://cointelegraph-tr.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters": 1796633581.670343,
-  "https://cointelegraph-tr.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says": 1796633581.670343,
   "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152": 1796683534.8360002,
   "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159": 1796683534.8360002,
   "https://cointelegraph-tr.com/news/kalshi-supreme-court-new-jersey-sports-betting-case": 1796683534.8360002,
@@ -267,7 +273,26 @@
   "https://cointelegraph-tr.com/news/deepseek-ipo-250-billion-february-filing": 1796954307.2089047,
   "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187": 1796954307.2089047,
   "https://cointelegraph-tr.com/news/eu-council-parliament-reach-deal-digital-euro-rules": 1796954307.2089047,
-  "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183": 1796954307.2089047
+  "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183": 1796954307.2089047,
+  "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762": 1797012015.2086897,
+  "https://cointelegraph-tr.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions": 1797012015.2086897,
+  "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729": 1797012015.2086897,
+  "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733": 1797012015.2086897,
+  "https://cointelegraph-tr.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves": 1797012015.2086897,
+  "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711": 1797012015.2086897,
+  "https://cointelegraph-tr.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits": 1797012015.2086897,
+  "https://cointelegraph-tr.com/news/ledger-bitcoin-taproot-flaw-patched-november": 1797012015.2086897,
+  "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704": 1797012015.2086897,
+  "https://cointelegraph-tr.com/news/blockchaincom-secures-nigerian-sec-registration": 1797012015.2086897,
+  "https://cointelegraph-tr.com/news/washington-judge-rules-coinbase-staking-service-not-securities": 1797012015.2086897,
+  "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693": 1797012015.2086897,
+  "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689": 1797012015.2086897,
+  "https://cointelegraph-tr.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks": 1797012015.2086897,
+  "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684": 1797012015.2086897,
+  "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665": 1797012015.2086897,
+  "https://cointelegraph-tr.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself": 1797012015.2086897,
+  "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668": 1797012015.2086897,
+  "https://cointelegraph-tr.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade": 1797012015.2086897
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
