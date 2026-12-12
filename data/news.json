@@ -1,20 +1,11 @@
 {
- "updated": "2026-12-11T18:00:15Z",
+ "updated": "2026-12-12T09:26:32Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
   "theblock.co"
  ],
  "bySymbol": {
-  "AAVE": [
-   {
-    "title": "Tokenize Hazine Tahvilleri Artık Aave'den Daha Fazla Getiri Ödüyor",
-    "summary": "Bitcoin geçen hafta 2022'den bu yana en büyük günlük düşüşünü yaşayarak 2024'ten bu yana ilk kez 50 bin doların altına geriledi. Aynı beş gün içinde bir İngiltere bankası, ABD bankalarından oluşan bir koalisyon ve Wall Street'in merkezi menkul kıymetler saklama kuruluşu tokenizasyon planlarını ilerletti. Pazartesi günü Lloyds bir hamle gerçekleştirdi.",
-    "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595",
-    "published": "2026-12-10T17:00:00Z",
-    "importance": 4
-   }
-  ],
   "BTC": [
    {
     "title": "Goldman Sachs, satın almalar oyun planını değiştirirken Bitcoin gelir ETF’sini rafa kaldırdı",
@@ -38,18 +29,11 @@
     "importance": 4
    },
    {
-    "title": "Dördüncü çeyrekte Bitcoin long tasfiyeleri 10 milyar dolara yaklaştı, tarihin en yüksek ikinci seviyesi",
-    "summary": "Dördüncü çeyreğin bitmesine üç hafta kala, Bitcoin long pozisyon tasfiyeleri önceki çeyreğe göre üç katından fazla artarak 10 milyar dolara yaklaştı ve kayıtlardaki en yüksek ikinci seviyeye ulaştı.",
-    "url": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
-    "published": "2026-12-10T18:57:02Z",
-    "importance": 4
-   },
-   {
-    "title": "Tokenize Hazine Tahvilleri Artık Aave'den Daha Fazla Getiri Ödüyor",
-    "summary": "Bitcoin geçen hafta 2022'den bu yana en büyük günlük düşüşünü yaşayarak 2024'ten bu yana ilk kez 50 bin doların altına geriledi. Aynı beş gün içinde bir İngiltere bankası, ABD bankalarından oluşan bir koalisyon ve Wall Street'in merkezi menkul kıymetler saklama kuruluşu tokenizasyon planlarını ilerletti. Pazartesi günü Lloyds bir hamle gerçekleştirdi.",
-    "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595",
-    "published": "2026-12-10T17:00:00Z",
-    "importance": 4
+    "title": "Satoshi'nin coin'leri çalınıp satılsaydı Bitcoin 'oldukça hızlı' toparlanırdı, diyor BitGo CEO'su",
+    "summary": "Mike Belshe, Satoshi'nin varlıklarıyla ne yapılacağı konusunda tartışmaktan ziyade Bitcoin'in uzun vadeli güvenliğinin daha önemli olduğunu savundu.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+    "published": "2026-12-11T18:39:21Z",
+    "importance": 3
    },
    {
     "title": "TD Cowen, Kuantum Satış Dalgasının Ardından 2027 Yıl Sonu Bitcoin Tahminini 104.000 Dolara Düşürdü",
@@ -71,45 +55,22 @@
     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
     "published": "2026-12-11T05:35:00Z",
     "importance": 3
+   },
+   {
+    "title": "Bugün kriptoda yaşananlar",
+    "summary": "Bitcoin fiyatını, blockchain'i, DeFi'yi, Web3'ü ve kripto düzenlemelerini etkileyen günlük trendler ile olaylara dair son gelişmeler yer alıyor.",
+    "url": "https://cointelegraph-tr.com/news/what-happened-in-crypto-today",
+    "published": "2026-12-11T21:57:21Z",
+    "importance": 2
    }
   ],
   "ETH": [
-   {
-    "title": "Ethereum, kuantum tehditlerine karşı büyük doğrulayıcılara daha fazla güç vermeyi değerlendiriyor",
-    "summary": "Ethereum’un önerilen kuantuma dayanıklı yükseltmesi daha az sayıda doğrulayıcıya dayanacak olup, Lido ve Bitmine gibi büyük staking kuruluşları potansiyel olarak kilit rol oynayacak.",
-    "url": "https://cointelegraph-tr.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats",
-    "published": "2026-12-10T20:52:35Z",
-    "importance": 4
-   },
-   {
-    "title": "Ethereum, kuantum güvenli konsensüse geçiş için kritik olmayan yükseltmeleri erteledi",
-    "summary": "Vitalik Buterin, Ethereum çekirdek geliştiricilerinin kuantum sonrası konsensüs tasarımı olan Orbit'i hızlandırmak amacıyla kritik olmayan yükseltmeleri H* çatalından çıkaracağını belirtti.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
-    "published": "2026-12-10T18:41:19Z",
-    "importance": 4
-   },
    {
     "title": "Hareketsiz Üç Ethereum Cüzdanı 10 Yılı Aşkın Sürenin Ardından 133 Milyon Dolarlık ETH Taşıdı",
     "summary": "10 yılı aşkın süredir hareketsiz olan üç Ethereum adresi, yaklaşık 133 milyon dolar değerinde 90.000'den fazla ETH transfer etti.",
     "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
     "published": "2026-12-11T11:45:59Z",
     "importance": 3
-   },
-   {
-    "title": "Ethereum Vakfı, ilk Kernel finansman incelemesini 2027'nin 2. çeyreği için belirledi",
-    "summary": "Ethereum Kernel, ağı çalışır durumda tutmak için nelerin gerektiğini, bu çalışmaların ne kadara mal olduğunu ve fon sağlayıcıların önce neyi finanse etmesi gerektiğini belirliyor.",
-    "url": "https://cointelegraph-tr.com/news/ethereum-foundation-framework-funding-critical-infrastructure",
-    "published": "2026-12-10T13:20:33Z",
-    "importance": 3
-   }
-  ],
-  "LDO": [
-   {
-    "title": "Ethereum, kuantum tehditlerine karşı büyük doğrulayıcılara daha fazla güç vermeyi değerlendiriyor",
-    "summary": "Ethereum’un önerilen kuantuma dayanıklı yükseltmesi daha az sayıda doğrulayıcıya dayanacak olup, Lido ve Bitmine gibi büyük staking kuruluşları potansiyel olarak kilit rol oynayacak.",
-    "url": "https://cointelegraph-tr.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats",
-    "published": "2026-12-10T20:52:35Z",
-    "importance": 4
    }
   ],
   "USDC": [
@@ -130,15 +91,6 @@
     "importance": 4
    }
   ],
-  "WLFI": [
-   {
-    "title": "Dolomite’ın USD1 havuzunda çekimler için bir sentten az kullanılabilir bakiye var",
-    "summary": "Bitquery verilerine göre World Liberty Financial, USD1 borcunun yaklaşık yüzde 88’ini geri ödedi. Ancak kreditörler her geri ödemenin ardından fonları saniyeler içinde çekti.",
-    "url": "https://cointelegraph-tr.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch",
-    "published": "2026-12-10T12:49:50Z",
-    "importance": 3
-   }
-  ],
   "XRP": [
    {
     "title": "Japon Konglomeratı SBI'ın XRP Hazine Şirketi Evernorth'taki Hissesi %57 Değer Kaybetti",
@@ -150,34 +102,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152": 1796683534.8360002,
-  "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159": 1796683534.8360002,
-  "https://cointelegraph-tr.com/news/kalshi-supreme-court-new-jersey-sports-betting-case": 1796683534.8360002,
-  "https://cointelegraph-tr.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack": 1796683534.8360002,
-  "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139": 1796683534.8360002,
-  "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134": 1796683534.8360002,
-  "https://cointelegraph-tr.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures": 1796683534.8360002,
-  "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118": 1796683534.8360002,
-  "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115": 1796683534.8360002,
-  "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113": 1796683534.8360002,
-  "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105": 1796683534.8360002,
-  "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927": 1796683534.8360002,
-  "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1796683534.8360002,
-  "https://cointelegraph-tr.com/news/uk-project-athena-accelerate-financial-markets-tokenization": 1796683534.8360002,
-  "https://cointelegraph-tr.com/news/strategy-buy-500-bitcoin-unrealized-losses": 1796683534.8360002,
-  "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894": 1796683534.8360002,
-  "https://cointelegraph-tr.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy": 1796683534.8360002,
-  "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886": 1796683534.8360002,
-  "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877": 1796683534.8360002,
-  "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872": 1796683534.8360002,
-  "https://cointelegraph-tr.com/news/ionic-digital-sells-bitcoin-data-center-push": 1796717290.0896027,
-  "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216": 1796717290.0896027,
-  "https://cointelegraph-tr.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade": 1796717290.0896027,
-  "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174": 1796717290.0896027,
-  "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185": 1796717290.0896027,
-  "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186": 1796717290.0896027,
-  "https://cointelegraph-tr.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography": 1796717290.0896027,
-  "https://cointelegraph-tr.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning": 1796717290.0896027,
   "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607": 1796762939.2323484,
   "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592": 1796762939.2323484,
   "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564": 1796762939.2323484,
@@ -292,7 +216,15 @@
   "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665": 1797012015.2086897,
   "https://cointelegraph-tr.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself": 1797012015.2086897,
   "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668": 1797012015.2086897,
-  "https://cointelegraph-tr.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade": 1797012015.2086897
+  "https://cointelegraph-tr.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade": 1797012015.2086897,
+  "https://cointelegraph-tr.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says": 1797067592.5737875,
+  "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016": 1797067592.5737875,
+  "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1797067592.5737875,
+  "https://cointelegraph-tr.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule": 1797067592.5737875,
+  "https://cointelegraph-tr.com/news/mesh-brazil-aurex-acquisition-pix-payment-network": 1797067592.5737875,
+  "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916": 1797067592.5737875,
+  "https://cointelegraph-tr.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin": 1797067592.5737875,
+  "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761": 1797067592.5737875
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
