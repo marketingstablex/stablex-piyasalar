@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:26:32Z",
+ "updated": "2026-12-13T01:31:30Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -7,6 +7,20 @@
  ],
  "bySymbol": {
   "BTC": [
+   {
+    "title": "Bitcoin kriptografçısı, yeni imza kriptografisine geçişin 'Bitcoin'in en büyük önceliği olması gerektiğini' söylüyor",
+    "summary": "Tim Ruffing, OpenAI ve Anthropic'in bulduğu yeni saldırının büyük bir tek seferlik maliyet getirebileceğini, bunun ardından her anahtarı kirmanın ucuz olabileceğini belirtti.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+    "published": "2026-12-12T21:12:07Z",
+    "importance": 4
+   },
+   {
+    "title": "Bitcoin ETF'leri, Cuma günkü kayıplara rağmen 571 milyon dolarlık haftalık girişle altı haftalık çıkış serisini sonlandırdı",
+    "summary": "Bitcoin ve Hyperliquid fonları, 15 kategoriden haftalık giriş kaydeden tek iki kategori oldu ve ABD spot kripto ETF'leri toplamda yaklaşık 493,3 milyon dolar giriş elde etti.",
+    "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+    "published": "2026-12-12T19:01:02Z",
+    "importance": 4
+   },
    {
     "title": "Goldman Sachs, satın almalar oyun planını değiştirirken Bitcoin gelir ETF’sini rafa kaldırdı",
     "summary": "Yatırım bankası, NEOS satın almasını tamamladıktan sekiz gün sonra ETF başvurusunu geri çekti. Yeni satın alınan Bitcoin fonları küçülen varlıklar ve ödemelerle karşı karşıya bulunuyor.",
@@ -19,13 +33,6 @@
     "summary": "JPMorgan geçen ay, madencilerin operasyonları sürdürmek ve yapay zeka altyapısına geçişleri finanse etmek için muhtemelen bitcoin rezervlerini sattıkları konusunda uyardı.",
     "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
     "published": "2026-12-11T17:00:11Z",
-    "importance": 4
-   },
-   {
-    "title": "Ledger kullanıcıları olası Bitcoin Taproot güvenlik açığına karşı uyarıldı",
-    "summary": "Satflow’un kurucu ortağı Robert Clarke, son birkaç gün içinde Taproot adresleri boşaltılan birkaç kullanıcıya yardım ettiğini belirtti.",
-    "url": "https://cointelegraph-tr.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw",
-    "published": "2026-12-11T00:11:47Z",
     "importance": 4
    },
    {
@@ -43,20 +50,6 @@
     "importance": 3
    },
    {
-    "title": "Bitcoin, AI finansmanına ilişkin endişelerin Asya hisselerini vurmasıyla kayıplarını artırdı",
-    "summary": "Güney Koreli çip üreticilerinin bölgesel hisse kayıplarına öncülük etmesi ve AI altyapı projelerinin finansmanına ilişkin endişelerin artmasıyla Bitcoin 47.000 doların altına geriledi.",
-    "url": "https://cointelegraph-tr.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks",
-    "published": "2026-12-11T07:58:36Z",
-    "importance": 3
-   },
-   {
-    "title": "Bitcoin Long Tasfiyeleri Dördüncü Çeyrekte 10 Milyar Dolara Yaklaştı, Hareketsiz BTC Balinası 15 Yıl Sonra 28 Milyon Dolar Taşıdı",
-    "summary": "Bitcoin long tasfiyeleri dördüncü çeyrekte 10 milyar dolara yaklaşırken, hareketsiz bir bitcoin balinası 15 yılı aşkın bir sürenin ardından 28 milyon dolarlık transfer gerçekleştirdi.",
-    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
-    "published": "2026-12-11T05:35:00Z",
-    "importance": 3
-   },
-   {
     "title": "Bugün kriptoda yaşananlar",
     "summary": "Bitcoin fiyatını, blockchain'i, DeFi'yi, Web3'ü ve kripto düzenlemelerini etkileyen günlük trendler ile olaylara dair son gelişmeler yer alıyor.",
     "url": "https://cointelegraph-tr.com/news/what-happened-in-crypto-today",
@@ -64,59 +57,26 @@
     "importance": 2
    }
   ],
-  "ETH": [
+  "HYPE": [
    {
-    "title": "Hareketsiz Üç Ethereum Cüzdanı 10 Yılı Aşkın Sürenin Ardından 133 Milyon Dolarlık ETH Taşıdı",
-    "summary": "10 yılı aşkın süredir hareketsiz olan üç Ethereum adresi, yaklaşık 133 milyon dolar değerinde 90.000'den fazla ETH transfer etti.",
-    "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
-    "published": "2026-12-11T11:45:59Z",
-    "importance": 3
-   }
-  ],
-  "USDC": [
-   {
-    "title": "FDIC Yönetim Kurulu, Ödeme Sabit Kripto Paraları İçin GENIUS Yasasını Uygulayan Nihai Kuralı Onayladı",
-    "summary": "Kural, sabit kripto para rezervleri için 1:1 oranında rezerv desteği, iki günlük bir itfa süresi ve kurumsal mevduat sigortası muamelesi şartı getiriyor.",
-    "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
-    "published": "2026-12-11T09:10:43Z",
+    "title": "Bitcoin ETF'leri, Cuma günkü kayıplara rağmen 571 milyon dolarlık haftalık girişle altı haftalık çıkış serisini sonlandırdı",
+    "summary": "Bitcoin ve Hyperliquid fonları, 15 kategoriden haftalık giriş kaydeden tek iki kategori oldu ve ABD spot kripto ETF'leri toplamda yaklaşık 493,3 milyon dolar giriş elde etti.",
+    "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+    "published": "2026-12-12T19:01:02Z",
     "importance": 4
    }
   ],
-  "USDT": [
+  "SOL": [
    {
-    "title": "FDIC Yönetim Kurulu, Ödeme Sabit Kripto Paraları İçin GENIUS Yasasını Uygulayan Nihai Kuralı Onayladı",
-    "summary": "Kural, sabit kripto para rezervleri için 1:1 oranında rezerv desteği, iki günlük bir itfa süresi ve kurumsal mevduat sigortası muamelesi şartı getiriyor.",
-    "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
-    "published": "2026-12-11T09:10:43Z",
-    "importance": 4
-   }
-  ],
-  "XRP": [
-   {
-    "title": "Japon Konglomeratı SBI'ın XRP Hazine Şirketi Evernorth'taki Hissesi %57 Değer Kaybetti",
-    "summary": "SBI Holdings, Nasdaq'ta işlem gören XRP hazine şirketi Evernorth'taki yatırımı üzerinden yaklaşık 110,8 milyon dolarlık gerçekleşmemiş zararla karşı karşıya bulunuyor.",
-    "url": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
-    "published": "2026-12-11T09:01:13Z",
+    "title": "'gg no re': Hacker, Solana protokolü Hylo'dan 12 saniyede 5,2 milyon dolar ele geçirdi",
+    "summary": "Saldırı başladıktan yaklaşık 40 dakika sonra saldırganın cüzdanı, \"gg no re see you on x.com\" şeklinde zincir üstü bir övünme mesajı paylaştı.",
+    "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+    "published": "2026-12-12T16:12:33Z",
     "importance": 3
    }
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607": 1796762939.2323484,
-  "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592": 1796762939.2323484,
-  "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564": 1796762939.2323484,
-  "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576": 1796762939.2323484,
-  "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566": 1796762939.2323484,
-  "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502": 1796762939.2323484,
-  "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551": 1796762939.2323484,
-  "https://cointelegraph-tr.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures": 1796762939.2323484,
-  "https://cointelegraph-tr.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners": 1796762939.2323484,
-  "https://cointelegraph-tr.com/news/apechain-restart-following-ai-cybersecurity-checks": 1796762939.2323484,
-  "https://cointelegraph-tr.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors": 1796762939.2323484,
-  "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236": 1796762939.2323484,
-  "https://cointelegraph-tr.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin": 1796762939.2323484,
-  "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229": 1796762939.2323484,
-  "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224": 1796762939.2323484,
   "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620": 1796794609.432283,
   "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545": 1796794609.432283,
   "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540": 1796794609.432283,
@@ -224,7 +184,11 @@
   "https://cointelegraph-tr.com/news/mesh-brazil-aurex-acquisition-pix-payment-network": 1797067592.5737875,
   "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916": 1797067592.5737875,
   "https://cointelegraph-tr.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin": 1797067592.5737875,
-  "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761": 1797067592.5737875
+  "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761": 1797067592.5737875,
+  "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046": 1797125490.40837,
+  "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042": 1797125490.40837,
+  "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033": 1797125490.40837,
+  "https://cointelegraph-tr.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai": 1797125490.40837
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
