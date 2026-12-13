@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:31:30Z",
+ "updated": "2026-12-13T14:59:02Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -20,41 +20,6 @@
     "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
     "published": "2026-12-12T19:01:02Z",
     "importance": 4
-   },
-   {
-    "title": "Goldman Sachs, satın almalar oyun planını değiştirirken Bitcoin gelir ETF’sini rafa kaldırdı",
-    "summary": "Yatırım bankası, NEOS satın almasını tamamladıktan sekiz gün sonra ETF başvurusunu geri çekti. Yeni satın alınan Bitcoin fonları küçülen varlıklar ve ödemelerle karşı karşıya bulunuyor.",
-    "url": "https://cointelegraph-tr.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions",
-    "published": "2026-12-11T17:05:44Z",
-    "importance": 4
-   },
-   {
-    "title": "Hashprice 2022 Ayı Piyasası Düşüşlerinin Yüzde 63 Altına Gerilerken Bitcoin Madencileri Gelir Baskısıyla Karşı Karşıya",
-    "summary": "JPMorgan geçen ay, madencilerin operasyonları sürdürmek ve yapay zeka altyapısına geçişleri finanse etmek için muhtemelen bitcoin rezervlerini sattıkları konusunda uyardı.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
-    "published": "2026-12-11T17:00:11Z",
-    "importance": 4
-   },
-   {
-    "title": "Satoshi'nin coin'leri çalınıp satılsaydı Bitcoin 'oldukça hızlı' toparlanırdı, diyor BitGo CEO'su",
-    "summary": "Mike Belshe, Satoshi'nin varlıklarıyla ne yapılacağı konusunda tartışmaktan ziyade Bitcoin'in uzun vadeli güvenliğinin daha önemli olduğunu savundu.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
-    "published": "2026-12-11T18:39:21Z",
-    "importance": 3
-   },
-   {
-    "title": "TD Cowen, Kuantum Satış Dalgasının Ardından 2027 Yıl Sonu Bitcoin Tahminini 104.000 Dolara Düşürdü",
-    "summary": "TD Cowen, beş kripto hazine hissesi hedefini düşürdü ve 2027 yıl sonu bitcoin tahminini yaklaşık 104.000 dolara indirdi.",
-    "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
-    "published": "2026-12-11T15:39:24Z",
-    "importance": 3
-   },
-   {
-    "title": "Bugün kriptoda yaşananlar",
-    "summary": "Bitcoin fiyatını, blockchain'i, DeFi'yi, Web3'ü ve kripto düzenlemelerini etkileyen günlük trendler ile olaylara dair son gelişmeler yer alıyor.",
-    "url": "https://cointelegraph-tr.com/news/what-happened-in-crypto-today",
-    "published": "2026-12-11T21:57:21Z",
-    "importance": 2
    }
   ],
   "HYPE": [
@@ -77,22 +42,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620": 1796794609.432283,
-  "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545": 1796794609.432283,
-  "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540": 1796794609.432283,
-  "https://cointelegraph-tr.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports": 1796794609.432283,
-  "https://cointelegraph-tr.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy": 1796794609.432283,
-  "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618": 1796794609.432283,
-  "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619": 1796794609.432283,
-  "https://cointelegraph-tr.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens": 1796794609.432283,
-  "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491": 1796794609.432283,
-  "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266": 1796794609.432283,
-  "https://cointelegraph-tr.com/news/ecb-sets-may-2027-testing-campaign-pontes": 1796794609.432283,
-  "https://cointelegraph-tr.com/news/zcash-poll-near-unanimous-support-quantum-security-measures": 1796794609.432283,
-  "https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169": 1796794609.432283,
-  "https://cointelegraph-tr.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu": 1796794609.432283,
-  "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252": 1796794609.432283,
-  "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245": 1796794609.432283,
   "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681": 1796844372.294917,
   "https://cointelegraph-tr.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill": 1796844372.294917,
   "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665": 1796844372.294917,
