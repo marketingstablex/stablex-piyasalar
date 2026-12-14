@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:59:02Z",
+ "updated": "2026-12-14T05:37:12Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -7,6 +7,13 @@
  ],
  "bySymbol": {
   "BTC": [
+   {
+    "title": "Bitcoin, yaklaşık yüzde 3’lük kazançla 9 haftalık düşüş serisini sonlandırdı",
+    "summary": "Bitcoin, yaklaşık yüzde 3'lük kazançla 9 haftalık düşüş serisini sonlandırdı. Bitcoin'in art arda dokuz hafta kayıp kaydettiği diğer tek dönem 2022 yılıydı ve o dönemde varlık iki haftadan kısa sürede yüzde 40 daha değer kaybetmişti.",
+    "url": "https://cointelegraph-tr.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain",
+    "published": "2026-12-14T00:02:43Z",
+    "importance": 4
+   },
    {
     "title": "Bitcoin kriptografçısı, yeni imza kriptografisine geçişin 'Bitcoin'in en büyük önceliği olması gerektiğini' söylüyor",
     "summary": "Tim Ruffing, OpenAI ve Anthropic'in bulduğu yeni saldırının büyük bir tek seferlik maliyet getirebileceğini, bunun ardından her anahtarı kirmanın ucuz olabileceğini belirtti.",
@@ -20,6 +27,27 @@
     "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
     "published": "2026-12-12T19:01:02Z",
     "importance": 4
+   },
+   {
+    "title": "Altı yıl sessiz kalan Bitcoin cüzdanı 186 milyon dolar değerinde BTC taşıdı",
+    "summary": "Zincir üstü verilere göre, bir Bitcoin balinası altı yıllık hareketsizliğin ardından 186 milyon dolar değerinde BTC taşıdı. Söz konusu cüzdan, 2020 yılında bu birikimi aldığında varlıkların değeri yaklaşık 35,77 milyon dolar seviyesindeydi.",
+    "url": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+    "published": "2026-12-14T04:34:37Z",
+    "importance": 3
+   },
+   {
+    "title": "Bitcoin sahipleri, bir hafta içinde kuantuma karşı savunmasız adreslerden 30 milyar dolar çıkardı",
+    "summary": "Chainalysis verilerine göre, Bitcoin sahipleri bir hafta içinde kuantuma karşı savunmasız adreslerden 30 milyar dolar çıkardı. Taşınan Bitcoin'in yaklaşık 1 milyar dolarlık kısmı, on yıldan uzun süredir hareketsiz olan adreslerden geldi.",
+    "url": "https://cointelegraph-tr.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
+    "published": "2026-12-14T02:25:13Z",
+    "importance": 3
+   },
+   {
+    "title": "Saylor, Strategy'nin STRC geri alımları bu çeyrekte 2 milyar doları aşarken yeni bir bitcoin alımının sinyalini verdi",
+    "summary": "Strategy'nin 6 Aralık ile sona eren hafta içinde adi hisse senedi satışından elde ettiği fonların yaklaşık yüzde 92'si STRC geri alımlarında kullanıldı. Bu çeyrekte toplam geri alımlar 2 milyar doları aştı.",
+    "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+    "published": "2026-12-13T19:49:19Z",
+    "importance": 3
    }
   ],
   "HYPE": [
@@ -31,43 +59,17 @@
     "importance": 4
    }
   ],
-  "SOL": [
+  "USDT": [
    {
-    "title": "'gg no re': Hacker, Solana protokolü Hylo'dan 12 saniyede 5,2 milyon dolar ele geçirdi",
-    "summary": "Saldırı başladıktan yaklaşık 40 dakika sonra saldırganın cüzdanı, \"gg no re see you on x.com\" şeklinde zincir üstü bir övünme mesajı paylaştı.",
-    "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
-    "published": "2026-12-12T16:12:33Z",
-    "importance": 3
+    "title": "Yaptırım uygulanan Rus şirketi A7, 10 milyar dolarlık planda Moskova nakitini Tether'in USDT'si ile değiştirdi",
+    "summary": "Financial Times'ın haberine göre, yaptırım uygulanan Rus firması A7, 10 milyar dolarlık bir operasyon çerçevesinde Moskova'daki nakit paraları Tether'in USDT birimine dönüştürdü. Müşteriler Moskova'daki bir gökdelene nakit getirerek karşılığında USDT aldı.",
+    "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+    "published": "2026-12-13T17:01:42Z",
+    "importance": 4
    }
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681": 1796844372.294917,
-  "https://cointelegraph-tr.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill": 1796844372.294917,
-  "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665": 1796844372.294917,
-  "https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669": 1796844372.294917,
-  "https://cointelegraph-tr.com/news/wall-street-already-has-the-customers-crypto-wants": 1796844372.294917,
-  "https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615": 1796844372.294917,
-  "https://www.theblock.co/news/business/2026-12-09-coinbase-stock-rewards-one-credit-card-bitcoin-452656": 1796844372.294917,
-  "https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637": 1796844372.294917,
-  "https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638": 1796844372.294917,
-  "https://cointelegraph-tr.com/news/polymarket-raise-delay-concerns-mount-report": 1796844372.294917,
-  "https://cointelegraph-tr.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines": 1796844372.294917,
-  "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585": 1796844372.294917,
-  "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605": 1796844372.294917,
-  "https://cointelegraph-tr.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time": 1796844372.294917,
-  "https://cointelegraph-tr.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027": 1796844372.294917,
-  "https://cointelegraph-tr.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi": 1796844372.294917,
-  "https://cointelegraph-tr.com/markets/bitcoins-realized-price-fell-month-before-crash": 1796844372.294917,
-  "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597": 1796844372.294917,
-  "https://cointelegraph-tr.com/news/hyperliquid-fees-record-hype-price-decline": 1796844372.294917,
-  "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589": 1796844372.294917,
-  "https://cointelegraph-tr.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue": 1796844372.294917,
-  "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566": 1796844372.294917,
-  "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558": 1796844372.294917,
-  "https://cointelegraph-tr.com/news/ethereum-foundation-declares-post-quantum-war-mode": 1796844372.294917,
-  "https://cointelegraph-tr.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling": 1796844372.294917,
-  "https://cointelegraph-tr.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting": 1796844372.294917,
   "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114": 1796891595.6786096,
   "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156": 1796891595.6786096,
   "https://cointelegraph-tr.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices": 1796891595.6786096,
@@ -137,7 +139,12 @@
   "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046": 1797125490.40837,
   "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042": 1797125490.40837,
   "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033": 1797125490.40837,
-  "https://cointelegraph-tr.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai": 1797125490.40837
+  "https://cointelegraph-tr.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai": 1797125490.40837,
+  "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073": 1797226632.2909744,
+  "https://cointelegraph-tr.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week": 1797226632.2909744,
+  "https://cointelegraph-tr.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain": 1797226632.2909744,
+  "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068": 1797226632.2909744,
+  "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059": 1797226632.2909744
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
