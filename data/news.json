@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:37:12Z",
+ "updated": "2026-12-14T23:26:14Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -8,6 +8,20 @@
  "bySymbol": {
   "BTC": [
    {
+    "title": "Strategy 500 Bitcoin satın aldı, imtiyazlı hisse geri alım limitini 5 milyar dolara yükseltti",
+    "summary": "Michael Saylor’ın Strategy şirketi Bitcoin varlıklarını 853.500 BTC’ye çıkarırken, yönetim kurulu imtiyazlı hisse geri alım yetkisini 5 milyar dolara yükseltti.",
+    "url": "https://cointelegraph-tr.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion",
+    "published": "2026-12-14T13:22:54Z",
+    "importance": 4
+   },
+   {
+    "title": "Bitcoin ETF'leri yedi haftada ilk kez 571 milyon dolarlık net giriş kaydetti",
+    "summary": "ABD spot Bitcoin ETF'leri altı haftalık net çıkış serisini sonlandırdı ancak yatırımcılar Federal Rezerv'in faiz artırmasının ardından para çekimlerine yeniden başladı.",
+    "url": "https://cointelegraph-tr.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks",
+    "published": "2026-12-14T07:36:02Z",
+    "importance": 4
+   },
+   {
     "title": "Bitcoin, yaklaşık yüzde 3’lük kazançla 9 haftalık düşüş serisini sonlandırdı",
     "summary": "Bitcoin, yaklaşık yüzde 3'lük kazançla 9 haftalık düşüş serisini sonlandırdı. Bitcoin'in art arda dokuz hafta kayıp kaydettiği diğer tek dönem 2022 yılıydı ve o dönemde varlık iki haftadan kısa sürede yüzde 40 daha değer kaybetmişti.",
     "url": "https://cointelegraph-tr.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain",
@@ -15,18 +29,11 @@
     "importance": 4
    },
    {
-    "title": "Bitcoin kriptografçısı, yeni imza kriptografisine geçişin 'Bitcoin'in en büyük önceliği olması gerektiğini' söylüyor",
-    "summary": "Tim Ruffing, OpenAI ve Anthropic'in bulduğu yeni saldırının büyük bir tek seferlik maliyet getirebileceğini, bunun ardından her anahtarı kirmanın ucuz olabileceğini belirtti.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
-    "published": "2026-12-12T21:12:07Z",
-    "importance": 4
-   },
-   {
-    "title": "Bitcoin ETF'leri, Cuma günkü kayıplara rağmen 571 milyon dolarlık haftalık girişle altı haftalık çıkış serisini sonlandırdı",
-    "summary": "Bitcoin ve Hyperliquid fonları, 15 kategoriden haftalık giriş kaydeden tek iki kategori oldu ve ABD spot kripto ETF'leri toplamda yaklaşık 493,3 milyon dolar giriş elde etti.",
-    "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-    "published": "2026-12-12T19:01:02Z",
-    "importance": 4
+    "title": "Jack Mallers, Satoshi’nin bitcoin’lerinin dondurulmasına karşı çıktı: ‘İnsanların mülklerine el koymuyoruz’",
+    "summary": "Mallers, mülkiyet haklarından ödün vermenin Bitcoin'i dünya için sonsuza dek önemsiz hale getireceği konusunda uyardı.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-14-jack-mallers-pushes-back-against-freezing-satoshi-bitcoin-we-do-not-confiscate-peoples-property-455324",
+    "published": "2026-12-14T17:40:15Z",
+    "importance": 3
    },
    {
     "title": "Altı yıl sessiz kalan Bitcoin cüzdanı 186 milyon dolar değerinde BTC taşıdı",
@@ -41,25 +48,39 @@
     "url": "https://cointelegraph-tr.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
     "published": "2026-12-14T02:25:13Z",
     "importance": 3
+   }
+  ],
+  "ETH": [
+   {
+    "title": "Etherscan, Microsoft güvenlik açıklarıyla bağlantılı sunucu ihlalini açıkladı",
+    "summary": "Ethereum blockchain gezgini, kullanıcı verilerinin ele geçirilip geçirilmediğini araştırırken güvenlik yamaları uyguluyor ve kimlik bilgilerini yeniliyor.",
+    "url": "https://cointelegraph-tr.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities",
+    "published": "2026-12-14T20:08:57Z",
+    "importance": 3
    },
    {
-    "title": "Saylor, Strategy'nin STRC geri alımları bu çeyrekte 2 milyar doları aşarken yeni bir bitcoin alımının sinyalini verdi",
-    "summary": "Strategy'nin 6 Aralık ile sona eren hafta içinde adi hisse senedi satışından elde ettiği fonların yaklaşık yüzde 92'si STRC geri alımlarında kullanıldı. Bu çeyrekte toplam geri alımlar 2 milyar doları aştı.",
-    "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
-    "published": "2026-12-13T19:49:19Z",
+    "title": "Tom Lee, risk varlığı satış dalgasının büyük ölçüde geride kaldığını söylüyor",
+    "summary": "Bitmine şirketi 7.578 ETH daha satın alırken 121 milyon dolarlık hisse geri alımı yaptı. Şirketin toplam ether varlıkları, 5,23 milyon ETH'si stake edilmiş varlıklar olmak üzere yaklaşık 6,11 milyon ETH seviyesinde bulunuyor.",
+    "url": "https://www.theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142",
+    "published": "2026-12-14T14:39:11Z",
     "importance": 3
    }
   ],
-  "HYPE": [
-   {
-    "title": "Bitcoin ETF'leri, Cuma günkü kayıplara rağmen 571 milyon dolarlık haftalık girişle altı haftalık çıkış serisini sonlandırdı",
-    "summary": "Bitcoin ve Hyperliquid fonları, 15 kategoriden haftalık giriş kaydeden tek iki kategori oldu ve ABD spot kripto ETF'leri toplamda yaklaşık 493,3 milyon dolar giriş elde etti.",
-    "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-    "published": "2026-12-12T19:01:02Z",
-    "importance": 4
-   }
-  ],
   "USDT": [
+   {
+    "title": "ABD, 3 milyon dolarlık USDT müsaderesinin ardından Akira fidye yazılımı ağını sekteye uğrattı",
+    "summary": "Uluslararası operasyon 300’den fazla sunucu ve alan adını hedef aldı. ABD makamları, Tether’a verilen emirler yoluyla stablecoin’lere el koydu.",
+    "url": "https://cointelegraph-tr.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network",
+    "published": "2026-12-14T21:27:06Z",
+    "importance": 4
+   },
+   {
+    "title": "Tether, 2026'da 3.800'den fazla cüzdanı dondurarak toplamda 7,2 milyar dolarlık USDT'ye ulaştı",
+    "summary": "Tether, kolluk kuvvetleriyle birlikte 3.800'den fazla cüzdanı dondurduğunu ve toplamda dondurulan cüzdan sayısının 10.100'ü, dondurulan USDT miktarının ise 7,2 milyar doları aştığını açıkladı.",
+    "url": "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
+    "published": "2026-12-14T16:06:08Z",
+    "importance": 4
+   },
    {
     "title": "Yaptırım uygulanan Rus şirketi A7, 10 milyar dolarlık planda Moskova nakitini Tether'in USDT'si ile değiştirdi",
     "summary": "Financial Times'ın haberine göre, yaptırım uygulanan Rus firması A7, 10 milyar dolarlık bir operasyon çerçevesinde Moskova'daki nakit paraları Tether'in USDT birimine dönüştürdü. Müşteriler Moskova'daki bir gökdelene nakit getirerek karşılığında USDT aldı.",
@@ -70,16 +91,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114": 1796891595.6786096,
-  "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156": 1796891595.6786096,
-  "https://cointelegraph-tr.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices": 1796891595.6786096,
-  "https://cointelegraph-tr.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions": 1796891595.6786096,
-  "https://cointelegraph-tr.com/news/broadridge-pilots-stock-tokenization-employee-shareholders": 1796891595.6786096,
-  "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120": 1796891595.6786096,
-  "https://cointelegraph-tr.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint": 1796891595.6786096,
-  "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807": 1796891595.6786096,
-  "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685": 1796891595.6786096,
-  "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800": 1796891595.6786096,
   "https://cointelegraph-tr.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw": 1796954307.2089047,
   "https://cointelegraph-tr.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats": 1796954307.2089047,
   "https://cointelegraph-tr.com/news/us-regulators-push-crypto-rules-democrats-take-control": 1796954307.2089047,
@@ -144,7 +155,28 @@
   "https://cointelegraph-tr.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week": 1797226632.2909744,
   "https://cointelegraph-tr.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain": 1797226632.2909744,
   "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068": 1797226632.2909744,
-  "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059": 1797226632.2909744
+  "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059": 1797226632.2909744,
+  "https://cointelegraph-tr.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts": 1797290774.399438,
+  "https://cointelegraph-tr.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules": 1797290774.399438,
+  "https://cointelegraph-tr.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network": 1797290774.399438,
+  "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353": 1797290774.399438,
+  "https://cointelegraph-tr.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities": 1797290774.399438,
+  "https://www.theblock.co/news/ecosystems/2026-12-14-jack-mallers-pushes-back-against-freezing-satoshi-bitcoin-we-do-not-confiscate-peoples-property-455324": 1797290774.399438,
+  "https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323": 1797290774.399438,
+  "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309": 1797290774.399438,
+  "https://www.theblock.co/news/ecosystems/2026-12-14-trezor-shipping-partner-leak-widens-include-114000-customers-455151": 1797290774.399438,
+  "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241": 1797290774.399438,
+  "https://www.theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142": 1797290774.399438,
+  "https://cointelegraph-tr.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion": 1797290774.399438,
+  "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132": 1797290774.399438,
+  "https://cointelegraph-tr.com/news/uk-inquiry-stablecoins-britcoin-tokenization": 1797290774.399438,
+  "https://cointelegraph-tr.com/news/vitalik-buterin-two-day-transfer-delay-fraud": 1797290774.399438,
+  "https://cointelegraph-tr.com/news/bitwise-crypto-etps-italy-retail-market": 1797290774.399438,
+  "https://cointelegraph-tr.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments": 1797290774.399438,
+  "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127": 1797290774.399438,
+  "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095": 1797290774.399438,
+  "https://cointelegraph-tr.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks": 1797290774.399438,
+  "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087": 1797290774.399438
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
