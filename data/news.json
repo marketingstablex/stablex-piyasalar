@@ -1,24 +1,47 @@
 {
- "updated": "2026-12-15T17:00:20Z",
+ "updated": "2026-12-16T07:59:21Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
   "theblock.co"
  ],
  "bySymbol": {
+  "AVAX": [
+   {
+    "title": "Ava Labs CEO’su Türkiye soruşturması sırasında tahmin piyasalarını tanıttığını reddetti",
+    "summary": "Türk haber ajansı İhlas Haber Ajansı, Ava Labs CEO'su Emin Gün Sirer'in X kullanıcı adını, şüphelilerin kullanıcıları tahmin piyasalarına yönlendirmek için kullandığı iddia edilen hesaplar arasında listeledi.",
+    "url": "https://cointelegraph-tr.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe",
+    "published": "2026-12-16T03:29:45Z",
+    "importance": 3
+   }
+  ],
   "BTC": [
    {
-    "title": "Strategy 500 Bitcoin satın aldı, imtiyazlı hisse geri alım limitini 5 milyar dolara yükseltti",
-    "summary": "Michael Saylor’ın Strategy şirketi Bitcoin varlıklarını 853.500 BTC’ye çıkarırken, yönetim kurulu imtiyazlı hisse geri alım yetkisini 5 milyar dolara yükseltti.",
-    "url": "https://cointelegraph-tr.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion",
-    "published": "2026-12-14T13:22:54Z",
+    "title": "Bitcoin'deki kayıplar 2015'ten bu yana en kötü ayı piyasasına işaret ediyor, senatörler WLFI'ın banka lisansını inceliyor ve daha fazlası",
+    "summary": "Zararda tutulan Bitcoin arzı 11 yılın en yüksek seviyesine ulaşırken, senatörler World Liberty Financial'ın banka lisansını incelemeye aldı.",
+    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
+    "published": "2026-12-16T05:40:00Z",
     "importance": 4
    },
    {
-    "title": "Bitcoin ETF'leri yedi haftada ilk kez 571 milyon dolarlık net giriş kaydetti",
-    "summary": "ABD spot Bitcoin ETF'leri altı haftalık net çıkış serisini sonlandırdı ancak yatırımcılar Federal Rezerv'in faiz artırmasının ardından para çekimlerine yeniden başladı.",
-    "url": "https://cointelegraph-tr.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks",
-    "published": "2026-12-14T07:36:02Z",
+    "title": "Kuantum satış dalgası ve kripto likit fonlarını bekleyen gelişmeler",
+    "summary": "Kuantum kaynaklı satış dalgası, Bitcoin'in üç gün içinde yaklaşık yüzde 30 düşmesine neden oldu. Kripto fon yöneticileri mevcut pozisyonlarını, riskleri ve takip ettikleri gelişmeleri değerlendiriyor.",
+    "url": "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072",
+    "published": "2026-12-16T01:25:00Z",
+    "importance": 4
+   },
+   {
+    "title": "Zararda tutulan bitcoin arzının payı, BTC Ekim ayından bu yana ilk haftalık kazancını silerken 11 yılın zirvesine ulaştı",
+    "summary": "K33, dolaşımdaki bitcoin arzının yaklaşık yüzde 60,7'sinin şu anda zararda tutulduğunu ve bunun 2015'ten bu yana görülen en yüksek oran olduğunu belirtti.",
+    "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+    "published": "2026-12-15T16:05:02Z",
+    "importance": 4
+   },
+   {
+    "title": "Ledger, bazı Bitcoin Taproot kullanıcılarını ve birden fazla cüzdan uygulamasını etkileyen rastgelelik hatasının detaylarını olay incelemesinde paylaştı",
+    "summary": "Ledger, saldırganların özel anahtarları kurtarmasına yol açabilecek ve belirli kripto cüzdan uygulamalarını etkileyen rastgelelik hatasının detaylarını paylaştı.",
+    "url": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
+    "published": "2026-12-15T13:59:32Z",
     "importance": 4
    },
    {
@@ -44,6 +67,20 @@
    }
   ],
   "ETH": [
+   {
+    "title": "Kuantum güvenli cüzdanlara geçişte acele etmek riske değmez, diyor Ethereum geliştiricisi",
+    "summary": "Özel kuantum sonrası cüzdanlara erken geçiş yapmak, kullanıcıların hesaplarına erişimlerini kaybetmesi ihtimali de dahil olmak üzere çeşitli riskler barındırıyor.",
+    "url": "https://cointelegraph-tr.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says",
+    "published": "2026-12-16T01:55:33Z",
+    "importance": 3
+   },
+   {
+    "title": "RedStone ve Securitize, Ethereum üzerindeki BlackRock'ın BUIDL fonu ve diğer tokenleştirilmiş fonların verileri için kuantum sonrası imzaları test ediyor",
+    "summary": "RedStone, BlackRock'ın BUIDL fonu dahil olmak üzere Ethereum üzerindeki tokenleştirilmiş fon verileri için kuantum sonrası imzaları test ediyor.",
+    "url": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
+    "published": "2026-12-15T13:35:02Z",
+    "importance": 3
+   },
    {
     "title": "Piyasa satış dalgasının ardından Ethereum staking kuyrukları 4'e 1'den fazla bir oranla çıkışlara yöneldi",
     "summary": "Salı günü Ethereum'un staking çıkış kuyruğu 1,45 milyon ETH seviyesindeydi ve bu rakam, stake etmeyi bekleyenlerin miktarının dört katından fazla oldu.",
@@ -71,13 +108,15 @@
     "url": "https://cointelegraph-tr.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities",
     "published": "2026-12-14T20:08:57Z",
     "importance": 3
-   },
+   }
+  ],
+  "LINK": [
    {
-    "title": "Tom Lee, risk varlığı satış dalgasının büyük ölçüde geride kaldığını söylüyor",
-    "summary": "Bitmine şirketi 7.578 ETH daha satın alırken 121 milyon dolarlık hisse geri alımı yaptı. Şirketin toplam ether varlıkları, 5,23 milyon ETH'si stake edilmiş varlıklar olmak üzere yaklaşık 6,11 milyon ETH seviyesinde bulunuyor.",
-    "url": "https://www.theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142",
-    "published": "2026-12-14T14:39:11Z",
-    "importance": 3
+    "title": "Chainlink, gerçek zamanlı NYSE hisse senedi ve ETF verilerini 70'ten fazla blok zincirine getiriyor",
+    "summary": "Chainlink'in DataLink hizmeti, tokenleştirilmiş hisse senetleri ile ETF'lerin fiyatlandırılmasına ve teminatların değerlenmesine yardımcı olmak amacıyla gerçek zamanlı NYSE tekliflerini ve işlem verilerini 70'ten fazla blok zincirine ulaştırıyor.",
+    "url": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
+    "published": "2026-12-15T13:31:02Z",
+    "importance": 4
    }
   ],
   "USDC": [
@@ -103,36 +142,19 @@
     "url": "https://cointelegraph-tr.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network",
     "published": "2026-12-14T21:27:06Z",
     "importance": 4
-   },
+   }
+  ],
+  "WLFI": [
    {
-    "title": "Tether, 2026'da 3.800'den fazla cüzdanı dondurarak toplamda 7,2 milyar dolarlık USDT'ye ulaştı",
-    "summary": "Tether, kolluk kuvvetleriyle birlikte 3.800'den fazla cüzdanı dondurduğunu ve toplamda dondurulan cüzdan sayısının 10.100'ü, dondurulan USDT miktarının ise 7,2 milyar doları aştığını açıkladı.",
-    "url": "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
-    "published": "2026-12-14T16:06:08Z",
+    "title": "Bitcoin'deki kayıplar 2015'ten bu yana en kötü ayı piyasasına işaret ediyor, senatörler WLFI'ın banka lisansını inceliyor ve daha fazlası",
+    "summary": "Zararda tutulan Bitcoin arzı 11 yılın en yüksek seviyesine ulaşırken, senatörler World Liberty Financial'ın banka lisansını incelemeye aldı.",
+    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
+    "published": "2026-12-16T05:40:00Z",
     "importance": 4
    }
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762": 1797012015.2086897,
-  "https://cointelegraph-tr.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions": 1797012015.2086897,
-  "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729": 1797012015.2086897,
-  "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733": 1797012015.2086897,
-  "https://cointelegraph-tr.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves": 1797012015.2086897,
-  "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711": 1797012015.2086897,
-  "https://cointelegraph-tr.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits": 1797012015.2086897,
-  "https://cointelegraph-tr.com/news/ledger-bitcoin-taproot-flaw-patched-november": 1797012015.2086897,
-  "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704": 1797012015.2086897,
-  "https://cointelegraph-tr.com/news/blockchaincom-secures-nigerian-sec-registration": 1797012015.2086897,
-  "https://cointelegraph-tr.com/news/washington-judge-rules-coinbase-staking-service-not-securities": 1797012015.2086897,
-  "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693": 1797012015.2086897,
-  "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689": 1797012015.2086897,
-  "https://cointelegraph-tr.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks": 1797012015.2086897,
-  "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684": 1797012015.2086897,
-  "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665": 1797012015.2086897,
-  "https://cointelegraph-tr.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself": 1797012015.2086897,
-  "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668": 1797012015.2086897,
-  "https://cointelegraph-tr.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade": 1797012015.2086897,
   "https://cointelegraph-tr.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says": 1797067592.5737875,
   "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016": 1797067592.5737875,
   "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1797067592.5737875,
@@ -186,7 +208,28 @@
   "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359": 1797354020.1033514,
   "https://cointelegraph-tr.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule": 1797354020.1033514,
   "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371": 1797354020.1033514,
-  "https://cointelegraph-tr.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers": 1797354020.1033514
+  "https://cointelegraph-tr.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers": 1797354020.1033514,
+  "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746": 1797407961.0035052,
+  "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704": 1797407961.0035052,
+  "https://cointelegraph-tr.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals": 1797407961.0035052,
+  "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725": 1797407961.0035052,
+  "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716": 1797407961.0035052,
+  "https://cointelegraph-tr.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe": 1797407961.0035052,
+  "https://cointelegraph-tr.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says": 1797407961.0035052,
+  "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072": 1797407961.0035052,
+  "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701": 1797407961.0035052,
+  "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693": 1797407961.0035052,
+  "https://cointelegraph-tr.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys": 1797407961.0035052,
+  "https://cointelegraph-tr.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push": 1797407961.0035052,
+  "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657": 1797407961.0035052,
+  "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628": 1797407961.0035052,
+  "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632": 1797407961.0035052,
+  "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631": 1797407961.0035052,
+  "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499": 1797407961.0035052,
+  "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465": 1797407961.0035052,
+  "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426": 1797407961.0035052,
+  "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390": 1797407961.0035052,
+  "https://cointelegraph-tr.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo": 1797407961.0035052
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
