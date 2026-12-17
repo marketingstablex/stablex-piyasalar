@@ -1,24 +1,26 @@
 {
- "updated": "2026-12-17T14:35:17Z",
+ "updated": "2026-12-17T19:18:06Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
   "theblock.co"
  ],
  "bySymbol": {
+  "ARB": [
+   {
+    "title": "S&P Global Risk Raporunda Ethereum Zirvede Yer Aldı, Base Sonuncu Oldu",
+    "summary": "S&P Global, hazırladığı blockchain risk raporunda Ethereum'a en güçlü risk puanını verdi. Ethereum bu değerlendirmeyle Solana, Arbitrum ve Base'in önünde yer aldı.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+    "published": "2026-12-17T16:28:17Z",
+    "importance": 3
+   }
+  ],
   "AVAX": [
    {
     "title": "Avalanche, Çok İmzalı Cüzdanlara Kuantum Sonrası Güvenlik Getirmek İçin Quill'i Tanuttu",
     "summary": "Avalanche'ın geliştirdiği Quill, mevcut akıllı sözleşme cüzdanlarının kuantuma dayanıklı imzalar kullanmasını sağlamaktadır.",
     "url": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
     "published": "2026-12-17T14:00:00Z",
-    "importance": 3
-   },
-   {
-    "title": "Ava Labs CEO’su Türkiye soruşturması sırasında tahmin piyasalarını tanıttığını reddetti",
-    "summary": "Türk haber ajansı İhlas Haber Ajansı, Ava Labs CEO'su Emin Gün Sirer'in X kullanıcı adını, şüphelilerin kullanıcıları tahmin piyasalarına yönlendirmek için kullandığı iddia edilen hesaplar arasında listeledi.",
-    "url": "https://cointelegraph-tr.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe",
-    "published": "2026-12-16T03:29:45Z",
     "importance": 3
    }
   ],
@@ -38,11 +40,18 @@
     "importance": 4
    },
    {
-    "title": "Bitcoin'deki kayıplar 2015'ten bu yana en kötü ayı piyasasına işaret ediyor, senatörler WLFI'ın banka lisansını inceliyor ve daha fazlası",
-    "summary": "Zararda tutulan Bitcoin arzı 11 yılın en yüksek seviyesine ulaşırken, senatörler World Liberty Financial'ın banka lisansını incelemeye aldı.",
-    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
-    "published": "2026-12-16T05:40:00Z",
-    "importance": 4
+    "title": "Bitcoin 500 Milyon Dolarlık Likidasyonun Ardından Yeniden 45.000 Doların Üzerine Çıktı",
+    "summary": "Bitcoin, son 24 saatte %6,3 oranında değer kazanarak yeniden 45.500 doların üzerine yükseldi. Bu süreçte kripto türev piyasalarında en az 500 milyon dolarlık tasfiye gerçekleşti.",
+    "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+    "published": "2026-12-17T16:20:22Z",
+    "importance": 3
+   },
+   {
+    "title": "CleanSpark 7.442 BTC Sattı ve Teksas'ta 585 MW Güç Onayı Aldı",
+    "summary": "CleanSpark, yaklaşık 372 milyon dolar karşılığında 7.442 BTC sattığını duyurdu. Şirket ayrıca Sealy ve Brazoria tesisleri genelinde 585 MW kapasite için nihai ERCOT sınıflandırmalarını aldı.",
+    "url": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953",
+    "published": "2026-12-17T16:01:35Z",
+    "importance": 3
    },
    {
     "title": "Bugün kriptoda yaşananlar",
@@ -61,6 +70,15 @@
     "importance": 3
    }
   ],
+  "EIGEN": [
+   {
+    "title": "Eigen Labs, Yapay Zekaya Odaklanmak İçin Token Enflasyonunu Bitirmeyi ve Token Yakmayı Planlıyor",
+    "summary": "Eigen Labs Büyümeden Sorumlu Başkanı JT Rose, 1 Şubat itibarıyla EIGEN token enflasyonunu sonlandırmayı hedeflediklerini açıkladı. Şirket bu kapsamda yaklaşık 60 milyon adet token yakmayı planlıyor.",
+    "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
+    "published": "2026-12-17T16:55:02Z",
+    "importance": 4
+   }
+  ],
   "ETH": [
    {
     "title": "Ethereum Vakfı Araştırmacıları Eliptik Eğri Kriptografisine Yönelik Daha Yıkıcı Bir Saldırı Buldu",
@@ -70,10 +88,35 @@
     "importance": 4
    },
    {
+    "title": "S&P Global Risk Raporunda Ethereum Zirvede Yer Aldı, Base Sonuncu Oldu",
+    "summary": "S&P Global, hazırladığı blockchain risk raporunda Ethereum'a en güçlü risk puanını verdi. Ethereum bu değerlendirmeyle Solana, Arbitrum ve Base'in önünde yer aldı.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+    "published": "2026-12-17T16:28:17Z",
+    "importance": 3
+   },
+   {
     "title": "Ethereum stake etme, 1,5 milyon ETH’lik çıkış kuyruğuna rağmen dayanıklı: Figment",
     "summary": "Figment, Ethereum stake etme çıkış kuyruğunun 1,52 milyon ETH’ye ulaştığını belirtiyor. Glamsterdam yükseltmesinin çıkış bekleme süresini 26 günden yaklaşık bir haftaya indirebileceği ifade ediliyor.",
     "url": "https://cointelegraph-tr.com/news/ethereum-staking-holds-up-exit-queue-figment",
     "published": "2026-12-16T13:15:00Z",
+    "importance": 3
+   }
+  ],
+  "LINK": [
+   {
+    "title": "Ondo Perps, 16 ABD Hisse Senedi Vadeli Piyasası İçin Chainlink Data Streams'i Tercih Etti",
+    "summary": "Ondo Perps; Apple, Coinbase ve Tesla dahil olmak üzere ABD hisse senetleri ve ETF'lerine ait 16 sürekli vadeli piyasanın 5/24 fiyatlandırılması için Chainlink Data Streams'i kullanmaya başladı.",
+    "url": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
+    "published": "2026-12-17T18:05:02Z",
+    "importance": 3
+   }
+  ],
+  "ONDO": [
+   {
+    "title": "Ondo Perps, 16 ABD Hisse Senedi Vadeli Piyasası İçin Chainlink Data Streams'i Tercih Etti",
+    "summary": "Ondo Perps; Apple, Coinbase ve Tesla dahil olmak üzere ABD hisse senetleri ve ETF'lerine ait 16 sürekli vadeli piyasanın 5/24 fiyatlandırılması için Chainlink Data Streams'i kullanmaya başladı.",
+    "url": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
+    "published": "2026-12-17T18:05:02Z",
     "importance": 3
    }
   ],
@@ -84,15 +127,13 @@
     "url": "https://cointelegraph-tr.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality",
     "published": "2026-12-17T11:39:11Z",
     "importance": 4
-   }
-  ],
-  "WLFI": [
+   },
    {
-    "title": "Bitcoin'deki kayıplar 2015'ten bu yana en kötü ayı piyasasına işaret ediyor, senatörler WLFI'ın banka lisansını inceliyor ve daha fazlası",
-    "summary": "Zararda tutulan Bitcoin arzı 11 yılın en yüksek seviyesine ulaşırken, senatörler World Liberty Financial'ın banka lisansını incelemeye aldı.",
-    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
-    "published": "2026-12-16T05:40:00Z",
-    "importance": 4
+    "title": "S&P Global Risk Raporunda Ethereum Zirvede Yer Aldı, Base Sonuncu Oldu",
+    "summary": "S&P Global, hazırladığı blockchain risk raporunda Ethereum'a en güçlü risk puanını verdi. Ethereum bu değerlendirmeyle Solana, Arbitrum ve Base'in önünde yer aldı.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+    "published": "2026-12-17T16:28:17Z",
+    "importance": 3
    }
   ]
  },
@@ -192,7 +233,17 @@
   "https://cointelegraph-tr.com/news/eu-22-russia-sanctions-package-crypto-firms": 1797518117.3431752,
   "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896": 1797518117.3431752,
   "https://cointelegraph-tr.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade": 1797518117.3431752,
-  "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887": 1797518117.3431752
+  "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887": 1797518117.3431752,
+  "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008": 1797535086.9212744,
+  "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969": 1797535086.9212744,
+  "https://cointelegraph-tr.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms": 1797535086.9212744,
+  "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688": 1797535086.9212744,
+  "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974": 1797535086.9212744,
+  "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943": 1797535086.9212744,
+  "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966": 1797535086.9212744,
+  "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953": 1797535086.9212744,
+  "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938": 1797535086.9212744,
+  "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937": 1797535086.9212744
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
