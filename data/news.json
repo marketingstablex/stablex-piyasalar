@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:09:43Z",
+ "updated": "2026-12-17T14:35:17Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -7,6 +7,13 @@
  ],
  "bySymbol": {
   "AVAX": [
+   {
+    "title": "Avalanche, Çok İmzalı Cüzdanlara Kuantum Sonrası Güvenlik Getirmek İçin Quill'i Tanuttu",
+    "summary": "Avalanche'ın geliştirdiği Quill, mevcut akıllı sözleşme cüzdanlarının kuantuma dayanıklı imzalar kullanmasını sağlamaktadır.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
+    "published": "2026-12-17T14:00:00Z",
+    "importance": 3
+   },
    {
     "title": "Ava Labs CEO’su Türkiye soruşturması sırasında tahmin piyasalarını tanıttığını reddetti",
     "summary": "Türk haber ajansı İhlas Haber Ajansı, Ava Labs CEO'su Emin Gün Sirer'in X kullanıcı adını, şüphelilerin kullanıcıları tahmin piyasalarına yönlendirmek için kullandığı iddia edilen hesaplar arasında listeledi.",
@@ -38,13 +45,6 @@
     "importance": 4
    },
    {
-    "title": "AI makalesi kriptografik ilerleme iddiasında bulundu, Bitcoin için acil tehdit oluşturmuyor",
-    "summary": "Önerilen klasik algoritmanın Bitcoin özel anahtarlarını kurtarmak için pratik bir kestirme sunmadığı belirtiliyor. Ancak bu durumun uzun süredir geçerli olan güvenlik varsayımlarına meydan okuyabileceği ifade ediliyor.",
-    "url": "https://cointelegraph-tr.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat",
-    "published": "2026-12-16T13:05:34Z",
-    "importance": 3
-   },
-   {
     "title": "Bugün kriptoda yaşananlar",
     "summary": "Bitcoin fiyatını, blockchain'i, DeFi'yi, Web3'ü ve kripto düzenlemelerini etkileyen günlük trendler ve olaylarla ilgili son haberler yer alıyor.",
     "url": "https://cointelegraph-tr.com/news/what-happened-in-crypto-today",
@@ -63,18 +63,27 @@
   ],
   "ETH": [
    {
+    "title": "Ethereum Vakfı Araştırmacıları Eliptik Eğri Kriptografisine Yönelik Daha Yıkıcı Bir Saldırı Buldu",
+    "summary": "Justin Drake, yedi Ethereum Vakfı araştırmacısının eliptik eğri kriptografisi üzerinde çok daha yıkıcı bir saldırı tespit ettiğini açıkladı.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
+    "published": "2026-12-17T13:31:40Z",
+    "importance": 4
+   },
+   {
     "title": "Ethereum stake etme, 1,5 milyon ETH’lik çıkış kuyruğuna rağmen dayanıklı: Figment",
     "summary": "Figment, Ethereum stake etme çıkış kuyruğunun 1,52 milyon ETH’ye ulaştığını belirtiyor. Glamsterdam yükseltmesinin çıkış bekleme süresini 26 günden yaklaşık bir haftaya indirebileceği ifade ediliyor.",
     "url": "https://cointelegraph-tr.com/news/ethereum-staking-holds-up-exit-queue-figment",
     "published": "2026-12-16T13:15:00Z",
     "importance": 3
-   },
+   }
+  ],
+  "SOL": [
    {
-    "title": "Kuantum güvenli cüzdanlara geçişte acele etmek riske değmez, diyor Ethereum geliştiricisi",
-    "summary": "Özel kuantum sonrası cüzdanlara erken geçiş yapmak, kullanıcıların hesaplarına erişimlerini kaybetmesi ihtimali de dahil olmak üzere çeşitli riskler barındırıyor.",
-    "url": "https://cointelegraph-tr.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says",
-    "published": "2026-12-16T01:55:33Z",
-    "importance": 3
+    "title": "Solana Kurucu Ortağı, 2027'nin İlk Çeyreğinde Kuantuma Dayanıklı Blok Kesinliğini Hedefliyor",
+    "summary": "Yeni teklif, kullanıcıların işlem imzalama biçimini değiştirmeden doğrulayıcıların blok kesinliğini kanıtlamak için kuantuma dayanıklı imzalar kullanmasına olanak tanıyacak.",
+    "url": "https://cointelegraph-tr.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality",
+    "published": "2026-12-17T11:39:11Z",
+    "importance": 4
    }
   ],
   "WLFI": [
@@ -172,7 +181,18 @@
   "https://cointelegraph-tr.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity": 1797468819.3141682,
   "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856": 1797468819.3141682,
   "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872": 1797491383.4839125,
-  "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864": 1797491383.4839125
+  "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864": 1797491383.4839125,
+  "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835": 1797518117.3431752,
+  "https://cointelegraph-tr.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis": 1797518117.3431752,
+  "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926": 1797518117.3431752,
+  "https://cointelegraph-tr.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins": 1797518117.3431752,
+  "https://cointelegraph-tr.com/news/fireblocks-api-system-prevented-500m-crypto-theft": 1797518117.3431752,
+  "https://cointelegraph-tr.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality": 1797518117.3431752,
+  "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903": 1797518117.3431752,
+  "https://cointelegraph-tr.com/news/eu-22-russia-sanctions-package-crypto-firms": 1797518117.3431752,
+  "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896": 1797518117.3431752,
+  "https://cointelegraph-tr.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade": 1797518117.3431752,
+  "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887": 1797518117.3431752
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
