@@ -1,12 +1,35 @@
 {
- "updated": "2026-12-18T15:42:20Z",
+ "updated": "2026-12-18T20:28:13Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
   "theblock.co"
  ],
  "bySymbol": {
+  "AAVE": [
+   {
+    "title": "Aave, Ethereum’daki Kelp borcunu kapatmak için 53 milyon dolarlık hazine katkısını değerlendiriyor",
+    "summary": "Aralık ayındaki satış dalgasından elde edilen tasfiye geliri, Aave’nin Ethereum’daki finansman açığını kapatmasına yardımcı oldu ancak Arbitrum’da 40 milyon dolarlık açık devam ediyor.",
+    "url": "https://cointelegraph-tr.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
+    "published": "2026-12-18T12:00:07Z",
+    "importance": 4
+   }
+  ],
   "ARB": [
+   {
+    "title": "Aave, Ethereum’daki Kelp borcunu kapatmak için 53 milyon dolarlık hazine katkısını değerlendiriyor",
+    "summary": "Aralık ayındaki satış dalgasından elde edilen tasfiye geliri, Aave’nin Ethereum’daki finansman açığını kapatmasına yardımcı oldu ancak Arbitrum’da 40 milyon dolarlık açık devam ediyor.",
+    "url": "https://cointelegraph-tr.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
+    "published": "2026-12-18T12:00:07Z",
+    "importance": 4
+   },
+   {
+    "title": "Standard Chartered, kripto satış baskısına rağmen Arbitrum için yükseliş görünümünü koruyor",
+    "summary": "Standard Chartered'dan Geoffrey Kendrick, Bitcoin fiyat tahminlerini düşürmesine rağmen Arbitrum hakkındaki yükseliş yönlü görüşünü korudu.",
+    "url": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
+    "published": "2026-12-18T14:00:00Z",
+    "importance": 3
+   },
    {
     "title": "S&P Global Risk Raporunda Ethereum Zirvede Yer Aldı, Base Sonuncu Oldu",
     "summary": "S&P Global, hazırladığı blockchain risk raporunda Ethereum'a en güçlü risk puanını verdi. Ethereum bu değerlendirmeyle Solana, Arbitrum ve Base'in önünde yer aldı.",
@@ -26,6 +49,13 @@
   ],
   "BTC": [
    {
+    "title": "Bitcoin geliştiricileri BTC’yi kuantum hırsızlığından korumak için “Waystone”u tanıttı",
+    "summary": "Revize edilen öneri, Bitcoin kullanıcılarına fonlarını gelecekteki kuantum bilişim saldırılarına karşı nasıl koruyacakları konusunda daha fazla kontrol sağlayacak.",
+    "url": "https://cointelegraph-tr.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone",
+    "published": "2026-12-18T09:54:19Z",
+    "importance": 4
+   },
+   {
     "title": "JPMorgan, Kuantum Korkularının Bitcoin Yatırımcılarını 'Aşırı Ayı' Eğilimine Soktuğunu Söyledi, Justin Drake Daha Ciddi Bir Kriptografik Saldırı Konusunda Uyardı",
     "summary": "JPMorgan, kuantum korkuları nedeniyle Bitcoin pozisyonlarının 'aşırı ayı' eğilimine girdiğini belirtti. Ethereum'dan Justin Drake ise daha yıkıcı bir kriptografik saldırı konusunda uyarıda bulundu.",
     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
@@ -40,17 +70,17 @@
     "importance": 4
    },
    {
-    "title": "BTC Sahipleri Kuantum Maruziyetini Azaltıyor, Yapay Zeka Araştırmaları Bitcoin Kriptografisini Kırmanın Pratik Olmayan Yolunu İddia Ediyor ve Daha Fazlası",
-    "summary": "CryptoQuant verilerine göre Bitcoin'in kuantum maruziyetine sahip arzı 919.000 BTC azaldı. Yapay zeka araştırmaları ise Bitcoin'in kriptografisini kırmak için teorik ancak pratik olmayan bir yöntem öne sürdü.",
-    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
-    "published": "2026-12-17T04:35:00Z",
-    "importance": 4
+    "title": "Standard Chartered, kripto satış baskısına rağmen Arbitrum için yükseliş görünümünü koruyor",
+    "summary": "Standard Chartered'dan Geoffrey Kendrick, Bitcoin fiyat tahminlerini düşürmesine rağmen Arbitrum hakkındaki yükseliş yönlü görüşünü korudu.",
+    "url": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
+    "published": "2026-12-18T14:00:00Z",
+    "importance": 3
    },
    {
-    "title": "Bitcoin Geliştiricileri, Topluluk Tepkilerinin Ardından Güncellenmiş 'Waystone' Kuantum Yükseltme Teklifini Yayınladı",
-    "summary": "Bitcoin geliştiricileri, Tripwire özelliğini ve beklenen devre dışı bırakmayı kaldıran güncellenmiş 'Waystone' teklifini yayınladı.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
-    "published": "2026-12-18T04:44:13Z",
+    "title": "On yılı aşkın süredir hareketsiz duran dört Bitcoin adresi yaklaşık 92 milyon dolar değerinde BTC taşıdı",
+    "summary": "2011 ve 2016 yıllarında Bitcoin alan dört dormant adres, yaklaşık 92 milyon dolar değerinde BTC transfer etti.",
+    "url": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+    "published": "2026-12-18T10:42:08Z",
     "importance": 3
    },
    {
@@ -78,6 +108,20 @@
    }
   ],
   "ETH": [
+   {
+    "title": "Ethereum geliştiricileri, kuantum sonrası güvenliğe öncelik vermek için 20 Hegota teklifini rafa kaldırdı",
+    "summary": "Ethereum geliştiricileri, ağın kuantum sonrası göçüne öncelik vermek amacıyla 20 Hegotá teklifini geri çekti.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+    "published": "2026-12-18T16:53:55Z",
+    "importance": 4
+   },
+   {
+    "title": "Aave, Ethereum’daki Kelp borcunu kapatmak için 53 milyon dolarlık hazine katkısını değerlendiriyor",
+    "summary": "Aralık ayındaki satış dalgasından elde edilen tasfiye geliri, Aave’nin Ethereum’daki finansman açığını kapatmasına yardımcı oldu ancak Arbitrum’da 40 milyon dolarlık açık devam ediyor.",
+    "url": "https://cointelegraph-tr.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
+    "published": "2026-12-18T12:00:07Z",
+    "importance": 4
+   },
    {
     "title": "JPMorgan, Kuantum Korkularının Bitcoin Yatırımcılarını 'Aşırı Ayı' Eğilimine Soktuğunu Söyledi, Justin Drake Daha Ciddi Bir Kriptografik Saldırı Konusunda Uyardı",
     "summary": "JPMorgan, kuantum korkuları nedeniyle Bitcoin pozisyonlarının 'aşırı ayı' eğilimine girdiğini belirtti. Ethereum'dan Justin Drake ise daha yıkıcı bir kriptografik saldırı konusunda uyarıda bulundu.",
@@ -255,7 +299,17 @@
   "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053": 1797583385.9035497,
   "https://cointelegraph-tr.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade": 1797583385.9035497,
   "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043": 1797583385.9035497,
-  "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080": 1797608540.8735015
+  "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080": 1797608540.8735015,
+  "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171": 1797625693.9082744,
+  "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159": 1797625693.9082744,
+  "https://cointelegraph-tr.com/news/bitget-receives-full-vasp-license-dubais-vara": 1797625693.9082744,
+  "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108": 1797625693.9082744,
+  "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121": 1797625693.9082744,
+  "https://cointelegraph-tr.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt": 1797625693.9082744,
+  "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092": 1797625693.9082744,
+  "https://cointelegraph-tr.com/news/perps-okx-22x-surge-europe-2026": 1797625693.9082744,
+  "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093": 1797625693.9082744,
+  "https://cointelegraph-tr.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone": 1797625693.9082744
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
