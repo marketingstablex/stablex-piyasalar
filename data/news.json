@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:09:06Z",
+ "updated": "2026-12-18T08:43:05Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -26,17 +26,17 @@
   ],
   "BTC": [
    {
+    "title": "JPMorgan, Kuantum Korkularının Bitcoin Yatırımcılarını 'Aşırı Ayı' Eğilimine Soktuğunu Söyledi, Justin Drake Daha Ciddi Bir Kriptografik Saldırı Konusunda Uyardı",
+    "summary": "JPMorgan, kuantum korkuları nedeniyle Bitcoin pozisyonlarının 'aşırı ayı' eğilimine girdiğini belirtti. Ethereum'dan Justin Drake ise daha yıkıcı bir kriptografik saldırı konusunda uyarıda bulundu.",
+    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+    "published": "2026-12-18T05:40:00Z",
+    "importance": 4
+   },
+   {
     "title": "Block, Cash App’in kara para aklamayı önleme ihlalleri nedeniyle 964 milyon dolarlık cezayı kabul etti",
     "summary": "Savcılar, suçluların platformu istismar ettiğini bilmesine rağmen Block’un Bitcoin işlemleriyle ilişkili kara para aklama risklerini yeterince ele almadığını belirtti.",
     "url": "https://cointelegraph-tr.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures",
     "published": "2026-12-18T00:18:02Z",
-    "importance": 4
-   },
-   {
-    "title": "JPMorgan, kuantum korkuları nedeniyle Bitcoin pozisyonlarının 'aşırı düşüş eğilimine' girdiğini söylüyor",
-    "summary": "JPMorgan'ın bazı bitcoin pozisyon ve akış göstergeleri, kuantum bilgisayarların Bitcoin'e oluşturabileceği tehdit endişeleri nedeniyle aşırı düşüş bölgesine geçti.",
-    "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
-    "published": "2026-12-17T20:22:00Z",
     "importance": 4
    },
    {
@@ -47,11 +47,11 @@
     "importance": 4
    },
    {
-    "title": "Bitcoin ETF çıkışları sürdürülebilir talep hakkında şüpheler uyandırırken 44.000 doların altında durakladı",
-    "summary": "Dört günlük spot ETF çıkışlarının geçen haftaki 809 milyon dolarlık net girişi neredeyse tamamen silmesiyle Bitcoin 44.000 doların altında işlem görüyor.",
-    "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
-    "published": "2026-12-16T15:15:50Z",
-    "importance": 4
+    "title": "Bitcoin Geliştiricileri, Topluluk Tepkilerinin Ardından Güncellenmiş 'Waystone' Kuantum Yükseltme Teklifini Yayınladı",
+    "summary": "Bitcoin geliştiricileri, Tripwire özelliğini ve beklenen devre dışı bırakmayı kaldıran güncellenmiş 'Waystone' teklifini yayınladı.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+    "published": "2026-12-18T04:44:13Z",
+    "importance": 3
    },
    {
     "title": "Bitcoin 500 Milyon Dolarlık Likidasyonun Ardından Yeniden 45.000 Doların Üzerine Çıktı",
@@ -79,11 +79,25 @@
   ],
   "ETH": [
    {
+    "title": "JPMorgan, Kuantum Korkularının Bitcoin Yatırımcılarını 'Aşırı Ayı' Eğilimine Soktuğunu Söyledi, Justin Drake Daha Ciddi Bir Kriptografik Saldırı Konusunda Uyardı",
+    "summary": "JPMorgan, kuantum korkuları nedeniyle Bitcoin pozisyonlarının 'aşırı ayı' eğilimine girdiğini belirtti. Ethereum'dan Justin Drake ise daha yıkıcı bir kriptografik saldırı konusunda uyarıda bulundu.",
+    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+    "published": "2026-12-18T05:40:00Z",
+    "importance": 4
+   },
+   {
     "title": "Ethereum Vakfı Araştırmacıları Eliptik Eğri Kriptografisine Yönelik Daha Yıkıcı Bir Saldırı Buldu",
     "summary": "Justin Drake, yedi Ethereum Vakfı araştırmacısının eliptik eğri kriptografisi üzerinde çok daha yıkıcı bir saldırı tespit ettiğini açıkladı.",
     "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
     "published": "2026-12-17T13:31:40Z",
     "importance": 4
+   },
+   {
+    "title": "Kripto şirketleri Ethereum’un kuantum yükseltmesinde esneklik istiyor",
+    "summary": "Kripto şirketleri, Ethereum geliştiricilerinin desteklenecek kuantuma dirençli imza şemalarına ilişkin tercihlerinin düzenleyici uyum ve maliyet açısından sonuçları olabileceği uyarısında bulundu.",
+    "url": "https://cointelegraph-tr.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade",
+    "published": "2026-12-18T04:43:46Z",
+    "importance": 3
    },
    {
     "title": "S&P Global Risk Raporunda Ethereum Zirvede Yer Aldı, Base Sonuncu Oldu",
@@ -129,11 +143,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073": 1797226632.2909744,
-  "https://cointelegraph-tr.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week": 1797226632.2909744,
-  "https://cointelegraph-tr.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain": 1797226632.2909744,
-  "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068": 1797226632.2909744,
-  "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059": 1797226632.2909744,
   "https://cointelegraph-tr.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts": 1797290774.399438,
   "https://cointelegraph-tr.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules": 1797290774.399438,
   "https://cointelegraph-tr.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network": 1797290774.399438,
@@ -240,7 +249,12 @@
   "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018": 1797548494.2884436,
   "https://cointelegraph-tr.com/news/russia-brazil-move-close-gaps-crypto-regulation": 1797548494.2884436,
   "https://cointelegraph-tr.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia": 1797559746.8987744,
-  "https://cointelegraph-tr.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures": 1797559746.8987744
+  "https://cointelegraph-tr.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures": 1797559746.8987744,
+  "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074": 1797583385.9035497,
+  "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033": 1797583385.9035497,
+  "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053": 1797583385.9035497,
+  "https://cointelegraph-tr.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade": 1797583385.9035497,
+  "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043": 1797583385.9035497
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
