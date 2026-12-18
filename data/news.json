@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:43:05Z",
+ "updated": "2026-12-18T15:42:20Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -254,7 +254,8 @@
   "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033": 1797583385.9035497,
   "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053": 1797583385.9035497,
   "https://cointelegraph-tr.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade": 1797583385.9035497,
-  "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043": 1797583385.9035497
+  "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043": 1797583385.9035497,
+  "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080": 1797608540.8735015
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
