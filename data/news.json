@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:57:46Z",
+ "updated": "2026-12-19T10:40:30Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -102,24 +102,6 @@
     "summary": "Kripto şirketleri, Ethereum geliştiricilerinin desteklenecek kuantuma dirençli imza şemalarına ilişkin tercihlerinin düzenleyici uyum ve maliyet açısından sonuçları olabileceği uyarısında bulundu.",
     "url": "https://cointelegraph-tr.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade",
     "published": "2026-12-18T04:43:46Z",
-    "importance": 3
-   }
-  ],
-  "LINK": [
-   {
-    "title": "Ondo Perps, 16 ABD Hisse Senedi Vadeli Piyasası İçin Chainlink Data Streams'i Tercih Etti",
-    "summary": "Ondo Perps; Apple, Coinbase ve Tesla dahil olmak üzere ABD hisse senetleri ve ETF'lerine ait 16 sürekli vadeli piyasanın 5/24 fiyatlandırılması için Chainlink Data Streams'i kullanmaya başladı.",
-    "url": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
-    "published": "2026-12-17T18:05:02Z",
-    "importance": 3
-   }
-  ],
-  "ONDO": [
-   {
-    "title": "Ondo Perps, 16 ABD Hisse Senedi Vadeli Piyasası İçin Chainlink Data Streams'i Tercih Etti",
-    "summary": "Ondo Perps; Apple, Coinbase ve Tesla dahil olmak üzere ABD hisse senetleri ve ETF'lerine ait 16 sürekli vadeli piyasanın 5/24 fiyatlandırılması için Chainlink Data Streams'i kullanmaya başladı.",
-    "url": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
-    "published": "2026-12-17T18:05:02Z",
     "importance": 3
    }
   ]
@@ -233,7 +215,8 @@
   "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186": 1797637948.2382863,
   "https://cointelegraph-tr.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers": 1797637948.2382863,
   "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187": 1797637948.2382863,
-  "https://cointelegraph-tr.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization": 1797637948.2382863
+  "https://cointelegraph-tr.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization": 1797637948.2382863,
+  "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197": 1797676830.7239313
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
