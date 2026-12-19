@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:52:28Z",
+ "updated": "2026-12-19T04:57:46Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -28,22 +28,6 @@
     "summary": "Standard Chartered'dan Geoffrey Kendrick, Bitcoin fiyat tahminlerini düşürmesine rağmen Arbitrum hakkındaki yükseliş yönlü görüşünü korudu.",
     "url": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
     "published": "2026-12-18T14:00:00Z",
-    "importance": 3
-   },
-   {
-    "title": "S&P Global Risk Raporunda Ethereum Zirvede Yer Aldı, Base Sonuncu Oldu",
-    "summary": "S&P Global, hazırladığı blockchain risk raporunda Ethereum'a en güçlü risk puanını verdi. Ethereum bu değerlendirmeyle Solana, Arbitrum ve Base'in önünde yer aldı.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
-    "published": "2026-12-17T16:28:17Z",
-    "importance": 3
-   }
-  ],
-  "AVAX": [
-   {
-    "title": "Avalanche, Çok İmzalı Cüzdanlara Kuantum Sonrası Güvenlik Getirmek İçin Quill'i Tanuttu",
-    "summary": "Avalanche'ın geliştirdiği Quill, mevcut akıllı sözleşme cüzdanlarının kuantuma dayanıklı imzalar kullanmasını sağlamaktadır.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
-    "published": "2026-12-17T14:00:00Z",
     "importance": 3
    }
   ],
@@ -89,29 +73,6 @@
     "url": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
     "published": "2026-12-18T10:42:08Z",
     "importance": 3
-   },
-   {
-    "title": "Bitcoin 500 Milyon Dolarlık Likidasyonun Ardından Yeniden 45.000 Doların Üzerine Çıktı",
-    "summary": "Bitcoin, son 24 saatte %6,3 oranında değer kazanarak yeniden 45.500 doların üzerine yükseldi. Bu süreçte kripto türev piyasalarında en az 500 milyon dolarlık tasfiye gerçekleşti.",
-    "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
-    "published": "2026-12-17T16:20:22Z",
-    "importance": 3
-   },
-   {
-    "title": "CleanSpark 7.442 BTC Sattı ve Teksas'ta 585 MW Güç Onayı Aldı",
-    "summary": "CleanSpark, yaklaşık 372 milyon dolar karşılığında 7.442 BTC sattığını duyurdu. Şirket ayrıca Sealy ve Brazoria tesisleri genelinde 585 MW kapasite için nihai ERCOT sınıflandırmalarını aldı.",
-    "url": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953",
-    "published": "2026-12-17T16:01:35Z",
-    "importance": 3
-   }
-  ],
-  "EIGEN": [
-   {
-    "title": "Eigen Labs, Yapay Zekaya Odaklanmak İçin Token Enflasyonunu Bitirmeyi ve Token Yakmayı Planlıyor",
-    "summary": "Eigen Labs Büyümeden Sorumlu Başkanı JT Rose, 1 Şubat itibarıyla EIGEN token enflasyonunu sonlandırmayı hedeflediklerini açıkladı. Şirket bu kapsamda yaklaşık 60 milyon adet token yakmayı planlıyor.",
-    "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
-    "published": "2026-12-17T16:55:02Z",
-    "importance": 4
    }
   ],
   "ETH": [
@@ -137,24 +98,10 @@
     "importance": 4
    },
    {
-    "title": "Ethereum Vakfı Araştırmacıları Eliptik Eğri Kriptografisine Yönelik Daha Yıkıcı Bir Saldırı Buldu",
-    "summary": "Justin Drake, yedi Ethereum Vakfı araştırmacısının eliptik eğri kriptografisi üzerinde çok daha yıkıcı bir saldırı tespit ettiğini açıkladı.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
-    "published": "2026-12-17T13:31:40Z",
-    "importance": 4
-   },
-   {
     "title": "Kripto şirketleri Ethereum’un kuantum yükseltmesinde esneklik istiyor",
     "summary": "Kripto şirketleri, Ethereum geliştiricilerinin desteklenecek kuantuma dirençli imza şemalarına ilişkin tercihlerinin düzenleyici uyum ve maliyet açısından sonuçları olabileceği uyarısında bulundu.",
     "url": "https://cointelegraph-tr.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade",
     "published": "2026-12-18T04:43:46Z",
-    "importance": 3
-   },
-   {
-    "title": "S&P Global Risk Raporunda Ethereum Zirvede Yer Aldı, Base Sonuncu Oldu",
-    "summary": "S&P Global, hazırladığı blockchain risk raporunda Ethereum'a en güçlü risk puanını verdi. Ethereum bu değerlendirmeyle Solana, Arbitrum ve Base'in önünde yer aldı.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
-    "published": "2026-12-17T16:28:17Z",
     "importance": 3
    }
   ],
@@ -173,15 +120,6 @@
     "summary": "Ondo Perps; Apple, Coinbase ve Tesla dahil olmak üzere ABD hisse senetleri ve ETF'lerine ait 16 sürekli vadeli piyasanın 5/24 fiyatlandırılması için Chainlink Data Streams'i kullanmaya başladı.",
     "url": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
     "published": "2026-12-17T18:05:02Z",
-    "importance": 3
-   }
-  ],
-  "SOL": [
-   {
-    "title": "S&P Global Risk Raporunda Ethereum Zirvede Yer Aldı, Base Sonuncu Oldu",
-    "summary": "S&P Global, hazırladığı blockchain risk raporunda Ethereum'a en güçlü risk puanını verdi. Ethereum bu değerlendirmeyle Solana, Arbitrum ve Base'in önünde yer aldı.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
-    "published": "2026-12-17T16:28:17Z",
     "importance": 3
    }
   ]
