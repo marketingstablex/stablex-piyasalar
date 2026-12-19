@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:40:30Z",
+ "updated": "2026-12-19T15:50:38Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -51,13 +51,6 @@
     "summary": "JPMorgan, kuantum korkuları nedeniyle Bitcoin pozisyonlarının 'aşırı ayı' eğilimine girdiğini belirtti. Ethereum'dan Justin Drake ise daha yıkıcı bir kriptografik saldırı konusunda uyarıda bulundu.",
     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
     "published": "2026-12-18T05:40:00Z",
-    "importance": 4
-   },
-   {
-    "title": "Block, Cash App’in kara para aklamayı önleme ihlalleri nedeniyle 964 milyon dolarlık cezayı kabul etti",
-    "summary": "Savcılar, suçluların platformu istismar ettiğini bilmesine rağmen Block’un Bitcoin işlemleriyle ilişkili kara para aklama risklerini yeterince ele almadığını belirtti.",
-    "url": "https://cointelegraph-tr.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures",
-    "published": "2026-12-18T00:18:02Z",
     "importance": 4
    },
    {
