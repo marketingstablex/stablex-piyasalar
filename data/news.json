@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:50:38Z",
+ "updated": "2026-12-19T19:45:56Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -47,13 +47,6 @@
     "importance": 4
    },
    {
-    "title": "JPMorgan, Kuantum Korkularının Bitcoin Yatırımcılarını 'Aşırı Ayı' Eğilimine Soktuğunu Söyledi, Justin Drake Daha Ciddi Bir Kriptografik Saldırı Konusunda Uyardı",
-    "summary": "JPMorgan, kuantum korkuları nedeniyle Bitcoin pozisyonlarının 'aşırı ayı' eğilimine girdiğini belirtti. Ethereum'dan Justin Drake ise daha yıkıcı bir kriptografik saldırı konusunda uyarıda bulundu.",
-    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-    "published": "2026-12-18T05:40:00Z",
-    "importance": 4
-   },
-   {
     "title": "Standard Chartered, kripto satış baskısına rağmen Arbitrum için yükseliş görünümünü koruyor",
     "summary": "Standard Chartered'dan Geoffrey Kendrick, Bitcoin fiyat tahminlerini düşürmesine rağmen Arbitrum hakkındaki yükseliş yönlü görüşünü korudu.",
     "url": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
@@ -84,38 +77,24 @@
     "importance": 4
    },
    {
-    "title": "JPMorgan, Kuantum Korkularının Bitcoin Yatırımcılarını 'Aşırı Ayı' Eğilimine Soktuğunu Söyledi, Justin Drake Daha Ciddi Bir Kriptografik Saldırı Konusunda Uyardı",
-    "summary": "JPMorgan, kuantum korkuları nedeniyle Bitcoin pozisyonlarının 'aşırı ayı' eğilimine girdiğini belirtti. Ethereum'dan Justin Drake ise daha yıkıcı bir kriptografik saldırı konusunda uyarıda bulundu.",
-    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-    "published": "2026-12-18T05:40:00Z",
-    "importance": 4
-   },
+    "title": "Gala Games hackerı, Fusionist saldırısıyla bağlantılı olduğu belirtilen olayda 4,5 milyon dolar ele geçirdi",
+    "summary": "Gala, Ethereum köprüsünü durdurarak saldırıyı durdurmaya çalışmış ancak saldırgan köprüyü tekrar açarak fonları çekmiştir. Araştırmacılar, bu olayın son Fusionist saldırısıyla bağlantılı olduğunu belirtmektedir.",
+    "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+    "published": "2026-12-19T18:32:21Z",
+    "importance": 3
+   }
+  ],
+  "GALA": [
    {
-    "title": "Kripto şirketleri Ethereum’un kuantum yükseltmesinde esneklik istiyor",
-    "summary": "Kripto şirketleri, Ethereum geliştiricilerinin desteklenecek kuantuma dirençli imza şemalarına ilişkin tercihlerinin düzenleyici uyum ve maliyet açısından sonuçları olabileceği uyarısında bulundu.",
-    "url": "https://cointelegraph-tr.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade",
-    "published": "2026-12-18T04:43:46Z",
+    "title": "Gala Games hackerı, Fusionist saldırısıyla bağlantılı olduğu belirtilen olayda 4,5 milyon dolar ele geçirdi",
+    "summary": "Gala, Ethereum köprüsünü durdurarak saldırıyı durdurmaya çalışmış ancak saldırgan köprüyü tekrar açarak fonları çekmiştir. Araştırmacılar, bu olayın son Fusionist saldırısıyla bağlantılı olduğunu belirtmektedir.",
+    "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+    "published": "2026-12-19T18:32:21Z",
     "importance": 3
    }
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362": 1797354020.1033514,
-  "https://cointelegraph-tr.com/news/ledger-traces-private-key-vulnerability-operating-system-bug": 1797354020.1033514,
-  "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432": 1797354020.1033514,
-  "https://cointelegraph-tr.com/news/euroclear-french-central-bank-tokenized-debt": 1797354020.1033514,
-  "https://cointelegraph-tr.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts": 1797354020.1033514,
-  "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300": 1797354020.1033514,
-  "https://cointelegraph-tr.com/news/esma-urge-avoid-unauthorized-providers-mica": 1797354020.1033514,
-  "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418": 1797354020.1033514,
-  "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411": 1797354020.1033514,
-  "https://cointelegraph-tr.com/markets/bitcoin-below-45k-tech-sell-off-asia": 1797354020.1033514,
-  "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403": 1797354020.1033514,
-  "https://cointelegraph-tr.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security": 1797354020.1033514,
-  "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359": 1797354020.1033514,
-  "https://cointelegraph-tr.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule": 1797354020.1033514,
-  "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371": 1797354020.1033514,
-  "https://cointelegraph-tr.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers": 1797354020.1033514,
   "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746": 1797407961.0035052,
   "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704": 1797407961.0035052,
   "https://cointelegraph-tr.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals": 1797407961.0035052,
@@ -209,7 +188,8 @@
   "https://cointelegraph-tr.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers": 1797637948.2382863,
   "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187": 1797637948.2382863,
   "https://cointelegraph-tr.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization": 1797637948.2382863,
-  "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197": 1797676830.7239313
+  "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197": 1797676830.7239313,
+  "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215": 1797709556.8238
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
