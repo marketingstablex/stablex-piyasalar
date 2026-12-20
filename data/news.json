@@ -1,21 +1,19 @@
 {
- "updated": "2026-12-20T07:57:02Z",
+ "updated": "2026-12-20T14:23:53Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
   "theblock.co"
  ],
  "bySymbol": {
-  "BTC": [
-   {
-    "title": "Teksas, Bitcoin madencileri ve yapay zeka veri merkezleri için yeni elektrik şebekesi ücretlerini kabul etti",
-    "summary": "Yeni kurallar, Trump ailesi destekli madencilik şirketi American Bitcoin’e yönelik itirazlara rağmen büyük elektrik tüketicilerinin maliyetlerini artırabilir.",
-    "url": "https://cointelegraph-tr.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers",
-    "published": "2026-12-18T21:09:22Z",
-    "importance": 4
-   }
-  ],
   "ETH": [
+   {
+    "title": "Ethereum cüzdanları 2027’de fonları taşımadan kuantuma dayanıklı olmalı",
+    "summary": "Geliştiriciler gelecek yıl Hegótá fork’u için iki yükseltme planladı.",
+    "url": "https://cointelegraph-tr.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
+    "published": "2026-12-20T09:05:00Z",
+    "importance": 3
+   },
    {
     "title": "Gala Games hackerı, Fusionist saldırısıyla bağlantılı olduğu belirtilen olayda 4,5 milyon dolar ele geçirdi",
     "summary": "Gala, Ethereum köprüsünü durdurarak saldırıyı durdurmaya çalışmış ancak saldırgan köprüyü tekrar açarak fonları çekmiştir. Araştırmacılar, bu olayın son Fusionist saldırısıyla bağlantılı olduğunu belirtmektedir.",
@@ -35,27 +33,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746": 1797407961.0035052,
-  "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704": 1797407961.0035052,
-  "https://cointelegraph-tr.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals": 1797407961.0035052,
-  "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725": 1797407961.0035052,
-  "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716": 1797407961.0035052,
-  "https://cointelegraph-tr.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe": 1797407961.0035052,
-  "https://cointelegraph-tr.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says": 1797407961.0035052,
-  "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072": 1797407961.0035052,
-  "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701": 1797407961.0035052,
-  "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693": 1797407961.0035052,
-  "https://cointelegraph-tr.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys": 1797407961.0035052,
-  "https://cointelegraph-tr.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push": 1797407961.0035052,
-  "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657": 1797407961.0035052,
-  "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628": 1797407961.0035052,
-  "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632": 1797407961.0035052,
-  "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631": 1797407961.0035052,
-  "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499": 1797407961.0035052,
-  "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465": 1797407961.0035052,
-  "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426": 1797407961.0035052,
-  "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390": 1797407961.0035052,
-  "https://cointelegraph-tr.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo": 1797407961.0035052,
   "https://cointelegraph-tr.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax": 1797447157.1229353,
   "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839": 1797447157.1229353,
   "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785": 1797447157.1229353,
@@ -132,7 +109,8 @@
   "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215": 1797709556.8238,
   "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225": 1797721039.926616,
   "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221": 1797731403.98217,
-  "https://cointelegraph-tr.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report": 1797753422.1354854
+  "https://cointelegraph-tr.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report": 1797753422.1354854,
+  "https://cointelegraph-tr.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027": 1797776633.5096228
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
