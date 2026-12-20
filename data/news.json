@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:47:12Z",
+ "updated": "2026-12-20T22:17:19Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -12,6 +12,22 @@
     "summary": "Yeni Bitcoin cüzdanlarını kriptografik ilerlemelerden ve kuantum bilgisayarlardan korumaya yönelik iki rakip teklif Bitcoin geliştiricilerini ikiye böldü. Bir ortak yazar, sistemik risk uyarısında bulundu.",
     "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
     "published": "2026-12-20T18:12:08Z",
+    "importance": 4
+   },
+   {
+    "title": "Bugün Kriptoda Yaşananlar",
+    "summary": "Bitcoin fiyatını, blockchain'i, DeFi'yi, Web3'ü ve kripto düzenlemelerini etkileyen günlük trendler ile olaylardaki son gelişmeler.",
+    "url": "https://cointelegraph-tr.com/news/what-happened-in-crypto-today",
+    "published": "2026-12-20T12:15:00Z",
+    "importance": 2
+   }
+  ],
+  "DOGE": [
+   {
+    "title": "doge.gay Köprüsünde Saldırgan İki Septilyon Sahte DOGE Üreterek 5 Milyon Dolar Aldı",
+    "summary": "doge.gay köprüsünde yaşanan saldırıda, saldırgan çok miktarda karşılıksız token üreterek bunları gerçek kripto paralar karşılığında sattı. Bu olay, köprülere yönelik son saldırılardan biri olarak kayda geçti.",
+    "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+    "published": "2026-12-20T21:13:10Z",
     "importance": 4
    }
   ],
@@ -39,23 +55,18 @@
     "published": "2026-12-19T18:32:21Z",
     "importance": 3
    }
+  ],
+  "ONDO": [
+   {
+    "title": "Delaware Mahkemesi Kararının Ardından ONDO Yüzde 14 Düştü",
+    "summary": "Ondo'nun kurucusunun annesinin Delaware mahkemesindeki kontrol mücadelesini kazanmasının ardından token fiyatı son 24 saatte yaklaşık yüzde 14 düştü.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+    "published": "2026-12-20T21:48:21Z",
+    "importance": 3
+   }
   ]
  },
  "seen": {
-  "https://cointelegraph-tr.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax": 1797447157.1229353,
-  "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839": 1797447157.1229353,
-  "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785": 1797447157.1229353,
-  "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821": 1797447157.1229353,
-  "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803": 1797447157.1229353,
-  "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710": 1797447157.1229353,
-  "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792": 1797447157.1229353,
-  "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1797447157.1229353,
-  "https://cointelegraph-tr.com/news/ethereum-staking-holds-up-exit-queue-figment": 1797447157.1229353,
-  "https://cointelegraph-tr.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat": 1797447157.1229353,
-  "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714": 1797447157.1229353,
-  "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755": 1797447157.1229353,
-  "https://cointelegraph-tr.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval": 1797447157.1229353,
-  "https://cointelegraph-tr.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade": 1797447157.1229353,
   "https://cointelegraph-tr.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration": 1797468819.3141682,
   "https://cointelegraph-tr.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters": 1797468819.3141682,
   "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866": 1797468819.3141682,
@@ -121,7 +132,10 @@
   "https://cointelegraph-tr.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report": 1797753422.1354854,
   "https://cointelegraph-tr.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027": 1797776633.5096228,
   "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236": 1797792432.9434285,
-  "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179": 1797792432.9434285
+  "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179": 1797792432.9434285,
+  "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249": 1797805039.9958649,
+  "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245": 1797805039.9958649,
+  "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1797805039.9958649
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
