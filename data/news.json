@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:31:15Z",
+ "updated": "2026-12-21T07:49:47Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -13,6 +13,13 @@
     "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
     "published": "2026-12-20T18:12:08Z",
     "importance": 4
+   },
+   {
+    "title": "Michael Saylor, Bitcoin sahiplerini geçişe zorlamak için “gerekçe görmüyor”",
+    "summary": "Michael Saylor, Bitcoin'e yönelik kuantum saldırısının yeterince uzak bir ihtimal olduğunu belirtti. Bitcoin kullanıcılarının fonlarını gönüllü olarak taşımak için bolca zamanı bulunacağını ifade etti.",
+    "url": "https://cointelegraph-tr.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate",
+    "published": "2026-12-21T03:52:03Z",
+    "importance": 2
    },
    {
     "title": "Bugün Kriptoda Yaşananlar",
@@ -38,22 +45,6 @@
     "url": "https://cointelegraph-tr.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
     "published": "2026-12-20T09:05:00Z",
     "importance": 3
-   },
-   {
-    "title": "Gala Games hackerı, Fusionist saldırısıyla bağlantılı olduğu belirtilen olayda 4,5 milyon dolar ele geçirdi",
-    "summary": "Gala, Ethereum köprüsünü durdurarak saldırıyı durdurmaya çalışmış ancak saldırgan köprüyü tekrar açarak fonları çekmiştir. Araştırmacılar, bu olayın son Fusionist saldırısıyla bağlantılı olduğunu belirtmektedir.",
-    "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-    "published": "2026-12-19T18:32:21Z",
-    "importance": 3
-   }
-  ],
-  "GALA": [
-   {
-    "title": "Gala Games hackerı, Fusionist saldırısıyla bağlantılı olduğu belirtilen olayda 4,5 milyon dolar ele geçirdi",
-    "summary": "Gala, Ethereum köprüsünü durdurarak saldırıyı durdurmaya çalışmış ancak saldırgan köprüyü tekrar açarak fonları çekmiştir. Araştırmacılar, bu olayın son Fusionist saldırısıyla bağlantılı olduğunu belirtmektedir.",
-    "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-    "published": "2026-12-19T18:32:21Z",
-    "importance": 3
    }
   ],
   "ONDO": [
@@ -67,8 +58,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872": 1797491383.4839125,
-  "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864": 1797491383.4839125,
   "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835": 1797518117.3431752,
   "https://cointelegraph-tr.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis": 1797518117.3431752,
   "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926": 1797518117.3431752,
@@ -129,7 +118,10 @@
   "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179": 1797792432.9434285,
   "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249": 1797805039.9958649,
   "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245": 1797805039.9958649,
-  "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1797805039.9958649
+  "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1797805039.9958649,
+  "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255": 1797839387.6321468,
+  "https://cointelegraph-tr.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate": 1797839387.6321468,
+  "https://cointelegraph-tr.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers": 1797839387.6321468
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
