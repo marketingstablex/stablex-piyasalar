@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:49:47Z",
+ "updated": "2026-12-21T17:50:33Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -8,6 +8,13 @@
  "bySymbol": {
   "BTC": [
    {
+    "title": "Strategy, hisse satışları 630 milyon dolar getirirken Bitcoin alımını 1.500 BTC’ye üçe katladı",
+    "summary": "Strategy, önceki iki haftanın her birinde 500 Bitcoin satın aldıktan sonra alımlarını 1.500 BTC’ye yükseltti ve imtiyazlı hisse geri alımlarına 328,3 milyon dolar harcadı.",
+    "url": "https://cointelegraph-tr.com/news/strategy-500-btc-buy-stock-sales-raise-630-million",
+    "published": "2026-12-21T13:28:07Z",
+    "importance": 4
+   },
+   {
     "title": "Bitcoin Geliştiricileri Hashstone Kuantum Yükseltmesi Nedeniyle Anlaşmazlık Yaşıyor",
     "summary": "Yeni Bitcoin cüzdanlarını kriptografik ilerlemelerden ve kuantum bilgisayarlardan korumaya yönelik iki rakip teklif Bitcoin geliştiricilerini ikiye böldü. Bir ortak yazar, sistemik risk uyarısında bulundu.",
     "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
@@ -15,11 +22,11 @@
     "importance": 4
    },
    {
-    "title": "Michael Saylor, Bitcoin sahiplerini geçişe zorlamak için “gerekçe görmüyor”",
-    "summary": "Michael Saylor, Bitcoin'e yönelik kuantum saldırısının yeterince uzak bir ihtimal olduğunu belirtti. Bitcoin kullanıcılarının fonlarını gönüllü olarak taşımak için bolca zamanı bulunacağını ifade etti.",
-    "url": "https://cointelegraph-tr.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate",
-    "published": "2026-12-21T03:52:03Z",
-    "importance": 2
+    "title": "Saylor, Bitcoin anahtarlarını kirmanın 4 katrilyon yil sürdügünü söylüyor, zorunlu kuantum sonrasi güncellemelerine karsi cikiyor",
+    "summary": "Strategy başkanı, Bitcoin'in sahiplerini coin'lerini taşımaya zorlamadan gelecekteki kuantum gelişmelerine hazırlanabileceğini belirtti.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
+    "published": "2026-12-21T13:01:10Z",
+    "importance": 3
    },
    {
     "title": "Bugün Kriptoda Yaşananlar",
@@ -40,6 +47,20 @@
   ],
   "ETH": [
    {
+    "title": "Tom Lee’nin Bitmine şirketi, 17 aylık aralıksız alımın ardından Ethereum arzı hedefinin %5'ine ulaştı",
+    "summary": "Bitmine'ın Ethereum alım kampanyası, staking operasyonlarının ether varlıklarının çoğunluğunu oluşturmasıyla belirlenen sınırına ulaştı.",
+    "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+    "published": "2026-12-21T14:40:32Z",
+    "importance": 3
+   },
+   {
+    "title": "Ethereum OG 6 Yıllık Uykunun Ardından 152 Milyon Dolar Değerinde ETH Taşıdı",
+    "summary": "Lookonchain verilerine göre, uzun süredir hareketsiz olan bir cüzdan 151,7 milyon dolar değerindeki 100.000 ETH'yi 20 yeni adrese transfer etti.",
+    "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+    "published": "2026-12-21T08:26:17Z",
+    "importance": 3
+   },
+   {
     "title": "Ethereum cüzdanları 2027’de fonları taşımadan kuantuma dayanıklı olmalı",
     "summary": "Geliştiriciler gelecek yıl Hegótá fork’u için iki yükseltme planladı.",
     "url": "https://cointelegraph-tr.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
@@ -58,17 +79,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835": 1797518117.3431752,
-  "https://cointelegraph-tr.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis": 1797518117.3431752,
-  "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926": 1797518117.3431752,
-  "https://cointelegraph-tr.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins": 1797518117.3431752,
-  "https://cointelegraph-tr.com/news/fireblocks-api-system-prevented-500m-crypto-theft": 1797518117.3431752,
-  "https://cointelegraph-tr.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality": 1797518117.3431752,
-  "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903": 1797518117.3431752,
-  "https://cointelegraph-tr.com/news/eu-22-russia-sanctions-package-crypto-firms": 1797518117.3431752,
-  "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896": 1797518117.3431752,
-  "https://cointelegraph-tr.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade": 1797518117.3431752,
-  "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887": 1797518117.3431752,
   "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008": 1797535086.9212744,
   "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969": 1797535086.9212744,
   "https://cointelegraph-tr.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms": 1797535086.9212744,
@@ -121,7 +131,19 @@
   "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1797805039.9958649,
   "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255": 1797839387.6321468,
   "https://cointelegraph-tr.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate": 1797839387.6321468,
-  "https://cointelegraph-tr.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers": 1797839387.6321468
+  "https://cointelegraph-tr.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers": 1797839387.6321468,
+  "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339": 1797875433.8762789,
+  "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325": 1797875433.8762789,
+  "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324": 1797875433.8762789,
+  "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310": 1797875433.8762789,
+  "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292": 1797875433.8762789,
+  "https://cointelegraph-tr.com/news/strategy-500-btc-buy-stock-sales-raise-630-million": 1797875433.8762789,
+  "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273": 1797875433.8762789,
+  "https://cointelegraph-tr.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards": 1797875433.8762789,
+  "https://cointelegraph-tr.com/news/coinbase-kakao-pay-korean-won-stablecoin": 1797875433.8762789,
+  "https://cointelegraph-tr.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations": 1797875433.8762789,
+  "https://cointelegraph-tr.com/news/bitget-mica-austria-european-expansion": 1797875433.8762789,
+  "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264": 1797875433.8762789
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
