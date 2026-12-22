@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:50:33Z",
+ "updated": "2026-12-22T00:25:07Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -20,20 +20,6 @@
     "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
     "published": "2026-12-20T18:12:08Z",
     "importance": 4
-   },
-   {
-    "title": "Saylor, Bitcoin anahtarlarını kirmanın 4 katrilyon yil sürdügünü söylüyor, zorunlu kuantum sonrasi güncellemelerine karsi cikiyor",
-    "summary": "Strategy başkanı, Bitcoin'in sahiplerini coin'lerini taşımaya zorlamadan gelecekteki kuantum gelişmelerine hazırlanabileceğini belirtti.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
-    "published": "2026-12-21T13:01:10Z",
-    "importance": 3
-   },
-   {
-    "title": "Bugün Kriptoda Yaşananlar",
-    "summary": "Bitcoin fiyatını, blockchain'i, DeFi'yi, Web3'ü ve kripto düzenlemelerini etkileyen günlük trendler ile olaylardaki son gelişmeler.",
-    "url": "https://cointelegraph-tr.com/news/what-happened-in-crypto-today",
-    "published": "2026-12-20T12:15:00Z",
-    "importance": 2
    }
   ],
   "DOGE": [
@@ -59,13 +45,6 @@
     "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
     "published": "2026-12-21T08:26:17Z",
     "importance": 3
-   },
-   {
-    "title": "Ethereum cüzdanları 2027’de fonları taşımadan kuantuma dayanıklı olmalı",
-    "summary": "Geliştiriciler gelecek yıl Hegótá fork’u için iki yükseltme planladı.",
-    "url": "https://cointelegraph-tr.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
-    "published": "2026-12-20T09:05:00Z",
-    "importance": 3
    }
   ],
   "ONDO": [
@@ -76,23 +55,18 @@
     "published": "2026-12-20T21:48:21Z",
     "importance": 3
    }
+  ],
+  "SOL": [
+   {
+    "title": "BlackRock ve VanEck fonları Solana token risk değerlendirmesinde en yüksek sıralarda",
+    "summary": "Tokenizasyonun finansal, teknolojik ve operasyonel risklerini değerlendiren çerçeve kapsamında 12 tokenleştirilmiş fonun tamamı BBB+ veya daha yüksek derecelendirme aldı.",
+    "url": "https://cointelegraph-tr.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment",
+    "published": "2026-12-21T19:25:26Z",
+    "importance": 3
+   }
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008": 1797535086.9212744,
-  "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969": 1797535086.9212744,
-  "https://cointelegraph-tr.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms": 1797535086.9212744,
-  "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688": 1797535086.9212744,
-  "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974": 1797535086.9212744,
-  "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943": 1797535086.9212744,
-  "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966": 1797535086.9212744,
-  "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953": 1797535086.9212744,
-  "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938": 1797535086.9212744,
-  "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937": 1797535086.9212744,
-  "https://cointelegraph-tr.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest": 1797548494.2884436,
-  "https://cointelegraph-tr.com/news/japans-megabanks-stablecoin-trading-approval-report": 1797548494.2884436,
-  "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018": 1797548494.2884436,
-  "https://cointelegraph-tr.com/news/russia-brazil-move-close-gaps-crypto-regulation": 1797548494.2884436,
   "https://cointelegraph-tr.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia": 1797559746.8987744,
   "https://cointelegraph-tr.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures": 1797559746.8987744,
   "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074": 1797583385.9035497,
@@ -143,7 +117,14 @@
   "https://cointelegraph-tr.com/news/coinbase-kakao-pay-korean-won-stablecoin": 1797875433.8762789,
   "https://cointelegraph-tr.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations": 1797875433.8762789,
   "https://cointelegraph-tr.com/news/bitget-mica-austria-european-expansion": 1797875433.8762789,
-  "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264": 1797875433.8762789
+  "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264": 1797875433.8762789,
+  "https://cointelegraph-tr.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears": 1797899107.175544,
+  "https://cointelegraph-tr.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks": 1797899107.175544,
+  "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459": 1797899107.175544,
+  "https://cointelegraph-tr.com/news/ai-models-cast-doubt-agentic-payments-traction-2027": 1797899107.175544,
+  "https://cointelegraph-tr.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders": 1797899107.175544,
+  "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425": 1797899107.175544,
+  "https://cointelegraph-tr.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment": 1797899107.175544
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
