@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:25:07Z",
+ "updated": "2026-12-22T06:59:25Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -15,11 +15,18 @@
     "importance": 4
    },
    {
-    "title": "Bitcoin Geliştiricileri Hashstone Kuantum Yükseltmesi Nedeniyle Anlaşmazlık Yaşıyor",
-    "summary": "Yeni Bitcoin cüzdanlarını kriptografik ilerlemelerden ve kuantum bilgisayarlardan korumaya yönelik iki rakip teklif Bitcoin geliştiricilerini ikiye böldü. Bir ortak yazar, sistemik risk uyarısında bulundu.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
-    "published": "2026-12-20T18:12:08Z",
-    "importance": 4
+    "title": "Strategy’nin Kurucusu Saylor Bitcoin’in Kuantum Yükseltmesi Konusunda Uyardı ve Diğer Gelişmeler",
+    "summary": "MicroStrategy'den Michael Saylor, Bitcoin anahtarlarını kırmanın 4 katrilyon yıl süreceğini belirterek kuantum yükseltmesi için acele edilmemesi konusunda uyardı. Öte yandan, bir Ethereum yatırımcısı altı yıl sonra 152 milyon dolar değerinde ETH taşıdı.",
+    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+    "published": "2026-12-22T04:45:00Z",
+    "importance": 3
+   },
+   {
+    "title": "Bitcoin cüzdan sağlayıcısı Casa, müşteri verilerinin sızmasının ardından kimlik avı konusunda uyardı",
+    "summary": "Sızdırılan bilgiler e-posta adresleri ve abonelik ayrıntılarını içeriyordu, ancak telefon numaraları ve adresler gibi hassas kişisel bilgileri içermiyordu.",
+    "url": "https://cointelegraph-tr.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
+    "published": "2026-12-22T00:25:54Z",
+    "importance": 3
    }
   ],
   "DOGE": [
@@ -32,6 +39,13 @@
    }
   ],
   "ETH": [
+   {
+    "title": "Strategy’nin Kurucusu Saylor Bitcoin’in Kuantum Yükseltmesi Konusunda Uyardı ve Diğer Gelişmeler",
+    "summary": "MicroStrategy'den Michael Saylor, Bitcoin anahtarlarını kırmanın 4 katrilyon yıl süreceğini belirterek kuantum yükseltmesi için acele edilmemesi konusunda uyardı. Öte yandan, bir Ethereum yatırımcısı altı yıl sonra 152 milyon dolar değerinde ETH taşıdı.",
+    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+    "published": "2026-12-22T04:45:00Z",
+    "importance": 3
+   },
    {
     "title": "Tom Lee’nin Bitmine şirketi, 17 aylık aralıksız alımın ardından Ethereum arzı hedefinin %5'ine ulaştı",
     "summary": "Bitmine'ın Ethereum alım kampanyası, staking operasyonlarının ether varlıklarının çoğunluğunu oluşturmasıyla belirlenen sınırına ulaştı.",
@@ -67,8 +81,6 @@
   ]
  },
  "seen": {
-  "https://cointelegraph-tr.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia": 1797559746.8987744,
-  "https://cointelegraph-tr.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures": 1797559746.8987744,
   "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074": 1797583385.9035497,
   "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033": 1797583385.9035497,
   "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053": 1797583385.9035497,
@@ -124,7 +136,10 @@
   "https://cointelegraph-tr.com/news/ai-models-cast-doubt-agentic-payments-traction-2027": 1797899107.175544,
   "https://cointelegraph-tr.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders": 1797899107.175544,
   "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425": 1797899107.175544,
-  "https://cointelegraph-tr.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment": 1797899107.175544
+  "https://cointelegraph-tr.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment": 1797899107.175544,
+  "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446": 1797922765.6531148,
+  "https://cointelegraph-tr.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger": 1797922765.6531148,
+  "https://cointelegraph-tr.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach": 1797922765.6531148
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
