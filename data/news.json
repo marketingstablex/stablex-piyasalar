@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:59:25Z",
+ "updated": "2026-12-22T14:55:36Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -7,6 +7,13 @@
  ],
  "bySymbol": {
   "BTC": [
+   {
+    "title": "Ether ETF’lerinde 3 günlük net giriş serisi, Bitcoin’de net çıkışlar yeniden başladı",
+    "summary": "Ether ETF’leri, yatırımcıların yaklaşık 3,4 milyar dolar çektiği 11 haftalık net çıkış serisinin sona ermesinin ardından üç işlem gününde 119 milyon dolar net giriş kaydetti.",
+    "url": "https://cointelegraph-tr.com/markets/ether-etf-three-day-inflow-bitcoin-outflows",
+    "published": "2026-12-22T09:27:56Z",
+    "importance": 4
+   },
    {
     "title": "Strategy, hisse satışları 630 milyon dolar getirirken Bitcoin alımını 1.500 BTC’ye üçe katladı",
     "summary": "Strategy, önceki iki haftanın her birinde 500 Bitcoin satın aldıktan sonra alımlarını 1.500 BTC’ye yükseltti ve imtiyazlı hisse geri alımlarına 328,3 milyon dolar harcadı.",
@@ -29,16 +36,14 @@
     "importance": 3
    }
   ],
-  "DOGE": [
-   {
-    "title": "doge.gay Köprüsünde Saldırgan İki Septilyon Sahte DOGE Üreterek 5 Milyon Dolar Aldı",
-    "summary": "doge.gay köprüsünde yaşanan saldırıda, saldırgan çok miktarda karşılıksız token üreterek bunları gerçek kripto paralar karşılığında sattı. Bu olay, köprülere yönelik son saldırılardan biri olarak kayda geçti.",
-    "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
-    "published": "2026-12-20T21:13:10Z",
-    "importance": 4
-   }
-  ],
   "ETH": [
+   {
+    "title": "Ether ETF’lerinde 3 günlük net giriş serisi, Bitcoin’de net çıkışlar yeniden başladı",
+    "summary": "Ether ETF’leri, yatırımcıların yaklaşık 3,4 milyar dolar çektiği 11 haftalık net çıkış serisinin sona ermesinin ardından üç işlem gününde 119 milyon dolar net giriş kaydetti.",
+    "url": "https://cointelegraph-tr.com/markets/ether-etf-three-day-inflow-bitcoin-outflows",
+    "published": "2026-12-22T09:27:56Z",
+    "importance": 4
+   },
    {
     "title": "Strategy’nin Kurucusu Saylor Bitcoin’in Kuantum Yükseltmesi Konusunda Uyardı ve Diğer Gelişmeler",
     "summary": "MicroStrategy'den Michael Saylor, Bitcoin anahtarlarını kırmanın 4 katrilyon yıl süreceğini belirterek kuantum yükseltmesi için acele edilmemesi konusunda uyardı. Öte yandan, bir Ethereum yatırımcısı altı yıl sonra 152 milyon dolar değerinde ETH taşıdı.",
@@ -61,15 +66,6 @@
     "importance": 3
    }
   ],
-  "ONDO": [
-   {
-    "title": "Delaware Mahkemesi Kararının Ardından ONDO Yüzde 14 Düştü",
-    "summary": "Ondo'nun kurucusunun annesinin Delaware mahkemesindeki kontrol mücadelesini kazanmasının ardından token fiyatı son 24 saatte yaklaşık yüzde 14 düştü.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
-    "published": "2026-12-20T21:48:21Z",
-    "importance": 3
-   }
-  ],
   "SOL": [
    {
     "title": "BlackRock ve VanEck fonları Solana token risk değerlendirmesinde en yüksek sıralarda",
@@ -78,14 +74,27 @@
     "published": "2026-12-21T19:25:26Z",
     "importance": 3
    }
+  ],
+  "STX": [
+   {
+    "title": "Stacks kuantum sonrası yükseltme hedefini 2027’nin ilk çeyreğine çekti",
+    "summary": "Stacks Labs, çekim işlemleri için ikinci, kuantuma dayanıklı bir imza gerektiren kasayı şubatta ana ağda kullanıma sunmayı hedefliyor.",
+    "url": "https://cointelegraph-tr.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027",
+    "published": "2026-12-22T13:32:19Z",
+    "importance": 3
+   }
+  ],
+  "USDC": [
+   {
+    "title": "USDC ihraççısı Circle, Variational ile Arc türev anlaşmasına 300 milyon dolar taahhüt etti",
+    "summary": "Circle’ın Variational ile türev ortaklığı, 100 milyon dolarlık Seri B yatırımını ve kurumsal bir işlem platformu geliştirme planlarını içeriyor.",
+    "url": "https://cointelegraph-tr.com/news/circle-300-million-variational-arc-derivatives-deal",
+    "published": "2026-12-22T14:04:58Z",
+    "importance": 3
+   }
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074": 1797583385.9035497,
-  "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033": 1797583385.9035497,
-  "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053": 1797583385.9035497,
-  "https://cointelegraph-tr.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade": 1797583385.9035497,
-  "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043": 1797583385.9035497,
   "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080": 1797608540.8735015,
   "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171": 1797625693.9082744,
   "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159": 1797625693.9082744,
@@ -139,7 +148,13 @@
   "https://cointelegraph-tr.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment": 1797899107.175544,
   "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446": 1797922765.6531148,
   "https://cointelegraph-tr.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger": 1797922765.6531148,
-  "https://cointelegraph-tr.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach": 1797922765.6531148
+  "https://cointelegraph-tr.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach": 1797922765.6531148,
+  "https://cointelegraph-tr.com/news/circle-300-million-variational-arc-derivatives-deal": 1797951336.5591078,
+  "https://cointelegraph-tr.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027": 1797951336.5591078,
+  "https://cointelegraph-tr.com/news/russia-pass-bill-prison-illegal-crypto-mining": 1797951336.5591078,
+  "https://cointelegraph-tr.com/news/banks-vs-crypto-ai-quantum-threats": 1797951336.5591078,
+  "https://cointelegraph-tr.com/markets/ether-etf-three-day-inflow-bitcoin-outflows": 1797951336.5591078,
+  "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490": 1797951336.5591078
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
