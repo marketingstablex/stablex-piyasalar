@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:43:04Z",
+ "updated": "2026-12-23T21:15:28Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -7,6 +7,13 @@
  ],
  "bySymbol": {
   "BTC": [
+   {
+    "title": "Çin, bu kez madencilik cihazı üretimini hedef alarak Bitcoin madenciliğine bir darbe daha vuruyor",
+    "summary": "Çin’in önerdiği kripto madenciliği tanımı, madencilik cihazlarının depolanması ve onarılmasının yanı sıra madencilik havuzu faaliyetlerini de kapsayacak.",
+    "url": "https://cointelegraph-tr.com/news/china-hardware-sales-crypto-mining-ban",
+    "published": "2026-12-23T09:00:17Z",
+    "importance": 4
+   },
    {
     "title": "Anthropic Kriptografi Araştırmasını Yayımladıktan Sonra Zcash ve Bitcoin Yükseldi, Circle Variational İçin 300 Milyon Dolar Yatırım Yaptı",
     "summary": "Anthropic şirketinin kriptografi araştırması Zcash'in yükselmesine neden oldu. Circle, Variational ile zincir üstü türev ürünlere 300 milyon dolarlık yatırım yaptı.",
@@ -22,14 +29,28 @@
     "importance": 4
    },
    {
-    "title": "Strategy’nin Kurucusu Saylor Bitcoin’in Kuantum Yükseltmesi Konusunda Uyardı ve Diğer Gelişmeler",
-    "summary": "MicroStrategy'den Michael Saylor, Bitcoin anahtarlarını kırmanın 4 katrilyon yıl süreceğini belirterek kuantum yükseltmesi için acele edilmemesi konusunda uyardı. Öte yandan, bir Ethereum yatırımcısı altı yıl sonra 152 milyon dolar değerinde ETH taşıdı.",
-    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
-    "published": "2026-12-22T04:45:00Z",
+    "title": "Bitcoin’in İlgi Boşluğu",
+    "summary": "Kalshi ve Polymarket gibi platformlardaki birleşik işlem hacmi kasım ayına kadar 600 milyar doları aşarak yıldan yıla 15 katından fazla artış gösterdi. Ticaret faaliyetlerinin bileşimi ise tek bir ürüne, yani kombinelere odaklanmaya başladı.",
+    "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+    "published": "2026-12-23T17:27:00Z",
     "importance": 3
+   },
+   {
+    "title": "Bu Noel, neşeli küçük bir kripto sorgusundan nasıl sağ çıkılır",
+    "summary": "Dört kripto sektörü mensubu, Noel yemeğinde Bitcoin kayıpları, kuantum tehditleri, Wall Street ve kumar hakkında sorulabilecek zor sorulara yanıt bulmaya yardımcı oluyor.",
+    "url": "https://cointelegraph-tr.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas",
+    "published": "2026-12-23T11:00:00Z",
+    "importance": 1
    }
   ],
   "ETH": [
+   {
+    "title": "Ethereum geliştiricileri kuantum sonrası konsensüs yükseltmesi için PQ Orbit’i destekliyor",
+    "summary": "PQ Orbit, Ethereum’da kuantuma dayanıklı doğrulayıcı imzalarını devreye sokacak. Bununla birlikte, daha küçük doğrulayıcılar staking ödüllerinde daha büyük dalgalanmalarla karşılaşabilir.",
+    "url": "https://cointelegraph-tr.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade",
+    "published": "2026-12-23T12:30:44Z",
+    "importance": 4
+   },
    {
     "title": "Ether ETF’lerinde 3 günlük net giriş serisi, Bitcoin’de net çıkışlar yeniden başladı",
     "summary": "Ether ETF’leri, yatırımcıların yaklaşık 3,4 milyar dolar çektiği 11 haftalık net çıkış serisinin sona ermesinin ardından üç işlem gününde 119 milyon dolar net giriş kaydetti.",
@@ -38,10 +59,10 @@
     "importance": 4
    },
    {
-    "title": "Strategy’nin Kurucusu Saylor Bitcoin’in Kuantum Yükseltmesi Konusunda Uyardı ve Diğer Gelişmeler",
-    "summary": "MicroStrategy'den Michael Saylor, Bitcoin anahtarlarını kırmanın 4 katrilyon yıl süreceğini belirterek kuantum yükseltmesi için acele edilmemesi konusunda uyardı. Öte yandan, bir Ethereum yatırımcısı altı yıl sonra 152 milyon dolar değerinde ETH taşıdı.",
-    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
-    "published": "2026-12-22T04:45:00Z",
+    "title": "Ethereum Vakfı, yapay zekanın ağın gelecekteki yükseltmelerini yönetip yönetemeyeceğini test ediyor",
+    "summary": "Ethereum Vakfı, yeni yükseltmeleri uygulama becerilerini ölçmek için beş büyük Ethereum istemcisi üzerinde 17 yapay zeka modelini test etti.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+    "published": "2026-12-23T14:55:49Z",
     "importance": 3
    }
   ],
@@ -62,10 +83,18 @@
     "published": "2026-12-23T06:00:00Z",
     "importance": 4
    }
+  ],
+  "WLFI": [
+   {
+    "title": "BAE yatırımcısı, ABD soruşturmaları öncesinde WLFI'daki yüzde 49 hissesinden çıktı: Rapor",
+    "summary": "BAE kraliyet ailesinin desteklediği bir yatırımcı, 2025'te bunun için 500 milyon dolar ödemeyi kabul ettikten sonra World Liberty Financial'daki yüzde 49 hissesini ABD'li bir hayır vakfına bağışladı.",
+    "url": "https://cointelegraph-tr.com/news/uae-investor-exit-world-liberty-stake-us-probes",
+    "published": "2026-12-23T12:54:54Z",
+    "importance": 4
+   }
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215": 1797709556.8238,
   "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225": 1797721039.926616,
   "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221": 1797731403.98217,
   "https://cointelegraph-tr.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report": 1797753422.1354854,
@@ -115,7 +144,19 @@
   "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611": 1797988541.3254282,
   "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632": 1798012078.6975503,
   "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621": 1798012078.6975503,
-  "https://cointelegraph-tr.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas": 1798012078.6975503
+  "https://cointelegraph-tr.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas": 1798012078.6975503,
+  "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655": 1798060528.863259,
+  "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028": 1798060528.863259,
+  "https://cointelegraph-tr.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law": 1798060528.863259,
+  "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563": 1798060528.863259,
+  "https://cointelegraph-tr.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout": 1798060528.863259,
+  "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647": 1798060528.863259,
+  "https://cointelegraph-tr.com/news/uae-investor-exit-world-liberty-stake-us-probes": 1798060528.863259,
+  "https://cointelegraph-tr.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade": 1798060528.863259,
+  "https://cointelegraph-tr.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals": 1798060528.863259,
+  "https://cointelegraph-tr.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas": 1798060528.863259,
+  "https://cointelegraph-tr.com/news/paris-tokenized-stock-hub-2030-working-group": 1798060528.863259,
+  "https://cointelegraph-tr.com/news/china-hardware-sales-crypto-mining-ban": 1798060528.863259
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
