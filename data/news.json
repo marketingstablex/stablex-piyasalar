@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:47:58Z",
+ "updated": "2026-12-23T15:43:04Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -26,13 +26,6 @@
     "summary": "MicroStrategy'den Michael Saylor, Bitcoin anahtarlarını kırmanın 4 katrilyon yıl süreceğini belirterek kuantum yükseltmesi için acele edilmemesi konusunda uyardı. Öte yandan, bir Ethereum yatırımcısı altı yıl sonra 152 milyon dolar değerinde ETH taşıdı.",
     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
     "published": "2026-12-22T04:45:00Z",
-    "importance": 3
-   },
-   {
-    "title": "Bitcoin cüzdan sağlayıcısı Casa, müşteri verilerinin sızmasının ardından kimlik avı konusunda uyardı",
-    "summary": "Sızdırılan bilgiler e-posta adresleri ve abonelik ayrıntılarını içeriyordu, ancak telefon numaraları ve adresler gibi hassas kişisel bilgileri içermiyordu.",
-    "url": "https://cointelegraph-tr.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
-    "published": "2026-12-22T00:25:54Z",
     "importance": 3
    }
   ],
@@ -72,7 +65,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197": 1797676830.7239313,
   "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215": 1797709556.8238,
   "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225": 1797721039.926616,
   "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221": 1797731403.98217,
