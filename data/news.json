@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:15:28Z",
+ "updated": "2026-12-24T01:49:39Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -22,18 +22,18 @@
     "importance": 4
    },
    {
-    "title": "Ether ETF’lerinde 3 günlük net giriş serisi, Bitcoin’de net çıkışlar yeniden başladı",
-    "summary": "Ether ETF’leri, yatırımcıların yaklaşık 3,4 milyar dolar çektiği 11 haftalık net çıkış serisinin sona ermesinin ardından üç işlem gününde 119 milyon dolar net giriş kaydetti.",
-    "url": "https://cointelegraph-tr.com/markets/ether-etf-three-day-inflow-bitcoin-outflows",
-    "published": "2026-12-22T09:27:56Z",
-    "importance": 4
-   },
-   {
     "title": "Bitcoin’in İlgi Boşluğu",
     "summary": "Kalshi ve Polymarket gibi platformlardaki birleşik işlem hacmi kasım ayına kadar 600 milyar doları aşarak yıldan yıla 15 katından fazla artış gösterdi. Ticaret faaliyetlerinin bileşimi ise tek bir ürüne, yani kombinelere odaklanmaya başladı.",
     "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
     "published": "2026-12-23T17:27:00Z",
     "importance": 3
+   },
+   {
+    "title": "CZ'den Crypto Mom'a: 2026'da The Block'tan Öne Çıkan 10 Röportaj",
+    "summary": "Post-kuantum güvenliği, kripto düzenlemeleri, tahmin piyasaları, kurumsal benimseme ve Bitcoin'in geleceği üzerine son yıldan öne çıkan 10 röportaj derlendi.",
+    "url": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+    "published": "2026-12-23T23:31:02Z",
+    "importance": 2
    },
    {
     "title": "Bu Noel, neşeli küçük bir kripto sorgusundan nasıl sağ çıkılır",
@@ -52,26 +52,10 @@
     "importance": 4
    },
    {
-    "title": "Ether ETF’lerinde 3 günlük net giriş serisi, Bitcoin’de net çıkışlar yeniden başladı",
-    "summary": "Ether ETF’leri, yatırımcıların yaklaşık 3,4 milyar dolar çektiği 11 haftalık net çıkış serisinin sona ermesinin ardından üç işlem gününde 119 milyon dolar net giriş kaydetti.",
-    "url": "https://cointelegraph-tr.com/markets/ether-etf-three-day-inflow-bitcoin-outflows",
-    "published": "2026-12-22T09:27:56Z",
-    "importance": 4
-   },
-   {
     "title": "Ethereum Vakfı, yapay zekanın ağın gelecekteki yükseltmelerini yönetip yönetemeyeceğini test ediyor",
     "summary": "Ethereum Vakfı, yeni yükseltmeleri uygulama becerilerini ölçmek için beş büyük Ethereum istemcisi üzerinde 17 yapay zeka modelini test etti.",
     "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
     "published": "2026-12-23T14:55:49Z",
-    "importance": 3
-   }
-  ],
-  "STX": [
-   {
-    "title": "Stacks kuantum sonrası yükseltme hedefini 2027’nin ilk çeyreğine çekti",
-    "summary": "Stacks Labs, çekim işlemleri için ikinci, kuantuma dayanıklı bir imza gerektiren kasayı şubatta ana ağda kullanıma sunmayı hedefliyor.",
-    "url": "https://cointelegraph-tr.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027",
-    "published": "2026-12-22T13:32:19Z",
     "importance": 3
    }
   ],
@@ -95,7 +79,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225": 1797721039.926616,
   "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221": 1797731403.98217,
   "https://cointelegraph-tr.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report": 1797753422.1354854,
   "https://cointelegraph-tr.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027": 1797776633.5096228,
@@ -156,7 +139,9 @@
   "https://cointelegraph-tr.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals": 1798060528.863259,
   "https://cointelegraph-tr.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas": 1798060528.863259,
   "https://cointelegraph-tr.com/news/paris-tokenized-stock-hub-2030-working-group": 1798060528.863259,
-  "https://cointelegraph-tr.com/news/china-hardware-sales-crypto-mining-ban": 1798060528.863259
+  "https://cointelegraph-tr.com/news/china-hardware-sales-crypto-mining-ban": 1798060528.863259,
+  "https://cointelegraph-tr.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": 1798076979.4401212,
+  "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017": 1798076979.4401212
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
