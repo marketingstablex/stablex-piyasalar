@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:23:22Z",
+ "updated": "2026-12-24T21:27:38Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -8,17 +8,10 @@
  "bySymbol": {
   "BTC": [
    {
-    "title": "Çin, bu kez madencilik cihazı üretimini hedef alarak Bitcoin madenciliğine bir darbe daha vuruyor",
-    "summary": "Çin’in önerdiği kripto madenciliği tanımı, madencilik cihazlarının depolanması ve onarılmasının yanı sıra madencilik havuzu faaliyetlerini de kapsayacak.",
-    "url": "https://cointelegraph-tr.com/news/china-hardware-sales-crypto-mining-ban",
-    "published": "2026-12-23T09:00:17Z",
-    "importance": 4
-   },
-   {
-    "title": "Anthropic Kriptografi Araştırmasını Yayımladıktan Sonra Zcash ve Bitcoin Yükseldi, Circle Variational İçin 300 Milyon Dolar Yatırım Yaptı",
-    "summary": "Anthropic şirketinin kriptografi araştırması Zcash'in yükselmesine neden oldu. Circle, Variational ile zincir üstü türev ürünlere 300 milyon dolarlık yatırım yaptı.",
-    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
-    "published": "2026-12-23T06:00:00Z",
+    "title": "Bitcoin 50.000 dolara yaklaşıyor; küresel gerilimler hafifliyor, ancak Noel rallisi risklerle karşı karşıya",
+    "summary": "Jeopolitik gerilimlerin hafiflemesi Bitcoin'in yükselmesini sağladı. Ancak Noel dönemindeki düşük işlem hacmi ve ETF talebindeki zayıflık toparlanmayı risk altına sokabilir.",
+    "url": "https://cointelegraph-tr.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+    "published": "2026-12-24T16:26:00Z",
     "importance": 4
    },
    {
@@ -52,11 +45,27 @@
     "importance": 4
    },
    {
+    "title": "Yapay zeka ilerlemeleri, bankaların kuantum güvenliği planlarını 2027’de hızlandırıyor: Danny Ryan",
+    "summary": "Etherealize kurucu ortağı Danny Ryan’a göre, yapay zekadaki ilerlemeler bankaların güvenlik sistemlerini beklenenden yıllar önce yükseltmesini tetikliyor.",
+    "url": "https://cointelegraph-tr.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan",
+    "published": "2026-12-24T18:00:00Z",
+    "importance": 3
+   },
+   {
     "title": "Ethereum Vakfı, yapay zekanın ağın gelecekteki yükseltmelerini yönetip yönetemeyeceğini test ediyor",
     "summary": "Ethereum Vakfı, yeni yükseltmeleri uygulama becerilerini ölçmek için beş büyük Ethereum istemcisi üzerinde 17 yapay zeka modelini test etti.",
     "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
     "published": "2026-12-23T14:55:49Z",
     "importance": 3
+   }
+  ],
+  "HYPE": [
+   {
+    "title": "2026'da XRP ve SOL Altcoin ETF Akışlarına Hakim Olurken, ZEC ve HYPE Yeni Adaylar Olarak Ortaya Çıkıyor",
+    "summary": "Daha yeni altcoin ETF'leri, kısa işlem geçmişlerine rağmen güçlü yatırımcı talebi göstermektedir.",
+    "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+    "published": "2026-12-24T17:01:02Z",
+    "importance": 4
    }
   ],
   "ONDO": [
@@ -68,12 +77,12 @@
     "importance": 3
    }
   ],
-  "USDC": [
+  "SOL": [
    {
-    "title": "Anthropic Kriptografi Araştırmasını Yayımladıktan Sonra Zcash ve Bitcoin Yükseldi, Circle Variational İçin 300 Milyon Dolar Yatırım Yaptı",
-    "summary": "Anthropic şirketinin kriptografi araştırması Zcash'in yükselmesine neden oldu. Circle, Variational ile zincir üstü türev ürünlere 300 milyon dolarlık yatırım yaptı.",
-    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
-    "published": "2026-12-23T06:00:00Z",
+    "title": "2026'da XRP ve SOL Altcoin ETF Akışlarına Hakim Olurken, ZEC ve HYPE Yeni Adaylar Olarak Ortaya Çıkıyor",
+    "summary": "Daha yeni altcoin ETF'leri, kısa işlem geçmişlerine rağmen güçlü yatırımcı talebi göstermektedir.",
+    "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+    "published": "2026-12-24T17:01:02Z",
     "importance": 4
    }
   ],
@@ -94,11 +103,18 @@
     "published": "2026-12-23T12:54:54Z",
     "importance": 4
    }
+  ],
+  "XRP": [
+   {
+    "title": "2026'da XRP ve SOL Altcoin ETF Akışlarına Hakim Olurken, ZEC ve HYPE Yeni Adaylar Olarak Ortaya Çıkıyor",
+    "summary": "Daha yeni altcoin ETF'leri, kısa işlem geçmişlerine rağmen güçlü yatırımcı talebi göstermektedir.",
+    "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+    "published": "2026-12-24T17:01:02Z",
+    "importance": 4
+   }
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236": 1797792432.9434285,
-  "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179": 1797792432.9434285,
   "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249": 1797805039.9958649,
   "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245": 1797805039.9958649,
   "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1797805039.9958649,
@@ -162,7 +178,13 @@
   "https://cointelegraph-tr.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours": 1798101799.7250051,
   "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121": 1798129402.3420625,
   "https://cointelegraph-tr.com/news/russia-sberbank-bitcoin-trading-live": 1798129402.3420625,
-  "https://cointelegraph-tr.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight": 1798129402.3420625
+  "https://cointelegraph-tr.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight": 1798129402.3420625,
+  "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672": 1798147658.6538823,
+  "https://cointelegraph-tr.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan": 1798147658.6538823,
+  "https://cointelegraph-tr.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million": 1798147658.6538823,
+  "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117": 1798147658.6538823,
+  "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598": 1798147658.6538823,
+  "https://cointelegraph-tr.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks": 1798147658.6538823
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
