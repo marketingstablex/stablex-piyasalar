@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:28:49Z",
+ "updated": "2026-12-25T21:32:24Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -13,6 +13,13 @@
     "url": "https://cointelegraph-tr.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
     "published": "2026-12-24T16:26:00Z",
     "importance": 4
+   },
+   {
+    "title": "Bitcoin ana akım oldu, ancak devrimci kalabilir mi?",
+    "summary": "Wall Street Bitcoin'i benimserken, kurumsal benimsemedeki artış varlığın finansal özgürlük, bireysel egemenlik ve merkeziyetsizlik yönündeki ilk vaadi hakkında sorular doğuruyor.",
+    "url": "https://cointelegraph-tr.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
+    "published": "2026-12-25T18:00:00Z",
+    "importance": 3
    },
    {
     "title": "Bugün kriptoda yaşananlar",
@@ -40,15 +47,6 @@
     "importance": 4
    }
   ],
-  "ONDO": [
-   {
-    "title": "Ondo Finance ve Mizuho, Japon ETF'lerinin tokenleştirilmesini araştırmak için iş birliği yapıyor",
-    "summary": "Ondo Finance ve Mizuho, Japon ETF'lerinin tokenleştirilmesini araştırmak için ortaklık kurdu. Temmuz ayında Ondo ve SBI Holdings, Ondo Global Markets aracılığıyla Japon hisse senetlerini tokenize etmek için stratejik bir ortaklık duyurmuştu.",
-    "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
-    "published": "2026-12-24T08:25:11Z",
-    "importance": 3
-   }
-  ],
   "SOL": [
    {
     "title": "2026'da XRP ve SOL Altcoin ETF Akışlarına Hakim Olurken, ZEC ve HYPE Yeni Adaylar Olarak Ortaya Çıkıyor",
@@ -69,18 +67,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339": 1797875433.8762789,
-  "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325": 1797875433.8762789,
-  "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324": 1797875433.8762789,
-  "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310": 1797875433.8762789,
-  "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292": 1797875433.8762789,
-  "https://cointelegraph-tr.com/news/strategy-500-btc-buy-stock-sales-raise-630-million": 1797875433.8762789,
-  "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273": 1797875433.8762789,
-  "https://cointelegraph-tr.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards": 1797875433.8762789,
-  "https://cointelegraph-tr.com/news/coinbase-kakao-pay-korean-won-stablecoin": 1797875433.8762789,
-  "https://cointelegraph-tr.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations": 1797875433.8762789,
-  "https://cointelegraph-tr.com/news/bitget-mica-austria-european-expansion": 1797875433.8762789,
-  "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264": 1797875433.8762789,
   "https://cointelegraph-tr.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears": 1797899107.175544,
   "https://cointelegraph-tr.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks": 1797899107.175544,
   "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459": 1797899107.175544,
@@ -137,7 +123,9 @@
   "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761": 1798188877.9695382,
   "https://cointelegraph-tr.com/magazine/6-of-the-biggest-crypto-security-questions-this-year": 1798188877.9695382,
   "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765": 1798216129.3606412,
-  "https://cointelegraph-tr.com/news/coinbase-christmas-day-exploit-user-funds-safe": 1798216129.3606412
+  "https://cointelegraph-tr.com/news/coinbase-christmas-day-exploit-user-funds-safe": 1798216129.3606412,
+  "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061": 1798234344.8151958,
+  "https://cointelegraph-tr.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary": 1798234344.8151958
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
