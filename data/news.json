@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:43:49Z",
+ "updated": "2026-12-25T08:54:37Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -13,13 +13,6 @@
     "url": "https://cointelegraph-tr.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
     "published": "2026-12-24T16:26:00Z",
     "importance": 4
-   },
-   {
-    "title": "Bitcoin’in İlgi Boşluğu",
-    "summary": "Kalshi ve Polymarket gibi platformlardaki birleşik işlem hacmi kasım ayına kadar 600 milyar doları aşarak yıldan yıla 15 katından fazla artış gösterdi. Ticaret faaliyetlerinin bileşimi ise tek bir ürüne, yani kombinelere odaklanmaya başladı.",
-    "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
-    "published": "2026-12-23T17:27:00Z",
-    "importance": 3
    },
    {
     "title": "Bugün kriptoda yaşananlar",
@@ -42,13 +35,6 @@
     "summary": "Etherealize kurucu ortağı Danny Ryan’a göre, yapay zekadaki ilerlemeler bankaların güvenlik sistemlerini beklenenden yıllar önce yükseltmesini tetikliyor.",
     "url": "https://cointelegraph-tr.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan",
     "published": "2026-12-24T18:00:00Z",
-    "importance": 3
-   },
-   {
-    "title": "Ethereum Vakfı, yapay zekanın ağın gelecekteki yükseltmelerini yönetip yönetemeyeceğini test ediyor",
-    "summary": "Ethereum Vakfı, yeni yükseltmeleri uygulama becerilerini ölçmek için beş büyük Ethereum istemcisi üzerinde 17 yapay zeka modelini test etti.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
-    "published": "2026-12-23T14:55:49Z",
     "importance": 3
    }
   ],
@@ -99,9 +85,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255": 1797839387.6321468,
-  "https://cointelegraph-tr.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate": 1797839387.6321468,
-  "https://cointelegraph-tr.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers": 1797839387.6321468,
   "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339": 1797875433.8762789,
   "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325": 1797875433.8762789,
   "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324": 1797875433.8762789,
@@ -166,7 +149,9 @@
   "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117": 1798147658.6538823,
   "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598": 1798147658.6538823,
   "https://cointelegraph-tr.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks": 1798147658.6538823,
-  "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1798163029.7569969
+  "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1798163029.7569969,
+  "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761": 1798188877.9695382,
+  "https://cointelegraph-tr.com/magazine/6-of-the-biggest-crypto-security-questions-this-year": 1798188877.9695382
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
