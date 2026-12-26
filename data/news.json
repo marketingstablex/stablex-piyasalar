@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:42:14Z",
+ "updated": "2026-12-26T08:32:05Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -8,61 +8,15 @@
  "bySymbol": {
   "BTC": [
    {
-    "title": "Bitcoin 50.000 dolara yaklaşıyor; küresel gerilimler hafifliyor, ancak Noel rallisi risklerle karşı karşıya",
-    "summary": "Jeopolitik gerilimlerin hafiflemesi Bitcoin'in yükselmesini sağladı. Ancak Noel dönemindeki düşük işlem hacmi ve ETF talebindeki zayıflık toparlanmayı risk altına sokabilir.",
-    "url": "https://cointelegraph-tr.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
-    "published": "2026-12-24T16:26:00Z",
-    "importance": 4
-   },
-   {
     "title": "Bitcoin ana akım oldu, ancak devrimci kalabilir mi?",
     "summary": "Wall Street Bitcoin'i benimserken, kurumsal benimsemedeki artış varlığın finansal özgürlük, bireysel egemenlik ve merkeziyetsizlik yönündeki ilk vaadi hakkında sorular doğuruyor.",
     "url": "https://cointelegraph-tr.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
     "published": "2026-12-25T18:00:00Z",
     "importance": 3
    }
-  ],
-  "ETH": [
-   {
-    "title": "Yapay zeka ilerlemeleri, bankaların kuantum güvenliği planlarını 2027’de hızlandırıyor: Danny Ryan",
-    "summary": "Etherealize kurucu ortağı Danny Ryan’a göre, yapay zekadaki ilerlemeler bankaların güvenlik sistemlerini beklenenden yıllar önce yükseltmesini tetikliyor.",
-    "url": "https://cointelegraph-tr.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan",
-    "published": "2026-12-24T18:00:00Z",
-    "importance": 3
-   }
-  ],
-  "HYPE": [
-   {
-    "title": "2026'da XRP ve SOL Altcoin ETF Akışlarına Hakim Olurken, ZEC ve HYPE Yeni Adaylar Olarak Ortaya Çıkıyor",
-    "summary": "Daha yeni altcoin ETF'leri, kısa işlem geçmişlerine rağmen güçlü yatırımcı talebi göstermektedir.",
-    "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-    "published": "2026-12-24T17:01:02Z",
-    "importance": 4
-   }
-  ],
-  "SOL": [
-   {
-    "title": "2026'da XRP ve SOL Altcoin ETF Akışlarına Hakim Olurken, ZEC ve HYPE Yeni Adaylar Olarak Ortaya Çıkıyor",
-    "summary": "Daha yeni altcoin ETF'leri, kısa işlem geçmişlerine rağmen güçlü yatırımcı talebi göstermektedir.",
-    "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-    "published": "2026-12-24T17:01:02Z",
-    "importance": 4
-   }
-  ],
-  "XRP": [
-   {
-    "title": "2026'da XRP ve SOL Altcoin ETF Akışlarına Hakim Olurken, ZEC ve HYPE Yeni Adaylar Olarak Ortaya Çıkıyor",
-    "summary": "Daha yeni altcoin ETF'leri, kısa işlem geçmişlerine rağmen güçlü yatırımcı talebi göstermektedir.",
-    "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-    "published": "2026-12-24T17:01:02Z",
-    "importance": 4
-   }
   ]
  },
  "seen": {
-  "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446": 1797922765.6531148,
-  "https://cointelegraph-tr.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger": 1797922765.6531148,
-  "https://cointelegraph-tr.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach": 1797922765.6531148,
   "https://cointelegraph-tr.com/news/circle-300-million-variational-arc-derivatives-deal": 1797951336.5591078,
   "https://cointelegraph-tr.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027": 1797951336.5591078,
   "https://cointelegraph-tr.com/news/russia-pass-bill-prison-illegal-crypto-mining": 1797951336.5591078,
