@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:39:47Z",
+ "updated": "2026-12-26T23:36:11Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -14,13 +14,18 @@
     "published": "2026-12-25T18:00:00Z",
     "importance": 3
    }
+  ],
+  "WLFI": [
+   {
+    "title": "BAE'li \"casus şeyh\", Trump destekli World Liberty Financial'daki %49'luk hisselerini devrediyor",
+    "summary": "Demokrat Senatör Richard Blumenthal, yaklaşan soruşturma komitesinin başkanı olarak bu bağışı X üzerinden bir halkla ilişkiler hamlesi olarak nitelendirdi.",
+    "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+    "published": "2026-12-26T21:23:08Z",
+    "importance": 3
+   }
   ]
  },
  "seen": {
-  "https://cointelegraph-tr.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report": 1797972494.305712,
-  "https://cointelegraph-tr.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act": 1797972494.305712,
-  "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593": 1797972494.305712,
-  "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579": 1797972494.305712,
   "https://cointelegraph-tr.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission": 1797988541.3254282,
   "https://cointelegraph-tr.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident": 1797988541.3254282,
   "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611": 1797988541.3254282,
@@ -63,7 +68,8 @@
   "https://cointelegraph-tr.com/magazine/eu-mica-register-cracks-two-years-rollout": 1798298043.544657,
   "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856": 1798313987.117184,
   "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852": 1798313987.117184,
-  "https://cointelegraph-tr.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027": 1798313987.117184
+  "https://cointelegraph-tr.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027": 1798313987.117184,
+  "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863": 1798328171.468117
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
