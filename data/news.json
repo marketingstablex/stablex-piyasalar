@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:14:03Z",
+ "updated": "2026-12-26T19:39:47Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -60,7 +60,10 @@
   "https://cointelegraph-tr.com/news/coinbase-christmas-day-exploit-user-funds-safe": 1798216129.3606412,
   "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061": 1798234344.8151958,
   "https://cointelegraph-tr.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary": 1798234344.8151958,
-  "https://cointelegraph-tr.com/magazine/eu-mica-register-cracks-two-years-rollout": 1798298043.544657
+  "https://cointelegraph-tr.com/magazine/eu-mica-register-cracks-two-years-rollout": 1798298043.544657,
+  "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856": 1798313987.117184,
+  "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852": 1798313987.117184,
+  "https://cointelegraph-tr.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027": 1798313987.117184
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
