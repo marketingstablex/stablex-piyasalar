@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:32:05Z",
+ "updated": "2026-12-26T15:14:03Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -17,12 +17,6 @@
   ]
  },
  "seen": {
-  "https://cointelegraph-tr.com/news/circle-300-million-variational-arc-derivatives-deal": 1797951336.5591078,
-  "https://cointelegraph-tr.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027": 1797951336.5591078,
-  "https://cointelegraph-tr.com/news/russia-pass-bill-prison-illegal-crypto-mining": 1797951336.5591078,
-  "https://cointelegraph-tr.com/news/banks-vs-crypto-ai-quantum-threats": 1797951336.5591078,
-  "https://cointelegraph-tr.com/markets/ether-etf-three-day-inflow-bitcoin-outflows": 1797951336.5591078,
-  "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490": 1797951336.5591078,
   "https://cointelegraph-tr.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report": 1797972494.305712,
   "https://cointelegraph-tr.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act": 1797972494.305712,
   "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593": 1797972494.305712,
@@ -65,7 +59,8 @@
   "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765": 1798216129.3606412,
   "https://cointelegraph-tr.com/news/coinbase-christmas-day-exploit-user-funds-safe": 1798216129.3606412,
   "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061": 1798234344.8151958,
-  "https://cointelegraph-tr.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary": 1798234344.8151958
+  "https://cointelegraph-tr.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary": 1798234344.8151958,
+  "https://cointelegraph-tr.com/magazine/eu-mica-register-cracks-two-years-rollout": 1798298043.544657
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1
