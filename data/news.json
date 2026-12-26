@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:32:24Z",
+ "updated": "2026-12-26T01:42:14Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -20,13 +20,6 @@
     "url": "https://cointelegraph-tr.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
     "published": "2026-12-25T18:00:00Z",
     "importance": 3
-   },
-   {
-    "title": "Bugün kriptoda yaşananlar",
-    "summary": "Bugünkü kripto para piyasasındaki son gelişmeler, Bitcoin fiyatını, blockchain teknolojisini, DeFi, Web3 ve kripto düzenlemelerini etkileyen günlük trendler ile olayları kapsamaktadır.",
-    "url": "https://cointelegraph-tr.com/news/what-happened-in-crypto-today",
-    "published": "2026-12-24T13:25:01Z",
-    "importance": 2
    }
   ],
   "ETH": [
@@ -67,13 +60,6 @@
   ]
  },
  "seen": {
-  "https://cointelegraph-tr.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears": 1797899107.175544,
-  "https://cointelegraph-tr.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks": 1797899107.175544,
-  "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459": 1797899107.175544,
-  "https://cointelegraph-tr.com/news/ai-models-cast-doubt-agentic-payments-traction-2027": 1797899107.175544,
-  "https://cointelegraph-tr.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders": 1797899107.175544,
-  "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425": 1797899107.175544,
-  "https://cointelegraph-tr.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment": 1797899107.175544,
   "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446": 1797922765.6531148,
   "https://cointelegraph-tr.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger": 1797922765.6531148,
   "https://cointelegraph-tr.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach": 1797922765.6531148,
