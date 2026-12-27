@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:36:11Z",
+ "updated": "2026-12-27T02:50:36Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -26,9 +26,6 @@
   ]
  },
  "seen": {
-  "https://cointelegraph-tr.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission": 1797988541.3254282,
-  "https://cointelegraph-tr.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident": 1797988541.3254282,
-  "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611": 1797988541.3254282,
   "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632": 1798012078.6975503,
   "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621": 1798012078.6975503,
   "https://cointelegraph-tr.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas": 1798012078.6975503,
