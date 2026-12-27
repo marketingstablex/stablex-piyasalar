@@ -1,20 +1,11 @@
 {
- "updated": "2026-12-27T02:50:36Z",
+ "updated": "2026-12-27T10:04:44Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
   "theblock.co"
  ],
  "bySymbol": {
-  "BTC": [
-   {
-    "title": "Bitcoin ana akım oldu, ancak devrimci kalabilir mi?",
-    "summary": "Wall Street Bitcoin'i benimserken, kurumsal benimsemedeki artış varlığın finansal özgürlük, bireysel egemenlik ve merkeziyetsizlik yönündeki ilk vaadi hakkında sorular doğuruyor.",
-    "url": "https://cointelegraph-tr.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
-    "published": "2026-12-25T18:00:00Z",
-    "importance": 3
-   }
-  ],
   "WLFI": [
    {
     "title": "BAE'li \"casus şeyh\", Trump destekli World Liberty Financial'daki %49'luk hisselerini devrediyor",
@@ -26,9 +17,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632": 1798012078.6975503,
-  "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621": 1798012078.6975503,
-  "https://cointelegraph-tr.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas": 1798012078.6975503,
   "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655": 1798060528.863259,
   "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028": 1798060528.863259,
   "https://cointelegraph-tr.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law": 1798060528.863259,
