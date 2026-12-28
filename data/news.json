@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:40:46Z",
+ "updated": "2026-12-28T20:45:21Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -7,6 +7,27 @@
  ],
  "bySymbol": {
   "BTC": [
+   {
+    "title": "Küba saldırıları BTC’nin 50.000 dolarlık görünümünü gölgeliyor: Bitcoin’de bu hafta bilinmesi gereken üç şey",
+    "summary": "Yatırımcılar ABD’nin Küba’ya yönelik askeri saldırılarını ve Mt. Gox bağlantılı cüzdanlardan 1,66 milyar dolar değerinde Bitcoin transfer edilmesini değerlendirirken Bitcoin iki haftanın en yüksek seviyelerinden geri çekildi.",
+    "url": "https://cointelegraph-tr.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week",
+    "published": "2026-12-28T10:36:35Z",
+    "importance": 4
+   },
+   {
+    "title": "Altın 2013’ten bu yana en kötü yılını geçiriyor, Bitcoin üst üste yıllık kayıplara hazırlanıyor",
+    "summary": "Merkez bankalarının alımları ve ETF girişleri altındaki düşüşü sınırlarken, ABD spot Bitcoin ETF’leri ilk net çıkış yaşadıkları yıla doğru ilerliyor.",
+    "url": "https://cointelegraph-tr.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses",
+    "published": "2026-12-28T19:17:10Z",
+    "importance": 3
+   },
+   {
+    "title": "Strategy, 243 milyon dolarlık STRC hissesi geri alımı sırasında Bitcoin alımlarını duraklattı",
+    "summary": "Strategy, adi hisse satışları yoluyla 300 milyon dolar topladı; bu geliri imtiyazlı hisseleri geri almak ve nakit bakiyesine 57,4 milyon dolar eklemek için kullandı.",
+    "url": "https://cointelegraph-tr.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase",
+    "published": "2026-12-28T14:17:03Z",
+    "importance": 3
+   },
    {
     "title": "Bitcoin madencilik zorluğu yüzde 5.9 düştü, 2026 ilk düşüş yılı oluyor",
     "summary": "Luxor'un hashprice tahminine göre, giderek daha fazla BTC madencisinin yapay zekaya yönelmesiyle madenci gelirleri bu ayin başlarında tüm zamanların en düşük seviyesine geriledi.",
@@ -33,9 +54,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121": 1798129402.3420625,
-  "https://cointelegraph-tr.com/news/russia-sberbank-bitcoin-trading-live": 1798129402.3420625,
-  "https://cointelegraph-tr.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight": 1798129402.3420625,
   "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672": 1798147658.6538823,
   "https://cointelegraph-tr.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan": 1798147658.6538823,
   "https://cointelegraph-tr.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million": 1798147658.6538823,
@@ -59,10 +77,21 @@
   "https://cointelegraph-tr.com/news/china-ai-malware-mine-30-cryptocurrencies": 1798450846.3727412,
   "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896": 1798450846.3727412,
   "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888": 1798450846.3727412,
-  "https://cointelegraph-tr.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest": 1798450846.3727412
+  "https://cointelegraph-tr.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest": 1798450846.3727412,
+  "https://cointelegraph-tr.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses": 1798490721.1261115,
+  "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936": 1798490721.1261115,
+  "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923": 1798490721.1261115,
+  "https://cointelegraph-tr.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase": 1798490721.1261115,
+  "https://cointelegraph-tr.com/news/vietnam-first-crypto-exchange-license-scex": 1798490721.1261115,
+  "https://cointelegraph-tr.com/news/south-korea-quantum-risk-checks-crypto-listings-2027": 1798490721.1261115,
+  "https://cointelegraph-tr.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax": 1798490721.1261115,
+  "https://cointelegraph-tr.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027": 1798490721.1261115,
+  "https://cointelegraph-tr.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week": 1798490721.1261115,
+  "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910": 1798490721.1261115,
+  "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905": 1798490721.1261115
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1,
-  "https://cointelegraph-tr.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam": 1
+  "https://cointelegraph-tr.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam": 2
  }
 }
