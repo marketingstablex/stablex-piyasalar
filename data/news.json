@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:37:08Z",
+ "updated": "2026-12-29T11:39:58Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -17,11 +17,25 @@
   ],
   "BTC": [
    {
+    "title": "Bitcoin ETF’leri Noel toparlanmasını 3 günde 449 milyon dolarlık girişle sürdürüyor",
+    "summary": "CoinShares’ten James Butterfill, yıl içindeki çıkışların, ABD spot Bitcoin ETF’lerinin ilk iki yılında çektiği net girişlerin yalnızca yüzde 13’üne karşılık geldiğini belirtti.",
+    "url": "https://cointelegraph-tr.com/markets/bitcoin-etf-inflow-streak-449-million-three-day",
+    "published": "2026-12-29T08:29:09Z",
+    "importance": 4
+   },
+   {
     "title": "Küba saldırıları BTC’nin 50.000 dolarlık görünümünü gölgeliyor: Bitcoin’de bu hafta bilinmesi gereken üç şey",
     "summary": "Yatırımcılar ABD’nin Küba’ya yönelik askeri saldırılarını ve Mt. Gox bağlantılı cüzdanlardan 1,66 milyar dolar değerinde Bitcoin transfer edilmesini değerlendirirken Bitcoin iki haftanın en yüksek seviyelerinden geri çekildi.",
     "url": "https://cointelegraph-tr.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week",
     "published": "2026-12-28T10:36:35Z",
     "importance": 4
+   },
+   {
+    "title": "2026’nın kripto piyasasındaki en büyük kazananları ve kaybedenleri",
+    "summary": "Geri alımlar ve gizlilik odaklı projeler Hyperliquid, Pump.fun, Zcash ve Monero'yu desteklerken; Bitcoin, XRP ve Trump bağlantılı WLFI 2026 yılı boyunca zorlandı.",
+    "url": "https://cointelegraph-tr.com/magazine/cryptos-biggest-market-winners-losers-2026",
+    "published": "2026-12-29T11:00:00Z",
+    "importance": 3
    },
    {
     "title": "Altın 2013’ten bu yana en kötü yılını geçiriyor, Bitcoin üst üste yıllık kayıplara hazırlanıyor",
@@ -35,20 +49,6 @@
     "summary": "Strategy, adi hisse satışları yoluyla 300 milyon dolar topladı; bu geliri imtiyazlı hisseleri geri almak ve nakit bakiyesine 57,4 milyon dolar eklemek için kullandı.",
     "url": "https://cointelegraph-tr.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase",
     "published": "2026-12-28T14:17:03Z",
-    "importance": 3
-   },
-   {
-    "title": "Bitcoin madencilik zorluğu yüzde 5.9 düştü, 2026 ilk düşüş yılı oluyor",
-    "summary": "Luxor'un hashprice tahminine göre, giderek daha fazla BTC madencisinin yapay zekaya yönelmesiyle madenci gelirleri bu ayin başlarında tüm zamanların en düşük seviyesine geriledi.",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
-    "published": "2026-12-27T21:20:35Z",
-    "importance": 3
-   },
-   {
-    "title": "Bitcoin ETF'leri Noel arifesinde 282 milyon dolar toparlanma görürken Zcash fonu liderliği aldı",
-    "summary": "Bitcoin ve Ethereum ETF'leri mütevazı girişler yaşarken, Grayscale'in Zcash ETF'si son işlem haftasında tüm kripto fonlarından daha iyi performans gösterdi.",
-    "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-    "published": "2026-12-27T18:59:19Z",
     "importance": 3
    },
    {
@@ -66,19 +66,55 @@
     "url": "https://cointelegraph-tr.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
     "published": "2026-12-28T20:56:12Z",
     "importance": 3
-   },
+   }
+  ],
+  "HYPE": [
    {
-    "title": "Bitcoin ETF'leri Noel arifesinde 282 milyon dolar toparlanma görürken Zcash fonu liderliği aldı",
-    "summary": "Bitcoin ve Ethereum ETF'leri mütevazı girişler yaşarken, Grayscale'in Zcash ETF'si son işlem haftasında tüm kripto fonlarından daha iyi performans gösterdi.",
-    "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-    "published": "2026-12-27T18:59:19Z",
+    "title": "2026’nın kripto piyasasındaki en büyük kazananları ve kaybedenleri",
+    "summary": "Geri alımlar ve gizlilik odaklı projeler Hyperliquid, Pump.fun, Zcash ve Monero'yu desteklerken; Bitcoin, XRP ve Trump bağlantılı WLFI 2026 yılı boyunca zorlandı.",
+    "url": "https://cointelegraph-tr.com/magazine/cryptos-biggest-market-winners-losers-2026",
+    "published": "2026-12-29T11:00:00Z",
+    "importance": 3
+   }
+  ],
+  "LDO": [
+   {
+    "title": "Lido, kuantum sonrası staking geçişi için ocak ayında yönetişim oylaması planlıyor",
+    "summary": "Lido’nun önerilen geçişi, düğüm operatörlerinin kuantuma dayanıklı anahtarları kaydetmesini gerektirecek. Aksi takdirde operatörler yaklaşık 73 günlük staking ödülünü kaybetme riskiyle karşı karşıya kalacak.",
+    "url": "https://cointelegraph-tr.com/news/lido-january-vote-post-quantum-staking-transition",
+    "published": "2026-12-29T09:42:18Z",
+    "importance": 3
+   }
+  ],
+  "PUMP": [
+   {
+    "title": "2026’nın kripto piyasasındaki en büyük kazananları ve kaybedenleri",
+    "summary": "Geri alımlar ve gizlilik odaklı projeler Hyperliquid, Pump.fun, Zcash ve Monero'yu desteklerken; Bitcoin, XRP ve Trump bağlantılı WLFI 2026 yılı boyunca zorlandı.",
+    "url": "https://cointelegraph-tr.com/magazine/cryptos-biggest-market-winners-losers-2026",
+    "published": "2026-12-29T11:00:00Z",
+    "importance": 3
+   }
+  ],
+  "WLFI": [
+   {
+    "title": "2026’nın kripto piyasasındaki en büyük kazananları ve kaybedenleri",
+    "summary": "Geri alımlar ve gizlilik odaklı projeler Hyperliquid, Pump.fun, Zcash ve Monero'yu desteklerken; Bitcoin, XRP ve Trump bağlantılı WLFI 2026 yılı boyunca zorlandı.",
+    "url": "https://cointelegraph-tr.com/magazine/cryptos-biggest-market-winners-losers-2026",
+    "published": "2026-12-29T11:00:00Z",
+    "importance": 3
+   }
+  ],
+  "XRP": [
+   {
+    "title": "2026’nın kripto piyasasındaki en büyük kazananları ve kaybedenleri",
+    "summary": "Geri alımlar ve gizlilik odaklı projeler Hyperliquid, Pump.fun, Zcash ve Monero'yu desteklerken; Bitcoin, XRP ve Trump bağlantılı WLFI 2026 yılı boyunca zorlandı.",
+    "url": "https://cointelegraph-tr.com/magazine/cryptos-biggest-market-winners-losers-2026",
+    "published": "2026-12-29T11:00:00Z",
     "importance": 3
    }
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761": 1798188877.9695382,
-  "https://cointelegraph-tr.com/magazine/6-of-the-biggest-crypto-security-questions-this-year": 1798188877.9695382,
   "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765": 1798216129.3606412,
   "https://cointelegraph-tr.com/news/coinbase-christmas-day-exploit-user-funds-safe": 1798216129.3606412,
   "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061": 1798234344.8151958,
@@ -107,7 +143,15 @@
   "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905": 1798490721.1261115,
   "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1798515428.2361844,
   "https://cointelegraph-tr.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools": 1798515428.2361844,
-  "https://cointelegraph-tr.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum": 1798515428.2361844
+  "https://cointelegraph-tr.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum": 1798515428.2361844,
+  "https://cointelegraph-tr.com/magazine/cryptos-biggest-market-winners-losers-2026": 1798544398.2604778,
+  "https://cointelegraph-tr.com/news/putin-law-require-exchanges-withhold-taxes": 1798544398.2604778,
+  "https://cointelegraph-tr.com/news/lido-january-vote-post-quantum-staking-transition": 1798544398.2604778,
+  "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964": 1798544398.2604778,
+  "https://cointelegraph-tr.com/markets/bitcoin-etf-inflow-streak-449-million-three-day": 1798544398.2604778,
+  "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955": 1798544398.2604778,
+  "https://cointelegraph-tr.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack": 1798544398.2604778,
+  "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944": 1798544398.2604778
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1,
