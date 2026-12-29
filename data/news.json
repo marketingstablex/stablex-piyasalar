@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:39:58Z",
+ "updated": "2026-12-29T19:52:24Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -31,6 +31,20 @@
     "importance": 4
    },
    {
+    "title": "Arjantin, ekonomik durgunluk ortasında vatandaşlık başvurularında kripto ödemelerini dışladı",
+    "summary": "Karar, Bitcoin’in üst üste ikinci yıllık kaybına doğru ilerlediği ve Arjantin’in borç yükümlülüklerini karşılamak için yabancı sermaye aradığı bir dönemde alındı.",
+    "url": "https://cointelegraph-tr.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession",
+    "published": "2026-12-29T19:07:10Z",
+    "importance": 3
+   },
+   {
+    "title": "Metaplanet, Japon fintech şirketi Nudge’a yatırım yaptı; Bitcoin ödül kartı planlıyor",
+    "summary": "Planlanan kredi kartı, günlük harcamaları Bitcoin ile ödüllendirecek ve müşterilerin bakiyelerini yen’e sabitlenmiş JPYC stablecoin’i kullanarak ödemesine olanak tanıyacak.",
+    "url": "https://cointelegraph-tr.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card",
+    "published": "2026-12-29T13:46:45Z",
+    "importance": 3
+   },
+   {
     "title": "2026’nın kripto piyasasındaki en büyük kazananları ve kaybedenleri",
     "summary": "Geri alımlar ve gizlilik odaklı projeler Hyperliquid, Pump.fun, Zcash ve Monero'yu desteklerken; Bitcoin, XRP ve Trump bağlantılı WLFI 2026 yılı boyunca zorlandı.",
     "url": "https://cointelegraph-tr.com/magazine/cryptos-biggest-market-winners-losers-2026",
@@ -60,6 +74,13 @@
    }
   ],
   "ETH": [
+   {
+    "title": "Initia, bir dizi istismarda 6,8 milyon dolar kaybettikten sonra blokzincirini sonlandırıyor ve token'ı Ethereum'a taşıyor",
+    "summary": "Initia, ağa mal olan üç istismarın ardından yaklaşık 6,8 milyon dolarlık kayıp yaşadı ve blokzincirini kapatarak token'ını Ethereum'a taşıyor.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+    "published": "2026-12-29T16:17:58Z",
+    "importance": 3
+   },
    {
     "title": "Aave, Ethereum'daki Kelp saldırısı borcunu kapatmak için 63 milyon dolara kadar onay verdi",
     "summary": "Aave, Ethereum'daki Kelp saldırısı borcunu kapatmak amacıyla 63 milyon dolara kadar onay verdi. Bu katkı, Aave'nin yerel tokeni dışındaki hazine varlıklarını azaltabilir ve gelecekteki büyüme ile token geri alımlarının finanse edilmesi konusunda soru işaretleri yaratabilir.",
@@ -115,8 +136,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765": 1798216129.3606412,
-  "https://cointelegraph-tr.com/news/coinbase-christmas-day-exploit-user-funds-safe": 1798216129.3606412,
   "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061": 1798234344.8151958,
   "https://cointelegraph-tr.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary": 1798234344.8151958,
   "https://cointelegraph-tr.com/magazine/eu-mica-register-cracks-two-years-rollout": 1798298043.544657,
@@ -151,7 +170,13 @@
   "https://cointelegraph-tr.com/markets/bitcoin-etf-inflow-streak-449-million-three-day": 1798544398.2604778,
   "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955": 1798544398.2604778,
   "https://cointelegraph-tr.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack": 1798544398.2604778,
-  "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944": 1798544398.2604778
+  "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944": 1798544398.2604778,
+  "https://cointelegraph-tr.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession": 1798573944.656281,
+  "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004": 1798573944.656281,
+  "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994": 1798573944.656281,
+  "https://cointelegraph-tr.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo": 1798573944.656281,
+  "https://cointelegraph-tr.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card": 1798573944.656281,
+  "https://cointelegraph-tr.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers": 1798573944.656281
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1,
