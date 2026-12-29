@@ -1,11 +1,20 @@
 {
- "updated": "2026-12-28T20:45:21Z",
+ "updated": "2026-12-29T03:37:08Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
   "theblock.co"
  ],
  "bySymbol": {
+  "AAVE": [
+   {
+    "title": "Aave, Ethereum'daki Kelp saldırısı borcunu kapatmak için 63 milyon dolara kadar onay verdi",
+    "summary": "Aave, Ethereum'daki Kelp saldırısı borcunu kapatmak amacıyla 63 milyon dolara kadar onay verdi. Bu katkı, Aave'nin yerel tokeni dışındaki hazine varlıklarını azaltabilir ve gelecekteki büyüme ile token geri alımlarının finanse edilmesi konusunda soru işaretleri yaratabilir.",
+    "url": "https://cointelegraph-tr.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
+    "published": "2026-12-28T20:56:12Z",
+    "importance": 3
+   }
+  ],
   "BTC": [
    {
     "title": "Küba saldırıları BTC’nin 50.000 dolarlık görünümünü gölgeliyor: Bitcoin’de bu hafta bilinmesi gereken üç şey",
@@ -41,9 +50,23 @@
     "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
     "published": "2026-12-27T18:59:19Z",
     "importance": 3
+   },
+   {
+    "title": "Bugün kriptoda yaşananlar",
+    "summary": "Bitcoin fiyatını, blockchain'i, DeFi'yi, Web3'ü ve kripto düzenlemelerini etkileyen günlük trendler ile olaylara dair son gelişmeler yer almaktadır.",
+    "url": "https://cointelegraph-tr.com/news/what-happened-in-crypto-today",
+    "published": "2026-12-28T21:59:07Z",
+    "importance": 2
    }
   ],
   "ETH": [
+   {
+    "title": "Aave, Ethereum'daki Kelp saldırısı borcunu kapatmak için 63 milyon dolara kadar onay verdi",
+    "summary": "Aave, Ethereum'daki Kelp saldırısı borcunu kapatmak amacıyla 63 milyon dolara kadar onay verdi. Bu katkı, Aave'nin yerel tokeni dışındaki hazine varlıklarını azaltabilir ve gelecekteki büyüme ile token geri alımlarının finanse edilmesi konusunda soru işaretleri yaratabilir.",
+    "url": "https://cointelegraph-tr.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
+    "published": "2026-12-28T20:56:12Z",
+    "importance": 3
+   },
    {
     "title": "Bitcoin ETF'leri Noel arifesinde 282 milyon dolar toparlanma görürken Zcash fonu liderliği aldı",
     "summary": "Bitcoin ve Ethereum ETF'leri mütevazı girişler yaşarken, Grayscale'in Zcash ETF'si son işlem haftasında tüm kripto fonlarından daha iyi performans gösterdi.",
@@ -54,13 +77,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672": 1798147658.6538823,
-  "https://cointelegraph-tr.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan": 1798147658.6538823,
-  "https://cointelegraph-tr.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million": 1798147658.6538823,
-  "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117": 1798147658.6538823,
-  "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598": 1798147658.6538823,
-  "https://cointelegraph-tr.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks": 1798147658.6538823,
-  "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1798163029.7569969,
   "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761": 1798188877.9695382,
   "https://cointelegraph-tr.com/magazine/6-of-the-biggest-crypto-security-questions-this-year": 1798188877.9695382,
   "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765": 1798216129.3606412,
@@ -88,7 +104,10 @@
   "https://cointelegraph-tr.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027": 1798490721.1261115,
   "https://cointelegraph-tr.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week": 1798490721.1261115,
   "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910": 1798490721.1261115,
-  "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905": 1798490721.1261115
+  "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905": 1798490721.1261115,
+  "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1798515428.2361844,
+  "https://cointelegraph-tr.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools": 1798515428.2361844,
+  "https://cointelegraph-tr.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum": 1798515428.2361844
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1,
