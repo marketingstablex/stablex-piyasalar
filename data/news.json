@@ -1,20 +1,11 @@
 {
- "updated": "2026-12-30T08:34:34Z",
+ "updated": "2026-12-30T16:29:19Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
   "theblock.co"
  ],
  "bySymbol": {
-  "AAVE": [
-   {
-    "title": "Aave, Ethereum'daki Kelp saldırısı borcunu kapatmak için 63 milyon dolara kadar onay verdi",
-    "summary": "Aave, Ethereum'daki Kelp saldırısı borcunu kapatmak amacıyla 63 milyon dolara kadar onay verdi. Bu katkı, Aave'nin yerel tokeni dışındaki hazine varlıklarını azaltabilir ve gelecekteki büyüme ile token geri alımlarının finanse edilmesi konusunda soru işaretleri yaratabilir.",
-    "url": "https://cointelegraph-tr.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
-    "published": "2026-12-28T20:56:12Z",
-    "importance": 3
-   }
-  ],
   "BTC": [
    {
     "title": "Bitcoin ETF’leri Noel toparlanmasını 3 günde 449 milyon dolarlık girişle sürdürüyor",
@@ -22,6 +13,13 @@
     "url": "https://cointelegraph-tr.com/markets/bitcoin-etf-inflow-streak-449-million-three-day",
     "published": "2026-12-29T08:29:09Z",
     "importance": 4
+   },
+   {
+    "title": "Kriptonun 2027’de Wall Street’le bağlarını derinleştirebileceği üç yol",
+    "summary": "Tokenleştirilmiş finansal varlıklar, kurumsal Bitcoin yatırımları ve tahmin piyasaları, 2027’de sektörün benimsenmesini şekillendirebilecek trendler arasında yer alıyor.",
+    "url": "https://cointelegraph-tr.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027",
+    "published": "2026-12-30T11:00:00Z",
+    "importance": 3
    },
    {
     "title": "Strategy 2.500 BTC ekledi ancak hisse başına Bitcoin varlıkları yüzde 5 düştü",
@@ -50,13 +48,6 @@
     "url": "https://cointelegraph-tr.com/magazine/cryptos-biggest-market-winners-losers-2026",
     "published": "2026-12-29T11:00:00Z",
     "importance": 3
-   },
-   {
-    "title": "Bugün kriptoda yaşananlar",
-    "summary": "Bitcoin fiyatını, blockchain'i, DeFi'yi, Web3'ü ve kripto düzenlemelerini etkileyen günlük trendler ile olaylara dair son gelişmeler yer almaktadır.",
-    "url": "https://cointelegraph-tr.com/news/what-happened-in-crypto-today",
-    "published": "2026-12-28T21:59:07Z",
-    "importance": 2
    }
   ],
   "DOGE": [
@@ -84,17 +75,17 @@
     "importance": 4
    },
    {
+    "title": "Ethereum araştırmacısı, iki eliptik eğride yapay zeka destekli yöntemin standart saldırıyı yendiğini söyledi",
+    "summary": "Antonio Sanso, ekibinin yapay zeka destekli kripto analizinin P-521 eğrisini kırmak için kullanılan standart yöntemden daha iyi performans gösterdiğini belirtti. P-256 eğrisi üzerindeki çalışmalar ise hâlâ devam ediyor.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
+    "published": "2026-12-30T15:40:48Z",
+    "importance": 3
+   },
+   {
     "title": "Initia, bir dizi istismarda 6,8 milyon dolar kaybettikten sonra blokzincirini sonlandırıyor ve token'ı Ethereum'a taşıyor",
     "summary": "Initia, ağa mal olan üç istismarın ardından yaklaşık 6,8 milyon dolarlık kayıp yaşadı ve blokzincirini kapatarak token'ını Ethereum'a taşıyor.",
     "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
     "published": "2026-12-29T16:17:58Z",
-    "importance": 3
-   },
-   {
-    "title": "Aave, Ethereum'daki Kelp saldırısı borcunu kapatmak için 63 milyon dolara kadar onay verdi",
-    "summary": "Aave, Ethereum'daki Kelp saldırısı borcunu kapatmak amacıyla 63 milyon dolara kadar onay verdi. Bu katkı, Aave'nin yerel tokeni dışındaki hazine varlıklarını azaltabilir ve gelecekteki büyüme ile token geri alımlarının finanse edilmesi konusunda soru işaretleri yaratabilir.",
-    "url": "https://cointelegraph-tr.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
-    "published": "2026-12-28T20:56:12Z",
     "importance": 3
    }
   ],
@@ -170,7 +161,6 @@
   ]
  },
  "seen": {
-  "https://cointelegraph-tr.com/magazine/eu-mica-register-cracks-two-years-rollout": 1798298043.544657,
   "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856": 1798313987.117184,
   "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852": 1798313987.117184,
   "https://cointelegraph-tr.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027": 1798313987.117184,
@@ -218,7 +208,14 @@
   "https://cointelegraph-tr.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns": 1798593471.4902763,
   "https://cointelegraph-tr.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu": 1798619674.6350446,
   "https://cointelegraph-tr.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit": 1798619674.6350446,
-  "https://cointelegraph-tr.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents": 1798619674.6350446
+  "https://cointelegraph-tr.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents": 1798619674.6350446,
+  "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042": 1798648159.1712801,
+  "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033": 1798648159.1712801,
+  "https://cointelegraph-tr.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks": 1798648159.1712801,
+  "https://cointelegraph-tr.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi": 1798648159.1712801,
+  "https://cointelegraph-tr.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027": 1798648159.1712801,
+  "https://cointelegraph-tr.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play": 1798648159.1712801,
+  "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701": 1798648159.1712801
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1,
