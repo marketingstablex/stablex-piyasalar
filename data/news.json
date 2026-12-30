@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:29:19Z",
+ "updated": "2026-12-30T22:25:35Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -8,11 +8,25 @@
  "bySymbol": {
   "BTC": [
    {
-    "title": "Bitcoin ETF’leri Noel toparlanmasını 3 günde 449 milyon dolarlık girişle sürdürüyor",
-    "summary": "CoinShares’ten James Butterfill, yıl içindeki çıkışların, ABD spot Bitcoin ETF’lerinin ilk iki yılında çektiği net girişlerin yalnızca yüzde 13’üne karşılık geldiğini belirtti.",
-    "url": "https://cointelegraph-tr.com/markets/bitcoin-etf-inflow-streak-449-million-three-day",
-    "published": "2026-12-29T08:29:09Z",
+    "title": "Fed yetkilileri daha büyük faiz artırımlarını gündeme getiriyor",
+    "summary": "Fed politika yapıcılarının neredeyse tamamı daha fazla parasal sıkılaştırma beklerken Bitcoin, aralık toplantısı tutanaklarının yayımlanmasının ardından 48.500 dolar civarında seyretti.",
+    "url": "https://cointelegraph-tr.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls",
+    "published": "2026-12-30T21:46:13Z",
     "importance": 4
+   },
+   {
+    "title": "Trilyon Dolarlık Tıraş",
+    "summary": "Toplam kripto piyasa değeri, 2025'teki 4,3 trilyon dolarlık zirvesinden yüzde 58 düşüşle 1,8 trilyon dolar seviyesinde bulunuyor. Bitcoin aralık ayı başında 41.000 doların altına gerileyerek Ocak 2024'ten bu yana en düşük seviyesini görürken, piyasa değeri de 2024'ten bu yana ilk kez kısa süreliğine 1 trilyon doların altına düştü. Fiyatlarla birlikte merkezi borsalardaki aktivite de azaldı.",
+    "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
+    "published": "2026-12-30T17:35:00Z",
+    "importance": 4
+   },
+   {
+    "title": "Ethereum araştırmacısı, yapay zeka ilerlemesinin kripto cüzdan güvenliğini zayıflatabileceğini öne sürdü",
+    "summary": "Araştırmacılar, geleneksel bilgisayarlar kullanarak iki eliptik eğriye saldırmak için daha hızlı bir yöntem geliştirdiklerini öne sürüyor. Ancak Bitcoin ve Ethereum yakın zamanda herhangi bir tehditle karşı karşıya değil.",
+    "url": "https://cointelegraph-tr.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography",
+    "published": "2026-12-30T19:09:45Z",
+    "importance": 3
    },
    {
     "title": "Kriptonun 2027’de Wall Street’le bağlarını derinleştirebileceği üç yol",
@@ -75,6 +89,20 @@
     "importance": 4
    },
    {
+    "title": "Vitalik Buterin, Ethereum'un kuantum güvenli cüzdanlara planlanan geçişini detaylandırdı",
+    "summary": "Geliştiricilerin ikiye bölmeye karar verdiği Ethereum'un Hegota yükseltmesi için ikinci bir test ağı Salı sabahı canlıya alındı.",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+    "published": "2026-12-30T22:00:42Z",
+    "importance": 3
+   },
+   {
+    "title": "Ethereum araştırmacısı, yapay zeka ilerlemesinin kripto cüzdan güvenliğini zayıflatabileceğini öne sürdü",
+    "summary": "Araştırmacılar, geleneksel bilgisayarlar kullanarak iki eliptik eğriye saldırmak için daha hızlı bir yöntem geliştirdiklerini öne sürüyor. Ancak Bitcoin ve Ethereum yakın zamanda herhangi bir tehditle karşı karşıya değil.",
+    "url": "https://cointelegraph-tr.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography",
+    "published": "2026-12-30T19:09:45Z",
+    "importance": 3
+   },
+   {
     "title": "Ethereum araştırmacısı, iki eliptik eğride yapay zeka destekli yöntemin standart saldırıyı yendiğini söyledi",
     "summary": "Antonio Sanso, ekibinin yapay zeka destekli kripto analizinin P-521 eğrisini kırmak için kullanılan standart yöntemden daha iyi performans gösterdiğini belirtti. P-256 eğrisi üzerindeki çalışmalar ise hâlâ devam ediyor.",
     "url": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
@@ -95,15 +123,6 @@
     "summary": "Geri alımlar ve gizlilik odaklı projeler Hyperliquid, Pump.fun, Zcash ve Monero'yu desteklerken; Bitcoin, XRP ve Trump bağlantılı WLFI 2026 yılı boyunca zorlandı.",
     "url": "https://cointelegraph-tr.com/magazine/cryptos-biggest-market-winners-losers-2026",
     "published": "2026-12-29T11:00:00Z",
-    "importance": 3
-   }
-  ],
-  "LDO": [
-   {
-    "title": "Lido, kuantum sonrası staking geçişi için ocak ayında yönetişim oylaması planlıyor",
-    "summary": "Lido’nun önerilen geçişi, düğüm operatörlerinin kuantuma dayanıklı anahtarları kaydetmesini gerektirecek. Aksi takdirde operatörler yaklaşık 73 günlük staking ödülünü kaybetme riskiyle karşı karşıya kalacak.",
-    "url": "https://cointelegraph-tr.com/news/lido-january-vote-post-quantum-staking-transition",
-    "published": "2026-12-29T09:42:18Z",
     "importance": 3
    }
   ],
@@ -161,9 +180,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856": 1798313987.117184,
-  "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852": 1798313987.117184,
-  "https://cointelegraph-tr.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027": 1798313987.117184,
   "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863": 1798328171.468117,
   "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880": 1798406647.352871,
   "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874": 1798406647.352871,
@@ -215,7 +231,15 @@
   "https://cointelegraph-tr.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi": 1798648159.1712801,
   "https://cointelegraph-tr.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027": 1798648159.1712801,
   "https://cointelegraph-tr.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play": 1798648159.1712801,
-  "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701": 1798648159.1712801
+  "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701": 1798648159.1712801,
+  "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064": 1798669535.608674,
+  "https://cointelegraph-tr.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls": 1798669535.608674,
+  "https://cointelegraph-tr.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout": 1798669535.608674,
+  "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058": 1798669535.608674,
+  "https://cointelegraph-tr.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography": 1798669535.608674,
+  "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572": 1798669535.608674,
+  "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052": 1798669535.608674,
+  "https://cointelegraph-tr.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals": 1798669535.608674
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1,
