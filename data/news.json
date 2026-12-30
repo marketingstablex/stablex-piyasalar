@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:52:24Z",
+ "updated": "2026-12-30T01:17:51Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -24,11 +24,11 @@
     "importance": 4
    },
    {
-    "title": "Küba saldırıları BTC’nin 50.000 dolarlık görünümünü gölgeliyor: Bitcoin’de bu hafta bilinmesi gereken üç şey",
-    "summary": "Yatırımcılar ABD’nin Küba’ya yönelik askeri saldırılarını ve Mt. Gox bağlantılı cüzdanlardan 1,66 milyar dolar değerinde Bitcoin transfer edilmesini değerlendirirken Bitcoin iki haftanın en yüksek seviyelerinden geri çekildi.",
-    "url": "https://cointelegraph-tr.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week",
-    "published": "2026-12-28T10:36:35Z",
-    "importance": 4
+    "title": "Strategy 2.500 BTC ekledi ancak hisse başına Bitcoin varlıkları yüzde 5 düştü",
+    "summary": "Strategy, dört hafta içinde imtiyazlı hisseleri geri almak için 1,17 milyar dolar harcadı. Bu tutar, Bitcoin yatırımının 10 katından fazlaydı.",
+    "url": "https://cointelegraph-tr.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5",
+    "published": "2026-12-29T22:12:43Z",
+    "importance": 3
    },
    {
     "title": "Arjantin, ekonomik durgunluk ortasında vatandaşlık başvurularında kripto ödemelerini dışladı",
@@ -73,7 +73,30 @@
     "importance": 2
    }
   ],
+  "DOGE": [
+   {
+    "title": "21Shares ocak ayında 9 ABD kripto ETF’sini kapatacak",
+    "summary": "Son kapanışlar arasında Ethereum ve Solana staking ETF'leri ile bir Dogecoin ETF'si yer alıyor. Karar, varlık yöneticisinin ABD ürün yelpazesine ilişkin rutin incelemesinin ardından geldi.",
+    "url": "https://cointelegraph-tr.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
+    "published": "2026-12-29T23:02:40Z",
+    "importance": 4
+   }
+  ],
   "ETH": [
+   {
+    "title": "21Shares ocak ayında 9 ABD kripto ETF’sini kapatacak",
+    "summary": "Son kapanışlar arasında Ethereum ve Solana staking ETF'leri ile bir Dogecoin ETF'si yer alıyor. Karar, varlık yöneticisinin ABD ürün yelpazesine ilişkin rutin incelemesinin ardından geldi.",
+    "url": "https://cointelegraph-tr.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
+    "published": "2026-12-29T23:02:40Z",
+    "importance": 4
+   },
+   {
+    "title": "Ethereum, yapay zeka güvenliği endişeleri nedeniyle doğrulayıcı kesintisini duraklatacak",
+    "summary": "7 Ocak yükseltmesi, Ethereum kuantum dirençli imzalara geçerken doğrulayıcıları toplu mali cezalardan korumayı amaçlıyor.",
+    "url": "https://cointelegraph-tr.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns",
+    "published": "2026-12-29T20:35:54Z",
+    "importance": 4
+   },
    {
     "title": "Initia, bir dizi istismarda 6,8 milyon dolar kaybettikten sonra blokzincirini sonlandırıyor ve token'ı Ethereum'a taşıyor",
     "summary": "Initia, ağa mal olan üç istismarın ardından yaklaşık 6,8 milyon dolarlık kayıp yaşadı ve blokzincirini kapatarak token'ını Ethereum'a taşıyor.",
@@ -107,12 +130,37 @@
     "importance": 3
    }
   ],
+  "POL": [
+   {
+    "title": "Polygon’ın 1 trilyon dolarlık stablecoin yılı, ödemelere yönelişi izliyor",
+    "summary": "Polygon, gelişmekte olan pazarlarda ödeme işini genişletip yeni gelir kaynakları ararken 2026'da rekor 2,4 milyar işlem gerçekleştirdi.",
+    "url": "https://cointelegraph-tr.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments",
+    "published": "2026-12-29T22:09:54Z",
+    "importance": 3
+   }
+  ],
   "PUMP": [
    {
     "title": "2026’nın kripto piyasasındaki en büyük kazananları ve kaybedenleri",
     "summary": "Geri alımlar ve gizlilik odaklı projeler Hyperliquid, Pump.fun, Zcash ve Monero'yu desteklerken; Bitcoin, XRP ve Trump bağlantılı WLFI 2026 yılı boyunca zorlandı.",
     "url": "https://cointelegraph-tr.com/magazine/cryptos-biggest-market-winners-losers-2026",
     "published": "2026-12-29T11:00:00Z",
+    "importance": 3
+   }
+  ],
+  "SOL": [
+   {
+    "title": "21Shares ocak ayında 9 ABD kripto ETF’sini kapatacak",
+    "summary": "Son kapanışlar arasında Ethereum ve Solana staking ETF'leri ile bir Dogecoin ETF'si yer alıyor. Karar, varlık yöneticisinin ABD ürün yelpazesine ilişkin rutin incelemesinin ardından geldi.",
+    "url": "https://cointelegraph-tr.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
+    "published": "2026-12-29T23:02:40Z",
+    "importance": 4
+   },
+   {
+    "title": "Solana borç verme platformu Save, istismarın ardından yapay zeka güvenliği risklerine atıfla kapanacak",
+    "summary": "Save, borç verme havuzlarından üçünü etkileyen 10.000 dolarlık istismarın ardından beş yılı aşkın faaliyetlerini sonlandırıyor.",
+    "url": "https://cointelegraph-tr.com/news/solana-lender-save-shut-down-exploit-ai-security-risks",
+    "published": "2026-12-29T21:59:45Z",
     "importance": 3
    }
   ],
@@ -136,8 +184,6 @@
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061": 1798234344.8151958,
-  "https://cointelegraph-tr.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary": 1798234344.8151958,
   "https://cointelegraph-tr.com/magazine/eu-mica-register-cracks-two-years-rollout": 1798298043.544657,
   "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856": 1798313987.117184,
   "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852": 1798313987.117184,
@@ -176,7 +222,14 @@
   "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994": 1798573944.656281,
   "https://cointelegraph-tr.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo": 1798573944.656281,
   "https://cointelegraph-tr.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card": 1798573944.656281,
-  "https://cointelegraph-tr.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers": 1798573944.656281
+  "https://cointelegraph-tr.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers": 1798573944.656281,
+  "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013": 1798593471.4902763,
+  "https://cointelegraph-tr.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january": 1798593471.4902763,
+  "https://cointelegraph-tr.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5": 1798593471.4902763,
+  "https://cointelegraph-tr.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments": 1798593471.4902763,
+  "https://cointelegraph-tr.com/news/solana-lender-save-shut-down-exploit-ai-security-risks": 1798593471.4902763,
+  "https://cointelegraph-tr.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers": 1798593471.4902763,
+  "https://cointelegraph-tr.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns": 1798593471.4902763
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1,
