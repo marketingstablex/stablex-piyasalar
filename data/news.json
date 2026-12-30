@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:17:51Z",
+ "updated": "2026-12-30T08:34:34Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -49,20 +49,6 @@
     "summary": "Geri alımlar ve gizlilik odaklı projeler Hyperliquid, Pump.fun, Zcash ve Monero'yu desteklerken; Bitcoin, XRP ve Trump bağlantılı WLFI 2026 yılı boyunca zorlandı.",
     "url": "https://cointelegraph-tr.com/magazine/cryptos-biggest-market-winners-losers-2026",
     "published": "2026-12-29T11:00:00Z",
-    "importance": 3
-   },
-   {
-    "title": "Altın 2013’ten bu yana en kötü yılını geçiriyor, Bitcoin üst üste yıllık kayıplara hazırlanıyor",
-    "summary": "Merkez bankalarının alımları ve ETF girişleri altındaki düşüşü sınırlarken, ABD spot Bitcoin ETF’leri ilk net çıkış yaşadıkları yıla doğru ilerliyor.",
-    "url": "https://cointelegraph-tr.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses",
-    "published": "2026-12-28T19:17:10Z",
-    "importance": 3
-   },
-   {
-    "title": "Strategy, 243 milyon dolarlık STRC hissesi geri alımı sırasında Bitcoin alımlarını duraklattı",
-    "summary": "Strategy, adi hisse satışları yoluyla 300 milyon dolar topladı; bu geliri imtiyazlı hisseleri geri almak ve nakit bakiyesine 57,4 milyon dolar eklemek için kullandı.",
-    "url": "https://cointelegraph-tr.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase",
-    "published": "2026-12-28T14:17:03Z",
     "importance": 3
    },
    {
@@ -229,7 +215,10 @@
   "https://cointelegraph-tr.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments": 1798593471.4902763,
   "https://cointelegraph-tr.com/news/solana-lender-save-shut-down-exploit-ai-security-risks": 1798593471.4902763,
   "https://cointelegraph-tr.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers": 1798593471.4902763,
-  "https://cointelegraph-tr.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns": 1798593471.4902763
+  "https://cointelegraph-tr.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns": 1798593471.4902763,
+  "https://cointelegraph-tr.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu": 1798619674.6350446,
+  "https://cointelegraph-tr.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit": 1798619674.6350446,
+  "https://cointelegraph-tr.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents": 1798619674.6350446
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1,
