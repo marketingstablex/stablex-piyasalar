@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:25:35Z",
+ "updated": "2026-12-31T03:00:55Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -7,6 +7,13 @@
  ],
  "bySymbol": {
   "BTC": [
+   {
+    "title": "Bitcoin kısa süreliğine 51.000 doların üzerine çıktı; 350 milyon dolarlık BTC short pozisyonu tasfiye edildi",
+    "summary": "Bitcoin'in perşembe günkü erken saatlerdeki rallisi, kuantum güvenliğine ilişkin gelişmeler ve Fed'in şahin tutanaklarının yayımlanmasının ortasında gerçekleşti.",
+    "url": "https://cointelegraph-tr.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
+    "published": "2026-12-31T02:14:05Z",
+    "importance": 4
+   },
    {
     "title": "Fed yetkilileri daha büyük faiz artırımlarını gündeme getiriyor",
     "summary": "Fed politika yapıcılarının neredeyse tamamı daha fazla parasal sıkılaştırma beklerken Bitcoin, aralık toplantısı tutanaklarının yayımlanmasının ardından 48.500 dolar civarında seyretti.",
@@ -20,6 +27,13 @@
     "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
     "published": "2026-12-30T17:35:00Z",
     "importance": 4
+   },
+   {
+    "title": "Kripto paraların 2027 görünümü: Bitcoin'in toparlanması, kuantum güvenliği ve 600 milyar dolarlık stablecoin piyasası",
+    "summary": "Kripto para piyasası, 2027 yılına bir piyasa toparlanması umuduyla ve gerçek dünya benimsenmesine odaklanarak giriyor.",
+    "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+    "published": "2026-12-30T22:31:02Z",
+    "importance": 3
    },
    {
     "title": "Ethereum araştırmacısı, yapay zeka ilerlemesinin kripto cüzdan güvenliğini zayıflatabileceğini öne sürdü",
@@ -48,20 +62,6 @@
     "url": "https://cointelegraph-tr.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession",
     "published": "2026-12-29T19:07:10Z",
     "importance": 3
-   },
-   {
-    "title": "Metaplanet, Japon fintech şirketi Nudge’a yatırım yaptı; Bitcoin ödül kartı planlıyor",
-    "summary": "Planlanan kredi kartı, günlük harcamaları Bitcoin ile ödüllendirecek ve müşterilerin bakiyelerini yen’e sabitlenmiş JPYC stablecoin’i kullanarak ödemesine olanak tanıyacak.",
-    "url": "https://cointelegraph-tr.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card",
-    "published": "2026-12-29T13:46:45Z",
-    "importance": 3
-   },
-   {
-    "title": "2026’nın kripto piyasasındaki en büyük kazananları ve kaybedenleri",
-    "summary": "Geri alımlar ve gizlilik odaklı projeler Hyperliquid, Pump.fun, Zcash ve Monero'yu desteklerken; Bitcoin, XRP ve Trump bağlantılı WLFI 2026 yılı boyunca zorlandı.",
-    "url": "https://cointelegraph-tr.com/magazine/cryptos-biggest-market-winners-losers-2026",
-    "published": "2026-12-29T11:00:00Z",
-    "importance": 3
    }
   ],
   "DOGE": [
@@ -87,6 +87,13 @@
     "url": "https://cointelegraph-tr.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns",
     "published": "2026-12-29T20:35:54Z",
     "importance": 4
+   },
+   {
+    "title": "ABD kurumları, yapay zeka ilerlemeleri karşısında risk altındaki kriptografik algoritmaları açıkladı",
+    "summary": "Kriptografi profesörü Matthew Green, uyarının Ethereum'un kuantuma dayanıklı doğrulayıcı imzalarına geçiş planının aciliyetini pekiştirdiğini belirtiyor.",
+    "url": "https://cointelegraph-tr.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
+    "published": "2026-12-30T23:26:58Z",
+    "importance": 3
    },
    {
     "title": "Vitalik Buterin, Ethereum'un kuantum güvenli cüzdanlara planlanan geçişini detaylandırdı",
@@ -117,30 +124,12 @@
     "importance": 3
    }
   ],
-  "HYPE": [
-   {
-    "title": "2026’nın kripto piyasasındaki en büyük kazananları ve kaybedenleri",
-    "summary": "Geri alımlar ve gizlilik odaklı projeler Hyperliquid, Pump.fun, Zcash ve Monero'yu desteklerken; Bitcoin, XRP ve Trump bağlantılı WLFI 2026 yılı boyunca zorlandı.",
-    "url": "https://cointelegraph-tr.com/magazine/cryptos-biggest-market-winners-losers-2026",
-    "published": "2026-12-29T11:00:00Z",
-    "importance": 3
-   }
-  ],
   "POL": [
    {
     "title": "Polygon’ın 1 trilyon dolarlık stablecoin yılı, ödemelere yönelişi izliyor",
     "summary": "Polygon, gelişmekte olan pazarlarda ödeme işini genişletip yeni gelir kaynakları ararken 2026'da rekor 2,4 milyar işlem gerçekleştirdi.",
     "url": "https://cointelegraph-tr.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments",
     "published": "2026-12-29T22:09:54Z",
-    "importance": 3
-   }
-  ],
-  "PUMP": [
-   {
-    "title": "2026’nın kripto piyasasındaki en büyük kazananları ve kaybedenleri",
-    "summary": "Geri alımlar ve gizlilik odaklı projeler Hyperliquid, Pump.fun, Zcash ve Monero'yu desteklerken; Bitcoin, XRP ve Trump bağlantılı WLFI 2026 yılı boyunca zorlandı.",
-    "url": "https://cointelegraph-tr.com/magazine/cryptos-biggest-market-winners-losers-2026",
-    "published": "2026-12-29T11:00:00Z",
     "importance": 3
    }
   ],
@@ -159,28 +148,9 @@
     "published": "2026-12-29T21:59:45Z",
     "importance": 3
    }
-  ],
-  "WLFI": [
-   {
-    "title": "2026’nın kripto piyasasındaki en büyük kazananları ve kaybedenleri",
-    "summary": "Geri alımlar ve gizlilik odaklı projeler Hyperliquid, Pump.fun, Zcash ve Monero'yu desteklerken; Bitcoin, XRP ve Trump bağlantılı WLFI 2026 yılı boyunca zorlandı.",
-    "url": "https://cointelegraph-tr.com/magazine/cryptos-biggest-market-winners-losers-2026",
-    "published": "2026-12-29T11:00:00Z",
-    "importance": 3
-   }
-  ],
-  "XRP": [
-   {
-    "title": "2026’nın kripto piyasasındaki en büyük kazananları ve kaybedenleri",
-    "summary": "Geri alımlar ve gizlilik odaklı projeler Hyperliquid, Pump.fun, Zcash ve Monero'yu desteklerken; Bitcoin, XRP ve Trump bağlantılı WLFI 2026 yılı boyunca zorlandı.",
-    "url": "https://cointelegraph-tr.com/magazine/cryptos-biggest-market-winners-losers-2026",
-    "published": "2026-12-29T11:00:00Z",
-    "importance": 3
-   }
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863": 1798328171.468117,
   "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880": 1798406647.352871,
   "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874": 1798406647.352871,
   "https://cointelegraph-tr.com/news/china-ai-malware-mine-30-cryptocurrencies": 1798450846.3727412,
@@ -239,7 +209,11 @@
   "https://cointelegraph-tr.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography": 1798669535.608674,
   "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572": 1798669535.608674,
   "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052": 1798669535.608674,
-  "https://cointelegraph-tr.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals": 1798669535.608674
+  "https://cointelegraph-tr.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals": 1798669535.608674,
+  "https://cointelegraph-tr.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated": 1798686055.7249384,
+  "https://cointelegraph-tr.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances": 1798686055.7249384,
+  "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360": 1798686055.7249384,
+  "https://cointelegraph-tr.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report": 1798686055.7249384
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1,
