@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:37:43Z",
+ "updated": "2027-01-01T00:19:26Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -7,6 +7,13 @@
  ],
  "bySymbol": {
   "BTC": [
+   {
+    "title": "CryptoQuant, Fed ve kuantum gelişmelerine bağlı olarak bitcoin fiyatının 2027'de 99.000 dolara ulaşabileceğini söylüyor",
+    "summary": "CryptoQuant'ın 2027'deki en yüksek bitcoin fiyatı için düşüş, baz ve yükseliş tahminleri sırasıyla 74.000 dolar, 84.000 dolar ve 99.000 dolar seviyelerindedir.",
+    "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+    "published": "2026-12-31T19:01:38Z",
+    "importance": 4
+   },
    {
     "title": "Bitcoin kısa süreliğine 51.000 doların üzerine çıktı; 350 milyon dolarlık BTC short pozisyonu tasfiye edildi",
     "summary": "Bitcoin'in perşembe günkü erken saatlerdeki rallisi, kuantum güvenliğine ilişkin gelişmeler ve Fed'in şahin tutanaklarının yayımlanmasının ortasında gerçekleşti.",
@@ -55,13 +62,6 @@
     "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
     "published": "2026-12-30T22:31:02Z",
     "importance": 3
-   },
-   {
-    "title": "Kriptonun 2027’de Wall Street’le bağlarını derinleştirebileceği üç yol",
-    "summary": "Tokenleştirilmiş finansal varlıklar, kurumsal Bitcoin yatırımları ve tahmin piyasaları, 2027’de sektörün benimsenmesini şekillendirebilecek trendler arasında yer alıyor.",
-    "url": "https://cointelegraph-tr.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027",
-    "published": "2026-12-30T11:00:00Z",
-    "importance": 3
    }
   ],
   "ETH": [
@@ -85,19 +85,10 @@
     "url": "https://cointelegraph-tr.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
     "published": "2026-12-30T23:26:58Z",
     "importance": 3
-   },
-   {
-    "title": "Kriptonun 2027’de Wall Street’le bağlarını derinleştirebileceği üç yol",
-    "summary": "Tokenleştirilmiş finansal varlıklar, kurumsal Bitcoin yatırımları ve tahmin piyasaları, 2027’de sektörün benimsenmesini şekillendirebilecek trendler arasında yer alıyor.",
-    "url": "https://cointelegraph-tr.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027",
-    "published": "2026-12-30T11:00:00Z",
-    "importance": 3
    }
   ]
  },
  "seen": {
-  "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880": 1798406647.352871,
-  "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874": 1798406647.352871,
   "https://cointelegraph-tr.com/news/china-ai-malware-mine-30-cryptocurrencies": 1798450846.3727412,
   "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896": 1798450846.3727412,
   "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888": 1798450846.3727412,
@@ -167,7 +158,10 @@
   "https://cointelegraph-tr.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk": 1798742263.0072794,
   "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087": 1798742263.0072794,
   "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084": 1798742263.0072794,
-  "https://cointelegraph-tr.com/markets/bitcoin-active-addresses-fall-2019-levels-return": 1798742263.0072794
+  "https://cointelegraph-tr.com/markets/bitcoin-active-addresses-fall-2019-levels-return": 1798742263.0072794,
+  "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118": 1798762766.8084223,
+  "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332": 1798762766.8084223,
+  "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106": 1798762766.8084223
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1,
