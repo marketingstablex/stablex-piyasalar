@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:34:03Z",
+ "updated": "2027-01-01T16:01:20Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -8,24 +8,17 @@
  "bySymbol": {
   "BTC": [
    {
+    "title": "ABD Bitcoin ETF’leri, yatırımcıların 7,3 milyar dolar çekmesiyle ilk yıllık net çıkışlarını kaydetti",
+    "summary": "ABD’deki spot Bitcoin ETF’leri, Bitcoin fiyatının yüzde 43’ten fazla düştüğü bir yılın sonunda, 2026’nın son işlem haftasında 155,9 milyon dolar net giriş kaydetti.",
+    "url": "https://cointelegraph-tr.com/news/bitcoin-etfs-2026-first-year-net-sales",
+    "published": "2027-01-01T13:33:03Z",
+    "importance": 5
+   },
+   {
     "title": "CryptoQuant, Fed ve kuantum gelişmelerine bağlı olarak bitcoin fiyatının 2027'de 99.000 dolara ulaşabileceğini söylüyor",
     "summary": "CryptoQuant'ın 2027'deki en yüksek bitcoin fiyatı için düşüş, baz ve yükseliş tahminleri sırasıyla 74.000 dolar, 84.000 dolar ve 99.000 dolar seviyelerindedir.",
     "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
     "published": "2026-12-31T19:01:38Z",
-    "importance": 4
-   },
-   {
-    "title": "Bitcoin kısa süreliğine 51.000 doların üzerine çıktı; 350 milyon dolarlık BTC short pozisyonu tasfiye edildi",
-    "summary": "Bitcoin'in perşembe günkü erken saatlerdeki rallisi, kuantum güvenliğine ilişkin gelişmeler ve Fed'in şahin tutanaklarının yayımlanmasının ortasında gerçekleşti.",
-    "url": "https://cointelegraph-tr.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
-    "published": "2026-12-31T02:14:05Z",
-    "importance": 4
-   },
-   {
-    "title": "Fed yetkilileri daha büyük faiz artırımlarını gündeme getiriyor",
-    "summary": "Fed politika yapıcılarının neredeyse tamamı daha fazla parasal sıkılaştırma beklerken Bitcoin, aralık toplantısı tutanaklarının yayımlanmasının ardından 48.500 dolar civarında seyretti.",
-    "url": "https://cointelegraph-tr.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls",
-    "published": "2026-12-30T21:46:13Z",
     "importance": 4
    },
    {
@@ -40,20 +33,6 @@
     "summary": "Kamboçya'da, Amerikan ve Kanada vatandaşlarını hedef alan organize bir çevrimiçi dolandırıcılık şebekesine katıldığı iddia edilen Kuzey Koreli bir kişi gözaltına alındı. Olayın, 1,2 milyar dolarlık Bitcoin transferiyle bağlantılı dolandırıcılık ve kara para aklama suçlamalarını içerdiği bildirildi.",
     "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
     "published": "2026-12-31T09:13:35Z",
-    "importance": 3
-   },
-   {
-    "title": "ABD kurumları, yapay zeka ilerlemeleri karşısında risk altındaki kriptografik algoritmaları açıkladı",
-    "summary": "Kriptografi profesörü Matthew Green, uyarının Ethereum'un kuantuma dayanıklı doğrulayıcı imzalarına geçiş planının aciliyetini pekiştirdiğini belirtiyor.",
-    "url": "https://cointelegraph-tr.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
-    "published": "2026-12-30T23:26:58Z",
-    "importance": 3
-   },
-   {
-    "title": "Kripto paraların 2027 görünümü: Bitcoin'in toparlanması, kuantum güvenliği ve 600 milyar dolarlık stablecoin piyasası",
-    "summary": "Kripto para piyasası, 2027 yılına bir piyasa toparlanması umuduyla ve gerçek dünya benimsenmesine odaklanarak giriyor.",
-    "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
-    "published": "2026-12-30T22:31:02Z",
     "importance": 3
    }
   ],
@@ -71,21 +50,10 @@
     "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
     "published": "2026-12-31T17:00:00Z",
     "importance": 3
-   },
-   {
-    "title": "ABD kurumları, yapay zeka ilerlemeleri karşısında risk altındaki kriptografik algoritmaları açıkladı",
-    "summary": "Kriptografi profesörü Matthew Green, uyarının Ethereum'un kuantuma dayanıklı doğrulayıcı imzalarına geçiş planının aciliyetini pekiştirdiğini belirtiyor.",
-    "url": "https://cointelegraph-tr.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
-    "published": "2026-12-30T23:26:58Z",
-    "importance": 3
    }
   ]
  },
  "seen": {
-  "https://cointelegraph-tr.com/news/china-ai-malware-mine-30-cryptocurrencies": 1798450846.3727412,
-  "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896": 1798450846.3727412,
-  "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888": 1798450846.3727412,
-  "https://cointelegraph-tr.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest": 1798450846.3727412,
   "https://cointelegraph-tr.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses": 1798490721.1261115,
   "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936": 1798490721.1261115,
   "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923": 1798490721.1261115,
@@ -154,7 +122,10 @@
   "https://cointelegraph-tr.com/markets/bitcoin-active-addresses-fall-2019-levels-return": 1798742263.0072794,
   "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118": 1798762766.8084223,
   "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332": 1798762766.8084223,
-  "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106": 1798762766.8084223
+  "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106": 1798762766.8084223,
+  "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911": 1798819280.80767,
+  "https://cointelegraph-tr.com/news/bitcoin-etfs-2026-first-year-net-sales": 1798819280.80767,
+  "https://cointelegraph-tr.com/news/relay-protocol-halts-services-zachxbt-11m-exploit": 1798819280.80767
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1,
