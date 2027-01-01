@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:01:20Z",
+ "updated": "2027-01-01T22:10:55Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -27,13 +27,6 @@
     "url": "https://cointelegraph-tr.com/markets/bitcoin-active-addresses-fall-2019-levels-return",
     "published": "2026-12-31T10:25:50Z",
     "importance": 3
-   },
-   {
-    "title": "Kamboçya, 1,2 milyar dolarlık Bitcoin transferiyle bağlantılı dolandırıcılık ve kara para aklama suçlamalarıyla Kuzey Koreli bir adamı gözaltına aldı",
-    "summary": "Kamboçya'da, Amerikan ve Kanada vatandaşlarını hedef alan organize bir çevrimiçi dolandırıcılık şebekesine katıldığı iddia edilen Kuzey Koreli bir kişi gözaltına alındı. Olayın, 1,2 milyar dolarlık Bitcoin transferiyle bağlantılı dolandırıcılık ve kara para aklama suçlamalarını içerdiği bildirildi.",
-    "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
-    "published": "2026-12-31T09:13:35Z",
-    "importance": 3
    }
   ],
   "ETH": [
@@ -54,17 +47,6 @@
   ]
  },
  "seen": {
-  "https://cointelegraph-tr.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses": 1798490721.1261115,
-  "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936": 1798490721.1261115,
-  "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923": 1798490721.1261115,
-  "https://cointelegraph-tr.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase": 1798490721.1261115,
-  "https://cointelegraph-tr.com/news/vietnam-first-crypto-exchange-license-scex": 1798490721.1261115,
-  "https://cointelegraph-tr.com/news/south-korea-quantum-risk-checks-crypto-listings-2027": 1798490721.1261115,
-  "https://cointelegraph-tr.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax": 1798490721.1261115,
-  "https://cointelegraph-tr.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027": 1798490721.1261115,
-  "https://cointelegraph-tr.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week": 1798490721.1261115,
-  "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910": 1798490721.1261115,
-  "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905": 1798490721.1261115,
   "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1798515428.2361844,
   "https://cointelegraph-tr.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools": 1798515428.2361844,
   "https://cointelegraph-tr.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum": 1798515428.2361844,
@@ -125,7 +107,10 @@
   "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106": 1798762766.8084223,
   "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911": 1798819280.80767,
   "https://cointelegraph-tr.com/news/bitcoin-etfs-2026-first-year-net-sales": 1798819280.80767,
-  "https://cointelegraph-tr.com/news/relay-protocol-halts-services-zachxbt-11m-exploit": 1798819280.80767
+  "https://cointelegraph-tr.com/news/relay-protocol-halts-services-zachxbt-11m-exploit": 1798819280.80767,
+  "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126": 1798841455.4653249,
+  "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986": 1798841455.4653249,
+  "https://cointelegraph-tr.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026": 1798841455.4653249
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1,
