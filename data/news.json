@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:53:52Z",
+ "updated": "2027-01-02T10:11:21Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -15,34 +15,15 @@
     "importance": 5
    },
    {
-    "title": "CryptoQuant, Fed ve kuantum gelişmelerine bağlı olarak bitcoin fiyatının 2027'de 99.000 dolara ulaşabileceğini söylüyor",
-    "summary": "CryptoQuant'ın 2027'deki en yüksek bitcoin fiyatı için düşüş, baz ve yükseliş tahminleri sırasıyla 74.000 dolar, 84.000 dolar ve 99.000 dolar seviyelerindedir.",
-    "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
-    "published": "2026-12-31T19:01:38Z",
-    "importance": 4
-   }
-  ],
-  "ETH": [
-   {
-    "title": "Ethereum araştırmacısı gizlilik protokollerinden para çekilmesini istedi, 500 milyon doların risk altında olduğu uyarısında bulundu",
-    "summary": "Justin Drake, BN254 eliptik eğrisine dayanan havuzların günler veya haftalar içinde boşaltılabileceği uyarısında bulundu, ancak kamuya açık şekilde doğrulanabilir bir kanıt sunmadı.",
-    "url": "https://cointelegraph-tr.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
-    "published": "2026-12-31T16:59:29Z",
-    "importance": 4
-   },
-   {
-    "title": "Ethereum, RWA Hacminin %80'inden %14'üne Düştü. İşte Onu Alanlar",
-    "summary": "Tokenize edilmiş gerçek dünya varlıklarının (RWA) toplam değeri, stablecoin'ler hariç, yıl başında yaklaşık 25 milyar dolardan kasım sonunda 41,6 milyar dolara yükseldi.",
-    "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
-    "published": "2026-12-31T17:00:00Z",
-    "importance": 3
+    "title": "Bugün kriptoda yaşananlar",
+    "summary": "Bitcoin fiyatını, blockchain’i, DeFi’yi, Web3’ü ve kripto düzenlemelerini etkileyen günlük trendler ile son olaylar bu haberde yer alıyor.",
+    "url": "https://cointelegraph-tr.com/news/what-happened-in-crypto-today",
+    "published": "2027-01-01T13:31:03Z",
+    "importance": 2
    }
   ]
  },
  "seen": {
-  "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1798515428.2361844,
-  "https://cointelegraph-tr.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools": 1798515428.2361844,
-  "https://cointelegraph-tr.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum": 1798515428.2361844,
   "https://cointelegraph-tr.com/magazine/cryptos-biggest-market-winners-losers-2026": 1798544398.2604778,
   "https://cointelegraph-tr.com/news/putin-law-require-exchanges-withhold-taxes": 1798544398.2604778,
   "https://cointelegraph-tr.com/news/lido-january-vote-post-quantum-staking-transition": 1798544398.2604778,
@@ -104,7 +85,10 @@
   "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126": 1798841455.4653249,
   "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986": 1798841455.4653249,
   "https://cointelegraph-tr.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026": 1798841455.4653249,
-  "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105": 1798858432.8709543
+  "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105": 1798858432.8709543,
+  "https://cointelegraph-tr.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says": 1798884681.3345325,
+  "https://cointelegraph-tr.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control": 1798884681.3345325,
+  "https://cointelegraph-tr.com/news/what-happened-in-crypto-today": 1798884681.3345325
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1,
