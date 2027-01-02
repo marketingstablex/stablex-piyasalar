@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:10:55Z",
+ "updated": "2027-01-02T02:53:52Z",
  "sources": [
   "coindesk.com",
   "cointelegraph-tr.com",
@@ -20,13 +20,6 @@
     "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
     "published": "2026-12-31T19:01:38Z",
     "importance": 4
-   },
-   {
-    "title": "Bitcoin aktif adresleri bir haftada yüzde 11 düşerek 2019'dan bu yana en düşük seviyeye indi",
-    "summary": "Bitcoin işlem ücretleri, Noel haftasında günlük işlem sayısı yüzde 37 artmasına rağmen Ocak 2020'den bu yana en düşük seviyesine geriledi.",
-    "url": "https://cointelegraph-tr.com/markets/bitcoin-active-addresses-fall-2019-levels-return",
-    "published": "2026-12-31T10:25:50Z",
-    "importance": 3
    }
   ],
   "ETH": [
@@ -110,7 +103,8 @@
   "https://cointelegraph-tr.com/news/relay-protocol-halts-services-zachxbt-11m-exploit": 1798819280.80767,
   "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126": 1798841455.4653249,
   "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986": 1798841455.4653249,
-  "https://cointelegraph-tr.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026": 1798841455.4653249
+  "https://cointelegraph-tr.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026": 1798841455.4653249,
+  "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105": 1798858432.8709543
  },
  "tries": {
   "https://www.theblock.co/news/defi/2026-10-29-uniswap-token-jar-tjar-robinhood-432131": 1,
